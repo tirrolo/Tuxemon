@@ -73,6 +73,12 @@ events:
     actions:
     - translated_dialog spyder_cottoncenter_ada1
     - set_variable bumpintomom:yes
+    - translated_dialog gram_hub_trotz_nominal_rule
+    - translated_dialog gram_hub_trotz_nominal_example
+    - translated_dialog gram_hub_trotz_nominal_prompt
+    - set_variable gram_npc_spyder_cottoncenter_ada_answer:pending
+    - translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_cottoncenter_ada_answer
+    - practice_feedback gram_hub_trotz_nominal,gram_npc_spyder_cottoncenter_ada_answer,Satz A,gram_npc_spyder_cottoncenter_ada_claimed,2,1
     behav:
     - talk spyder_cottoncenter_ada
     type: event
@@ -80,6 +86,12 @@ events:
     actions:
     - translated_dialog spyder_cottoncafe_lotus1
     - set_variable bumpintomom:yes
+    - translated_dialog gram_hub_partizip_rule
+    - translated_dialog gram_hub_partizip_example
+    - translated_dialog gram_hub_partizip_prompt
+    - set_variable gram_npc_spyder_cottoncafe_lotus_answer:pending
+    - translated_dialog_choice gewartete:wartende:Weiter,gram_npc_spyder_cottoncafe_lotus_answer
+    - practice_feedback gram_hub_partizip,gram_npc_spyder_cottoncafe_lotus_answer,wartende,gram_npc_spyder_cottoncafe_lotus_claimed,2,1
     behav:
     - talk spyder_cottoncafe_lotus
     type: event
@@ -87,6 +99,12 @@ events:
     actions:
     - translated_dialog spyder_cottoncafe_cayden1
     - set_variable bumpintomom:yes
+    - translated_dialog gram_hub_nominal_rule
+    - translated_dialog gram_hub_nominal_example
+    - translated_dialog gram_hub_nominal_prompt
+    - set_variable gram_npc_spyder_cottoncafe_cayden_answer:pending
+    - translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_cottoncafe_cayden_answer
+    - practice_feedback gram_hub_nominal,gram_npc_spyder_cottoncafe_cayden_answer,Wegen der Reparatur,gram_npc_spyder_cottoncafe_cayden_claimed,2,1
     behav:
     - talk spyder_cottoncafe_cayden
     type: event

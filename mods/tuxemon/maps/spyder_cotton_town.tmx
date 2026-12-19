@@ -483,8 +483,14 @@
   </object>
   <object id="596" name="Talk to confused" type="event" x="112" y="544" width="16" height="16">
    <properties>
-    <property name="act0" value="translated_dialog spyder_confused1"/>
-    <property name="act3" value="translated_dialog_choice yes:no,confusedchoice"/>
+    <property name="act1" value="translated_dialog spyder_confused1"/>
+    <property name="act2" value="translated_dialog gram_hub_nebensatz_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nebensatz_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nebensatz_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_confusedperson_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird repariert:repariert wird:Weiter,gram_npc_spyder_confusedperson_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nebensatz,gram_npc_spyder_confusedperson_answer,repariert wird,gram_npc_spyder_confusedperson_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice yes:no,confusedchoice"/>
     <property name="behav1" value="talk spyder_confusedperson"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_confusedperson"/>
    </properties>
@@ -500,6 +506,12 @@
   <object id="598" name="Talk less confused later" type="event" x="80" y="512" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_confused2"/>
+    <property name="act2" value="translated_dialog gram_hub_nebensatz_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nebensatz_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nebensatz_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_confusedperson_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird repariert:repariert wird:Weiter,gram_npc_spyder_confusedperson_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nebensatz,gram_npc_spyder_confusedperson_answer,repariert wird,gram_npc_spyder_confusedperson_claimed,2,1"/>
     <property name="behav1" value="talk spyder_confusedperson"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_confusedperson"/>
    </properties>

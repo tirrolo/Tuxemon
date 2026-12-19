@@ -162,6 +162,12 @@
   <object id="40" name="Talk Buddy B" type="event" x="48" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_mansion_drinkingbuddyb1"/>
+    <property name="act2" value="translated_dialog gram_hub_genitiv_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_genitiv_example"/>
+    <property name="act4" value="translated_dialog gram_hub_genitiv_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_mansion_drinkingbuddyb_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice starkem:starken:Weiter,gram_npc_spyder_mansion_drinkingbuddyb_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_genitiv,gram_npc_spyder_mansion_drinkingbuddyb_answer,starken,gram_npc_spyder_mansion_drinkingbuddyb_claimed,2,1"/>
     <property name="behav1" value="talk spyder_mansion_drinkingbuddyb"/>
    </properties>
   </object>
@@ -327,6 +333,12 @@
   <object id="68" name="Talk Magician2" type="event" x="48" y="80" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_mansion_magician2"/>
+    <property name="act2" value="translated_dialog gram_hub_praeteritum_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_praeteritum_example"/>
+    <property name="act4" value="translated_dialog gram_hub_praeteritum_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_mansion_wayne_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird gesperrt:wurde gesperrt:Weiter,gram_npc_spyder_mansion_wayne_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_praeteritum,gram_npc_spyder_mansion_wayne_answer,wurde gesperrt,gram_npc_spyder_mansion_wayne_claimed,2,1"/>
     <property name="behav1" value="talk spyder_mansion_wayne"/>
    </properties>
   </object>
@@ -336,6 +348,12 @@
     <property name="act2" value="add_item mystery_tea"/>
     <property name="act3" value="translated_dialog mystery_tea,,center,center,center"/>
     <property name="act4" value="set_variable tealucy:yes"/>
+    <property name="act5" value="translated_dialog gram_hub_worauf_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_worauf_example"/>
+    <property name="act7" value="translated_dialog gram_hub_worauf_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_mansion_lucy_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Woran:Worauf:Weiter,gram_npc_spyder_mansion_lucy_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_worauf,gram_npc_spyder_mansion_lucy_answer,Worauf,gram_npc_spyder_mansion_lucy_claimed,2,1"/>
     <property name="behav1" value="talk spyder_mansion_lucy"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_mansion_lucy"/>
     <property name="cond2" value="not variable_set tealucy:yes"/>
@@ -344,6 +362,12 @@
   <object id="71" name="Post Talk Gillette" type="event" x="128" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_mansion_gillette,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_n_dekl_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_n_dekl_example"/>
+    <property name="act4" value="translated_dialog gram_hub_n_dekl_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_mansion_gillette_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Kollegen:Kollege:Weiter,gram_npc_spyder_mansion_gillette_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_n_dekl,gram_npc_spyder_mansion_gillette_answer,Kollegen,gram_npc_spyder_mansion_gillette_claimed,2,1"/>
     <property name="behav1" value="talk spyder_mansion_gillette"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_mansion_gillette"/>
    </properties>
@@ -351,6 +375,12 @@
   <object id="72" name="Post Talk Lucy" type="event" x="224" y="96" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_mansion_lucy,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_worauf_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_worauf_example"/>
+    <property name="act4" value="translated_dialog gram_hub_worauf_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_mansion_lucy_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Woran:Worauf:Weiter,gram_npc_spyder_mansion_lucy_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_worauf,gram_npc_spyder_mansion_lucy_answer,Worauf,gram_npc_spyder_mansion_lucy_claimed,2,1"/>
     <property name="behav1" value="talk spyder_mansion_lucy"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_mansion_lucy"/>
     <property name="cond2" value="is variable_set tealucy:yes"/>
@@ -359,6 +389,12 @@
   <object id="73" name="Post Talk Lyle" type="event" x="0" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_mansion_lyle,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_rel_prep_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_rel_prep_example"/>
+    <property name="act4" value="translated_dialog gram_hub_rel_prep_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_mansion_lyle_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_mansion_lyle_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_rel_prep,gram_npc_spyder_mansion_lyle_answer,Satz B,gram_npc_spyder_mansion_lyle_claimed,2,1"/>
     <property name="behav1" value="talk spyder_mansion_lyle"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_mansion_lyle"/>
    </properties>
@@ -372,14 +408,20 @@
   <object id="75" name="Talk Nurse" type="event" x="128" y="192" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_generic_nurse"/>
-    <property name="act11" value="char_stop player"/>
-    <property name="act12" value="lock_controls"/>
-    <property name="act13" value="screen_transition 1"/>
-    <property name="act14" value="wait 0.5"/>
-    <property name="act15" value="unlock_controls"/>
-    <property name="act20" value="set_monster_health"/>
-    <property name="act30" value="set_monster_status"/>
-    <property name="act40" value="translated_dialog spyder_output_nurse6"/>
+    <property name="act2" value="char_stop player"/>
+    <property name="act3" value="lock_controls"/>
+    <property name="act4" value="screen_transition 1"/>
+    <property name="act5" value="wait 0.5"/>
+    <property name="act6" value="unlock_controls"/>
+    <property name="act7" value="set_monster_health"/>
+    <property name="act8" value="set_monster_status"/>
+    <property name="act9" value="translated_dialog spyder_output_nurse6"/>
+    <property name="act10" value="translated_dialog gram_hub_mixed_adj_rule"/>
+    <property name="act11" value="translated_dialog gram_hub_mixed_adj_example"/>
+    <property name="act12" value="translated_dialog gram_hub_mixed_adj_prompt"/>
+    <property name="act13" value="set_variable gram_npc_spyder_mansion_nurse_answer:pending"/>
+    <property name="act14" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_mansion_nurse_answer"/>
+    <property name="act15" value="practice_feedback gram_hub_mixed_adj,gram_npc_spyder_mansion_nurse_answer,Satz B,gram_npc_spyder_mansion_nurse_claimed,2,1"/>
     <property name="behav1" value="talk spyder_mansion_nurse"/>
    </properties>
   </object>

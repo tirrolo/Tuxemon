@@ -161,8 +161,14 @@
   <object id="53" name="Talk Maniac - Botbot" type="event" x="112" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_wayfarer1_maniac"/>
-    <property name="act2" value="translated_dialog_choice yes:no,wayfarer1_botbot"/>
-    <property name="act3" value="set_variable quebotbot:yes"/>
+    <property name="act2" value="translated_dialog gram_hub_gegessen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_gegessen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_gegessen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_wayfarer1_wes_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_wayfarer1_wes_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_gegessen,gram_npc_spyder_wayfarer1_wes_answer,hat gegessen,gram_npc_spyder_wayfarer1_wes_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice yes:no,wayfarer1_botbot"/>
+    <property name="act9" value="set_variable quebotbot:yes"/>
     <property name="behav1" value="talk spyder_wayfarer1_wes"/>
     <property name="cond1" value="not variable_set quebotbot:yes"/>
    </properties>
@@ -196,6 +202,12 @@
   <object id="80" name="Talk Maniac - Followup Yes" type="event" x="112" y="80" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_wayfarer1_maniac2"/>
+    <property name="act2" value="translated_dialog gram_hub_gegessen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_gegessen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_gegessen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_wayfarer1_wes_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_wayfarer1_wes_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_gegessen,gram_npc_spyder_wayfarer1_wes_answer,hat gegessen,gram_npc_spyder_wayfarer1_wes_claimed,2,1"/>
     <property name="behav1" value="talk spyder_wayfarer1_wes"/>
     <property name="cond1" value="is variable_set wayfarer1_botbot:yes"/>
    </properties>
@@ -203,6 +215,12 @@
   <object id="81" name="Talk Maniac - Followup no" type="event" x="112" y="96" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_wayfarer1_maniac2"/>
+    <property name="act2" value="translated_dialog gram_hub_gegessen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_gegessen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_gegessen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_wayfarer1_wes_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_wayfarer1_wes_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_gegessen,gram_npc_spyder_wayfarer1_wes_answer,hat gegessen,gram_npc_spyder_wayfarer1_wes_claimed,2,1"/>
     <property name="behav1" value="talk spyder_wayfarer1_wes"/>
     <property name="cond1" value="is variable_set wayfarer1_botbot:no"/>
    </properties>
@@ -215,11 +233,17 @@
   </object>
   <object id="56" name="Talk Morton" type="event" x="64" y="96" width="16" height="16">
    <properties>
-    <property name="act10" value="char_talk spyder_wayfarer1_morton,pre_battle"/>
-    <property name="act11" value="add_monster mrmoswitch,14,spyder_wayfarer1_morton,5,10"/>
-    <property name="act12" value="char_plague spyderbite,infected,spyder_wayfarer1_morton"/>
-    <property name="act13" value="start_battle player,spyder_wayfarer1_morton"/>
-    <property name="act14" value="char_talk spyder_wayfarer1_morton,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_wayfarer1_morton,pre_battle"/>
+    <property name="act2" value="add_monster mrmoswitch,14,spyder_wayfarer1_morton,5,10"/>
+    <property name="act3" value="char_plague spyderbite,infected,spyder_wayfarer1_morton"/>
+    <property name="act4" value="translated_dialog gram_hub_ging_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_ging_example"/>
+    <property name="act6" value="translated_dialog gram_hub_ging_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_wayfarer1_morton_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice ging:gehte:Weiter,gram_npc_spyder_wayfarer1_morton_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_ging,gram_npc_spyder_wayfarer1_morton_answer,ging,gram_npc_spyder_wayfarer1_morton_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_wayfarer1_morton"/>
+    <property name="act11" value="char_talk spyder_wayfarer1_morton,post_battle_lose"/>
     <property name="behav1" value="talk spyder_wayfarer1_morton"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_wayfarer1_morton"/>
    </properties>
@@ -233,12 +257,18 @@
   </object>
   <object id="58" name="Talk Jessie" type="event" x="64" y="240" width="16" height="16">
    <properties>
-    <property name="act10" value="char_talk spyder_wayfarer1_jessie,pre_battle"/>
-    <property name="act11" value="add_monster lapinou,12,spyder_wayfarer1_jessie,5,10"/>
-    <property name="act12" value="add_monster cairfrey,12,spyder_wayfarer1_jessie,5,10"/>
-    <property name="act13" value="char_plague spyderbite,infected,spyder_wayfarer1_jessie"/>
-    <property name="act14" value="start_battle player,spyder_wayfarer1_jessie"/>
-    <property name="act15" value="char_talk spyder_wayfarer1_jessie,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_wayfarer1_jessie,pre_battle"/>
+    <property name="act2" value="add_monster lapinou,12,spyder_wayfarer1_jessie,5,10"/>
+    <property name="act3" value="add_monster cairfrey,12,spyder_wayfarer1_jessie,5,10"/>
+    <property name="act4" value="char_plague spyderbite,infected,spyder_wayfarer1_jessie"/>
+    <property name="act5" value="translated_dialog gram_hub_nested_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_nested_example"/>
+    <property name="act7" value="translated_dialog gram_hub_nested_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_wayfarer1_jessie_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_wayfarer1_jessie_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_nested,gram_npc_spyder_wayfarer1_jessie_answer,Satz B,gram_npc_spyder_wayfarer1_jessie_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_wayfarer1_jessie"/>
+    <property name="act12" value="char_talk spyder_wayfarer1_jessie,post_battle_lose"/>
     <property name="behav1" value="talk spyder_wayfarer1_jessie"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_wayfarer1_jessie"/>
    </properties>
@@ -251,12 +281,18 @@
   </object>
   <object id="60" name="Talk Nightshade" type="event" x="48" y="208" width="16" height="16">
    <properties>
-    <property name="act10" value="char_talk spyder_wayfarer1_nightshade,pre_battle"/>
-    <property name="act11" value="add_monster lapinou,12,spyder_wayfarer1_nightshade,5,10"/>
-    <property name="act12" value="add_monster elofly,12,spyder_wayfarer1_nightshade,5,10"/>
-    <property name="act13" value="char_plague spyderbite,infected,spyder_wayfarer1_nightshade"/>
-    <property name="act14" value="start_battle player,spyder_wayfarer1_nightshade"/>
-    <property name="act15" value="char_talk spyder_wayfarer1_nightshade,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_wayfarer1_nightshade,pre_battle"/>
+    <property name="act2" value="add_monster lapinou,12,spyder_wayfarer1_nightshade,5,10"/>
+    <property name="act3" value="add_monster elofly,12,spyder_wayfarer1_nightshade,5,10"/>
+    <property name="act4" value="char_plague spyderbite,infected,spyder_wayfarer1_nightshade"/>
+    <property name="act5" value="translated_dialog gram_hub_akk_adj_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_akk_adj_example"/>
+    <property name="act7" value="translated_dialog gram_hub_akk_adj_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_wayfarer1_nightshade_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice alten:alte:Weiter,gram_npc_spyder_wayfarer1_nightshade_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_akk_adj,gram_npc_spyder_wayfarer1_nightshade_answer,alten,gram_npc_spyder_wayfarer1_nightshade_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_wayfarer1_nightshade"/>
+    <property name="act12" value="char_talk spyder_wayfarer1_nightshade,post_battle_lose"/>
     <property name="behav1" value="talk spyder_wayfarer1_nightshade"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_wayfarer1_nightshade"/>
    </properties>
@@ -269,10 +305,16 @@
   </object>
   <object id="62" name="Talk Victor" type="event" x="208" y="48" width="16" height="16">
    <properties>
-    <property name="act10" value="char_talk spyder_wayfarer1_victor,pre_battle"/>
-    <property name="act12" value="add_monster squabbit,14,spyder_wayfarer1_victor,5,10"/>
-    <property name="act13" value="start_battle player,spyder_wayfarer1_victor"/>
-    <property name="act14" value="char_talk spyder_wayfarer1_victor,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_wayfarer1_victor,pre_battle"/>
+    <property name="act2" value="add_monster squabbit,14,spyder_wayfarer1_victor,5,10"/>
+    <property name="act3" value="translated_dialog gram_hub_obwohl_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_obwohl_example"/>
+    <property name="act5" value="translated_dialog gram_hub_obwohl_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_wayfarer1_victor_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Obwohl ich müde bin:Obwohl ich bin müde:Weiter,gram_npc_spyder_wayfarer1_victor_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_obwohl,gram_npc_spyder_wayfarer1_victor_answer,Obwohl ich müde bin,gram_npc_spyder_wayfarer1_victor_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_wayfarer1_victor"/>
+    <property name="act10" value="char_talk spyder_wayfarer1_victor,post_battle_lose"/>
     <property name="behav1" value="talk spyder_wayfarer1_victor"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_wayfarer1_victor"/>
    </properties>
@@ -285,12 +327,18 @@
   </object>
   <object id="64" name="Talk Morningstar" type="event" x="16" y="32" width="16" height="16">
    <properties>
-    <property name="act10" value="char_talk spyder_wayfarer1_morningstar,pre_battle"/>
-    <property name="act11" value="add_monster cairfrey,12,spyder_wayfarer1_morningstar,5,10"/>
-    <property name="act12" value="add_monster cairfrey,12,spyder_wayfarer1_morningstar,5,10"/>
-    <property name="act13" value="char_plague spyderbite,infected,spyder_wayfarer1_morningstar"/>
-    <property name="act14" value="start_battle player,spyder_wayfarer1_morningstar"/>
-    <property name="act15" value="char_talk spyder_wayfarer1_morningstar,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_wayfarer1_morningstar,pre_battle"/>
+    <property name="act2" value="add_monster cairfrey,12,spyder_wayfarer1_morningstar,5,10"/>
+    <property name="act3" value="add_monster cairfrey,12,spyder_wayfarer1_morningstar,5,10"/>
+    <property name="act4" value="char_plague spyderbite,infected,spyder_wayfarer1_morningstar"/>
+    <property name="act5" value="translated_dialog gram_hub_paired_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_paired_example"/>
+    <property name="act7" value="translated_dialog gram_hub_paired_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_wayfarer1_morningstar_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_wayfarer1_morningstar_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_paired,gram_npc_spyder_wayfarer1_morningstar_answer,Satz A,gram_npc_spyder_wayfarer1_morningstar_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_wayfarer1_morningstar"/>
+    <property name="act12" value="char_talk spyder_wayfarer1_morningstar,post_battle_lose"/>
     <property name="behav1" value="talk spyder_wayfarer1_morningstar"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_wayfarer1_morningstar"/>
    </properties>
@@ -343,11 +391,17 @@
   </object>
   <object id="77" name="Talk Ratcher" type="event" x="80" y="112" width="16" height="16">
    <properties>
-    <property name="act10" value="char_talk spyder_wayfarer1_ratcher,pre_battle"/>
-    <property name="act11" value="add_monster lapinou,14,spyder_wayfarer1_ratcher,5,10"/>
-    <property name="act12" value="char_plague spyderbite,infected,spyder_wayfarer1_ratcher"/>
-    <property name="act13" value="start_battle player,spyder_wayfarer1_ratcher"/>
-    <property name="act14" value="char_talk spyder_wayfarer1_ratcher,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_wayfarer1_ratcher,pre_battle"/>
+    <property name="act2" value="add_monster lapinou,14,spyder_wayfarer1_ratcher,5,10"/>
+    <property name="act3" value="char_plague spyderbite,infected,spyder_wayfarer1_ratcher"/>
+    <property name="act4" value="translated_dialog gram_hub_vorgang_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_vorgang_example"/>
+    <property name="act6" value="translated_dialog gram_hub_vorgang_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_wayfarer1_ratcher_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice wird repariert:ist repariert:Weiter,gram_npc_spyder_wayfarer1_ratcher_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_vorgang,gram_npc_spyder_wayfarer1_ratcher_answer,wird repariert,gram_npc_spyder_wayfarer1_ratcher_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_wayfarer1_ratcher"/>
+    <property name="act11" value="char_talk spyder_wayfarer1_ratcher,post_battle_lose"/>
     <property name="behav1" value="talk spyder_wayfarer1_ratcher"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_wayfarer1_ratcher"/>
    </properties>
@@ -361,11 +415,17 @@
   </object>
   <object id="79" name="Talk Bismuth" type="event" x="16" y="224" width="16" height="16">
    <properties>
-    <property name="act10" value="char_talk spyder_wayfarer1_bismuth,pre_battle"/>
-    <property name="act11" value="add_monster hydrone,14,spyder_wayfarer1_bismuth,5,10"/>
-    <property name="act12" value="char_plague spyderbite,infected,spyder_wayfarer1_bismuth"/>
-    <property name="act13" value="start_battle player,spyder_wayfarer1_bismuth"/>
-    <property name="act14" value="char_talk spyder_wayfarer1_bismuth,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_wayfarer1_bismuth,pre_battle"/>
+    <property name="act2" value="add_monster hydrone,14,spyder_wayfarer1_bismuth,5,10"/>
+    <property name="act3" value="char_plague spyderbite,infected,spyder_wayfarer1_bismuth"/>
+    <property name="act4" value="translated_dialog gram_hub_umzu_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_umzu_example"/>
+    <property name="act6" value="translated_dialog gram_hub_umzu_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_wayfarer1_bismuth_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice damit stärker zu werden:um stärker zu werden:Weiter,gram_npc_spyder_wayfarer1_bismuth_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_umzu,gram_npc_spyder_wayfarer1_bismuth_answer,um stärker zu werden,gram_npc_spyder_wayfarer1_bismuth_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_wayfarer1_bismuth"/>
+    <property name="act11" value="char_talk spyder_wayfarer1_bismuth,post_battle_lose"/>
     <property name="behav1" value="talk spyder_wayfarer1_bismuth"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_wayfarer1_bismuth"/>
    </properties>
@@ -373,6 +433,12 @@
   <object id="82" name="Post Talk Jessie" type="event" x="112" y="224" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_wayfarer1_jessie,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_nested_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nested_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nested_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_wayfarer1_jessie_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_wayfarer1_jessie_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nested,gram_npc_spyder_wayfarer1_jessie_answer,Satz B,gram_npc_spyder_wayfarer1_jessie_claimed,2,1"/>
     <property name="behav1" value="talk spyder_wayfarer1_jessie"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_wayfarer1_jessie"/>
    </properties>
@@ -380,6 +446,12 @@
   <object id="83" name="Post Talk Nightshade" type="event" x="112" y="208" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_wayfarer1_nightshade,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_akk_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_akk_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_akk_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_wayfarer1_nightshade_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice alten:alte:Weiter,gram_npc_spyder_wayfarer1_nightshade_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_akk_adj,gram_npc_spyder_wayfarer1_nightshade_answer,alten,gram_npc_spyder_wayfarer1_nightshade_claimed,2,1"/>
     <property name="behav1" value="talk spyder_wayfarer1_nightshade"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_wayfarer1_nightshade"/>
    </properties>
@@ -387,6 +459,12 @@
   <object id="84" name="Post Talk Bismuth" type="event" x="112" y="192" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_wayfarer1_bismuth,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_umzu_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_umzu_example"/>
+    <property name="act4" value="translated_dialog gram_hub_umzu_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_wayfarer1_bismuth_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice damit stärker zu werden:um stärker zu werden:Weiter,gram_npc_spyder_wayfarer1_bismuth_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_umzu,gram_npc_spyder_wayfarer1_bismuth_answer,um stärker zu werden,gram_npc_spyder_wayfarer1_bismuth_claimed,2,1"/>
     <property name="behav1" value="talk spyder_wayfarer1_bismuth"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_wayfarer1_bismuth"/>
    </properties>
@@ -394,6 +472,12 @@
   <object id="85" name="Post Talk Morton" type="event" x="32" y="64" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_wayfarer1_morton,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_ging_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_ging_example"/>
+    <property name="act4" value="translated_dialog gram_hub_ging_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_wayfarer1_morton_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice ging:gehte:Weiter,gram_npc_spyder_wayfarer1_morton_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_ging,gram_npc_spyder_wayfarer1_morton_answer,ging,gram_npc_spyder_wayfarer1_morton_claimed,2,1"/>
     <property name="behav1" value="talk spyder_wayfarer1_morton"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_wayfarer1_morton"/>
    </properties>
@@ -401,6 +485,12 @@
   <object id="86" name="Post Talk Ratcher" type="event" x="48" y="64" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_wayfarer1_ratcher,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_vorgang_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_vorgang_example"/>
+    <property name="act4" value="translated_dialog gram_hub_vorgang_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_wayfarer1_ratcher_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird repariert:ist repariert:Weiter,gram_npc_spyder_wayfarer1_ratcher_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_vorgang,gram_npc_spyder_wayfarer1_ratcher_answer,wird repariert,gram_npc_spyder_wayfarer1_ratcher_claimed,2,1"/>
     <property name="behav1" value="talk spyder_wayfarer1_ratcher"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_wayfarer1_ratcher"/>
    </properties>
@@ -408,6 +498,12 @@
   <object id="87" name="Post Talk Morningstar" type="event" x="64" y="64" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_wayfarer1_morningstar,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_paired_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_paired_example"/>
+    <property name="act4" value="translated_dialog gram_hub_paired_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_wayfarer1_morningstar_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_wayfarer1_morningstar_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_paired,gram_npc_spyder_wayfarer1_morningstar_answer,Satz A,gram_npc_spyder_wayfarer1_morningstar_claimed,2,1"/>
     <property name="behav1" value="talk spyder_wayfarer1_morningstar"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_wayfarer1_morningstar"/>
    </properties>
@@ -415,6 +511,12 @@
   <object id="88" name="Post Talk Victor" type="event" x="208" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_wayfarer1_victor,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_obwohl_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_obwohl_example"/>
+    <property name="act4" value="translated_dialog gram_hub_obwohl_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_wayfarer1_victor_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Obwohl ich müde bin:Obwohl ich bin müde:Weiter,gram_npc_spyder_wayfarer1_victor_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_obwohl,gram_npc_spyder_wayfarer1_victor_answer,Obwohl ich müde bin,gram_npc_spyder_wayfarer1_victor_claimed,2,1"/>
     <property name="behav1" value="talk spyder_wayfarer1_victor"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_wayfarer1_victor"/>
    </properties>

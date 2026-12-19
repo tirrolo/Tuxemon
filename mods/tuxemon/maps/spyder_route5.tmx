@@ -245,8 +245,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_route5_sara,pre_battle"/>
     <property name="act2" value="add_monster capiti,25,spyder_route5_sara,5,10"/>
-    <property name="act3" value="start_battle player,spyder_route5_sara"/>
-    <property name="act4" value="char_talk spyder_route5_sara,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_trotz_nominal_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_trotz_nominal_example"/>
+    <property name="act5" value="translated_dialog gram_hub_trotz_nominal_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_route5_sara_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_route5_sara_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_trotz_nominal,gram_npc_spyder_route5_sara_answer,Satz A,gram_npc_spyder_route5_sara_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_route5_sara"/>
+    <property name="act10" value="char_talk spyder_route5_sara,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route5_sara"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route5_sara"/>
    </properties>
@@ -283,8 +289,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_route5_edith,pre_battle"/>
     <property name="act2" value="add_monster aardart,25,spyder_route5_edith,5,10"/>
-    <property name="act3" value="start_battle player,spyder_route5_edith"/>
-    <property name="act4" value="char_talk spyder_route5_edith,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_zustand_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_zustand_example"/>
+    <property name="act5" value="translated_dialog gram_hub_zustand_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_route5_edith_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice ist geschlossen:wurde geschlossen:Weiter,gram_npc_spyder_route5_edith_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_zustand,gram_npc_spyder_route5_edith_answer,ist geschlossen,gram_npc_spyder_route5_edith_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_route5_edith"/>
+    <property name="act10" value="char_talk spyder_route5_edith,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route5_edith"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route5_edith"/>
    </properties>
@@ -301,8 +313,14 @@
     <property name="act2" value="add_monster elowind,23,spyder_route5_hunter,5,10"/>
     <property name="act3" value="add_monster elofly,21,spyder_route5_hunter,5,10"/>
     <property name="act4" value="add_monster elofly,21,spyder_route5_hunter,5,10"/>
-    <property name="act5" value="start_battle player,spyder_route5_hunter"/>
-    <property name="act6" value="char_talk spyder_route5_hunter,post_battle_lose"/>
+    <property name="act5" value="translated_dialog gram_hub_nebensatz_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_nebensatz_example"/>
+    <property name="act7" value="translated_dialog gram_hub_nebensatz_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_route5_hunter_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice wird repariert:repariert wird:Weiter,gram_npc_spyder_route5_hunter_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_nebensatz,gram_npc_spyder_route5_hunter_answer,repariert wird,gram_npc_spyder_route5_hunter_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_route5_hunter"/>
+    <property name="act12" value="char_talk spyder_route5_hunter,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route5_hunter"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route5_hunter"/>
    </properties>
@@ -320,6 +338,12 @@
     <property name="act3" value="add_monster memnomnom,25,spyder_route5_cleo,5,10"/>
     <property name="act4" value="start_double_battle player,spyder_route5_cleo"/>
     <property name="act5" value="char_talk spyder_route5_cleo,post_battle_lose"/>
+    <property name="act6" value="translated_dialog gram_hub_modal_rule"/>
+    <property name="act7" value="translated_dialog gram_hub_modal_example"/>
+    <property name="act8" value="translated_dialog gram_hub_modal_prompt"/>
+    <property name="act9" value="set_variable gram_npc_spyder_route5_cleo_answer:pending"/>
+    <property name="act10" value="translated_dialog_choice müssen geprüft:müssen geprüft werden:Weiter,gram_npc_spyder_route5_cleo_answer"/>
+    <property name="act11" value="practice_feedback gram_hub_modal,gram_npc_spyder_route5_cleo_answer,müssen geprüft werden,gram_npc_spyder_route5_cleo_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_cleo"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route5_cleo"/>
    </properties>
@@ -337,6 +361,12 @@
     <property name="act3" value="add_monster criniotherme,27,spyder_route5_tryphaena,5,10"/>
     <property name="act4" value="start_double_battle player,spyder_route5_tryphaena"/>
     <property name="act5" value="char_talk spyder_route5_tryphaena,post_battle_lose"/>
+    <property name="act6" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act7" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act8" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act9" value="set_variable gram_npc_spyder_route5_marc_answer:pending"/>
+    <property name="act10" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_route5_marc_answer"/>
+    <property name="act11" value="practice_feedback gram_hub_nominal,gram_npc_spyder_route5_marc_answer,Wegen der Reparatur,gram_npc_spyder_route5_marc_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_marc"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route5_tryphaena"/>
    </properties>
@@ -420,6 +450,12 @@
   <object id="68" name="Post Talk Sara" type="event" x="272" y="176" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route5_sara,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_trotz_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_trotz_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_trotz_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route5_sara_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_route5_sara_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_trotz_nominal,gram_npc_spyder_route5_sara_answer,Satz A,gram_npc_spyder_route5_sara_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_sara"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route5_sara"/>
    </properties>
@@ -427,6 +463,12 @@
   <object id="69" name="Post Talk Edith" type="event" x="272" y="192" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route5_edith,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_zustand_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_zustand_example"/>
+    <property name="act4" value="translated_dialog gram_hub_zustand_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route5_edith_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice ist geschlossen:wurde geschlossen:Weiter,gram_npc_spyder_route5_edith_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_zustand,gram_npc_spyder_route5_edith_answer,ist geschlossen,gram_npc_spyder_route5_edith_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_edith"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route5_edith"/>
    </properties>
@@ -434,6 +476,12 @@
   <object id="70" name="Post Talk Tryphaena" type="event" x="256" y="176" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route5_tryphaena,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_waehrend_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_waehrend_example"/>
+    <property name="act4" value="translated_dialog gram_hub_waehrend_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route5_tryphaena_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Während ich lernen:Während ich lerne:Weiter,gram_npc_spyder_route5_tryphaena_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_waehrend,gram_npc_spyder_route5_tryphaena_answer,Während ich lerne,gram_npc_spyder_route5_tryphaena_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_tryphaena"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route5_tryphaena"/>
    </properties>
@@ -441,6 +489,12 @@
   <object id="71" name="Post Talk Cleo" type="event" x="256" y="192" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route5_cleo,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_modal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_modal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_modal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route5_cleo_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice müssen geprüft:müssen geprüft werden:Weiter,gram_npc_spyder_route5_cleo_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_modal,gram_npc_spyder_route5_cleo_answer,müssen geprüft werden,gram_npc_spyder_route5_cleo_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_cleo"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route5_cleo"/>
    </properties>
@@ -448,6 +502,12 @@
   <object id="72" name="Post Talk Hunter" type="event" x="32" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route5_hunter,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_nebensatz_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nebensatz_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nebensatz_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route5_hunter_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird repariert:repariert wird:Weiter,gram_npc_spyder_route5_hunter_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nebensatz,gram_npc_spyder_route5_hunter_answer,repariert wird,gram_npc_spyder_route5_hunter_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_hunter"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route5_hunter"/>
    </properties>
@@ -468,7 +528,13 @@
     <property name="act6" value="screen_transition 1"/>
     <property name="act7" value="wait 0.5"/>
     <property name="act8" value="unlock_controls"/>
-    <property name="act90" value="translated_dialog spyder_output_nurse5"/>
+    <property name="act9" value="translated_dialog spyder_output_nurse5"/>
+    <property name="act10" value="translated_dialog gram_hub_partizip_rule"/>
+    <property name="act11" value="translated_dialog gram_hub_partizip_example"/>
+    <property name="act12" value="translated_dialog gram_hub_partizip_prompt"/>
+    <property name="act13" value="set_variable gram_npc_spyder_route5_nurse_answer:pending"/>
+    <property name="act14" value="translated_dialog_choice gewartete:wartende:Weiter,gram_npc_spyder_route5_nurse_answer"/>
+    <property name="act15" value="practice_feedback gram_hub_partizip,gram_npc_spyder_route5_nurse_answer,wartende,gram_npc_spyder_route5_nurse_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_nurse"/>
    </properties>
   </object>
@@ -485,6 +551,12 @@
     <property name="act3" value="add_monster memnomnom,25,spyder_route5_cleo,5,10"/>
     <property name="act4" value="start_double_battle player,spyder_route5_cleo"/>
     <property name="act5" value="char_talk spyder_route5_cleo,post_battle_lose"/>
+    <property name="act6" value="translated_dialog gram_hub_trans_perf_rule"/>
+    <property name="act7" value="translated_dialog gram_hub_trans_perf_example"/>
+    <property name="act8" value="translated_dialog gram_hub_trans_perf_prompt"/>
+    <property name="act9" value="set_variable gram_npc_spyder_route5_patra_answer:pending"/>
+    <property name="act10" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_route5_patra_answer"/>
+    <property name="act11" value="practice_feedback gram_hub_trans_perf,gram_npc_spyder_route5_patra_answer,Satz A,gram_npc_spyder_route5_patra_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_patra"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route5_cleo"/>
    </properties>
@@ -496,6 +568,12 @@
     <property name="act3" value="add_monster criniotherme,22,spyder_route5_tryphaena,5,10"/>
     <property name="act4" value="start_double_battle player,spyder_route5_tryphaena"/>
     <property name="act5" value="char_talk spyder_route5_tryphaena,post_battle_lose"/>
+    <property name="act6" value="translated_dialog gram_hub_waehrend_rule"/>
+    <property name="act7" value="translated_dialog gram_hub_waehrend_example"/>
+    <property name="act8" value="translated_dialog gram_hub_waehrend_prompt"/>
+    <property name="act9" value="set_variable gram_npc_spyder_route5_tryphaena_answer:pending"/>
+    <property name="act10" value="translated_dialog_choice Während ich lernen:Während ich lerne:Weiter,gram_npc_spyder_route5_tryphaena_answer"/>
+    <property name="act11" value="practice_feedback gram_hub_waehrend,gram_npc_spyder_route5_tryphaena_answer,Während ich lerne,gram_npc_spyder_route5_tryphaena_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_tryphaena"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route5_tryphaena"/>
    </properties>
@@ -509,6 +587,12 @@
   <object id="79" name="Post Talk Patra (Double Battle with Cleo)" type="event" x="288" y="192" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route5_cleo,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_trans_perf_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_trans_perf_example"/>
+    <property name="act4" value="translated_dialog gram_hub_trans_perf_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route5_patra_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_route5_patra_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_trans_perf,gram_npc_spyder_route5_patra_answer,Satz A,gram_npc_spyder_route5_patra_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_patra"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route5_cleo"/>
    </properties>
@@ -516,6 +600,12 @@
   <object id="80" name="Post Talk Marc" type="event" x="288" y="176" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route5_tryphaena,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route5_marc_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_route5_marc_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nominal,gram_npc_spyder_route5_marc_answer,Wegen der Reparatur,gram_npc_spyder_route5_marc_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_marc"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route5_tryphaena"/>
    </properties>

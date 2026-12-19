@@ -185,6 +185,12 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_route1_beachcomber"/>
     <property name="act2" value="char_run spyder_route1_bjorn"/>
+    <property name="act3" value="translated_dialog gram_hub_gegessen_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_gegessen_example"/>
+    <property name="act5" value="translated_dialog gram_hub_gegessen_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_route1_bjorn_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_route1_bjorn_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_gegessen,gram_npc_spyder_route1_bjorn_answer,hat gegessen,gram_npc_spyder_route1_bjorn_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route1_bjorn"/>
    </properties>
   </object>

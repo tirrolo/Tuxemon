@@ -204,6 +204,12 @@
     <property name="act2" value="add_item dojo_pass"/>
     <property name="act3" value="translated_dialog dojo_pass,,center,center,center"/>
     <property name="act4" value="set_variable dojomagician:yes"/>
+    <property name="act5" value="translated_dialog gram_hub_ohne_artikel_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_ohne_artikel_example"/>
+    <property name="act7" value="translated_dialog gram_hub_ohne_artikel_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_top_lenny_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Frischen:Frischer:Weiter,gram_npc_spyder_top_lenny_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_ohne_artikel,gram_npc_spyder_top_lenny_answer,Frischer,gram_npc_spyder_top_lenny_claimed,2,1"/>
     <property name="behav1" value="talk spyder_top_lenny"/>
     <property name="cond1" value="not variable_set dojomagician:yes"/>
    </properties>
@@ -234,6 +240,12 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_top_magician2"/>
     <property name="act2" value="translated_dialog spyder_top_magician3"/>
+    <property name="act3" value="translated_dialog gram_hub_ohne_artikel_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_ohne_artikel_example"/>
+    <property name="act5" value="translated_dialog gram_hub_ohne_artikel_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_top_lenny_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Frischen:Frischer:Weiter,gram_npc_spyder_top_lenny_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_ohne_artikel,gram_npc_spyder_top_lenny_answer,Frischer,gram_npc_spyder_top_lenny_claimed,2,1"/>
     <property name="behav1" value="talk spyder_top_lenny"/>
     <property name="cond1" value="is variable_set dojomagician:yes"/>
    </properties>
@@ -257,6 +269,12 @@
   <object id="60" name="Post Talk Jackson" type="event" x="96" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_top_jackson,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act4" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_top_jackson_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_top_jackson_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_top_jackson_answer,Satz A,gram_npc_spyder_top_jackson_claimed,2,1"/>
     <property name="behav1" value="talk spyder_top_jackson"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_top_jackson"/>
    </properties>
@@ -264,6 +282,12 @@
   <object id="61" name="Post Talk Russell" type="event" x="112" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_top_russell,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_rel_dat_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_rel_dat_example"/>
+    <property name="act4" value="translated_dialog gram_hub_rel_dat_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_top_russell_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice der:die:Weiter,gram_npc_spyder_top_russell_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_rel_dat,gram_npc_spyder_top_russell_answer,der,gram_npc_spyder_top_russell_claimed,2,1"/>
     <property name="behav1" value="talk spyder_top_russell"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_top_russell"/>
    </properties>
@@ -271,6 +295,12 @@
   <object id="62" name="Post Talk Mickey" type="event" x="128" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_top_mickey,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_dat_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_dat_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_dat_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_top_mickey_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice netten:nette:Weiter,gram_npc_spyder_top_mickey_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_dat_adj,gram_npc_spyder_top_mickey_answer,netten,gram_npc_spyder_top_mickey_claimed,2,1"/>
     <property name="behav1" value="talk spyder_top_mickey"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_top_mickey"/>
    </properties>
@@ -278,6 +308,12 @@
   <object id="63" name="Post Talk Ricardo" type="event" x="144" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_top_ricardo,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_dessen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_dessen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_dessen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_top_ricardo_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice deren:dessen:Weiter,gram_npc_spyder_top_ricardo_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_dessen,gram_npc_spyder_top_ricardo_answer,dessen,gram_npc_spyder_top_ricardo_claimed,2,1"/>
     <property name="behav1" value="talk spyder_top_ricardo"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_top_ricardo"/>
    </properties>

@@ -575,8 +575,14 @@
     <property name="act2" value="add_monster vivitrans,50,spyder_dryadsgrove_aquemini,5,10"/>
     <property name="act3" value="add_monster nudimind,50,spyder_dryadsgrove_aquemini,5,10"/>
     <property name="act4" value="add_monster noctalo,50,spyder_dryadsgrove_aquemini,5,10"/>
-    <property name="act5" value="start_battle player,spyder_dryadsgrove_aquemini"/>
-    <property name="act6" value="char_talk spyder_dryadsgrove_aquemini,post_battle_lose"/>
+    <property name="act5" value="translated_dialog gram_hub_nebensatz_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_nebensatz_example"/>
+    <property name="act7" value="translated_dialog gram_hub_nebensatz_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_dryadsgrove_aquemini_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice wird repariert:repariert wird:Weiter,gram_npc_spyder_dryadsgrove_aquemini_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_nebensatz,gram_npc_spyder_dryadsgrove_aquemini_answer,repariert wird,gram_npc_spyder_dryadsgrove_aquemini_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_dryadsgrove_aquemini"/>
+    <property name="act12" value="char_talk spyder_dryadsgrove_aquemini,post_battle_lose"/>
     <property name="behav1" value="talk spyder_dryadsgrove_aquemini"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dryadsgrove_aquemini"/>
    </properties>
@@ -606,8 +612,14 @@
     <property name="act2" value="add_monster vivicinder,50,spyder_dryadsgrove_ignatia,5,10"/>
     <property name="act3" value="add_monster masknake,50,spyder_dryadsgrove_ignatia,5,10"/>
     <property name="act4" value="add_monster criniotherme,50,spyder_dryadsgrove_ignatia,5,10"/>
-    <property name="act5" value="start_battle player,spyder_dryadsgrove_ignatia"/>
-    <property name="act6" value="char_talk spyder_dryadsgrove_ignatia,post_battle_lose"/>
+    <property name="act5" value="translated_dialog gram_hub_trans_perf_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_trans_perf_example"/>
+    <property name="act7" value="translated_dialog gram_hub_trans_perf_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_dryadsgrove_ignatia_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_dryadsgrove_ignatia_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_trans_perf,gram_npc_spyder_dryadsgrove_ignatia_answer,Satz A,gram_npc_spyder_dryadsgrove_ignatia_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_dryadsgrove_ignatia"/>
+    <property name="act12" value="char_talk spyder_dryadsgrove_ignatia,post_battle_lose"/>
     <property name="behav1" value="talk spyder_dryadsgrove_ignatia"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dryadsgrove_ignatia"/>
    </properties>
@@ -625,8 +637,14 @@
     <property name="act2" value="add_monster vivitron,50,spyder_dryadsgrove_petra,5,10"/>
     <property name="act3" value="add_monster sumchon,50,spyder_dryadsgrove_petra,5,10"/>
     <property name="act4" value="add_monster exapode,50,spyder_dryadsgrove_petra,5,10"/>
-    <property name="act5" value="start_battle player,spyder_dryadsgrove_petra"/>
-    <property name="act6" value="char_talk spyder_dryadsgrove_petra,post_battle_lose"/>
+    <property name="act5" value="translated_dialog gram_hub_trotz_nominal_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_trotz_nominal_example"/>
+    <property name="act7" value="translated_dialog gram_hub_trotz_nominal_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_dryadsgrove_petra_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_dryadsgrove_petra_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_trotz_nominal,gram_npc_spyder_dryadsgrove_petra_answer,Satz A,gram_npc_spyder_dryadsgrove_petra_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_dryadsgrove_petra"/>
+    <property name="act12" value="char_talk spyder_dryadsgrove_petra,post_battle_lose"/>
     <property name="behav1" value="talk spyder_dryadsgrove_petra"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dryadsgrove_petra"/>
    </properties>
@@ -644,8 +662,14 @@
     <property name="act2" value="add_monster viviphyta,50,spyder_dryadsgrove_sylvia,5,10"/>
     <property name="act3" value="add_monster dandylion,50,spyder_dryadsgrove_sylvia,5,10"/>
     <property name="act4" value="add_monster narcileaf,50,spyder_dryadsgrove_sylvia,5,10"/>
-    <property name="act5" value="start_battle player,spyder_dryadsgrove_sylvia"/>
-    <property name="act6" value="char_talk spyder_dryadsgrove_sylvia,post_battle_lose"/>
+    <property name="act5" value="translated_dialog gram_hub_waehrend_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_waehrend_example"/>
+    <property name="act7" value="translated_dialog gram_hub_waehrend_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_dryadsgrove_sylvia_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Während ich lernen:Während ich lerne:Weiter,gram_npc_spyder_dryadsgrove_sylvia_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_waehrend,gram_npc_spyder_dryadsgrove_sylvia_answer,Während ich lerne,gram_npc_spyder_dryadsgrove_sylvia_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_dryadsgrove_sylvia"/>
+    <property name="act12" value="char_talk spyder_dryadsgrove_sylvia,post_battle_lose"/>
     <property name="behav1" value="talk spyder_dryadsgrove_sylvia"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dryadsgrove_sylvia"/>
    </properties>
@@ -728,8 +752,14 @@
     <property name="act2" value="add_monster viviteel,50,spyder_dryadsgrove_ferris,5,10"/>
     <property name="act3" value="add_monster allagon,50,spyder_dryadsgrove_ferris,5,10"/>
     <property name="act4" value="add_monster araignee,50,spyder_dryadsgrove_ferris,5,10"/>
-    <property name="act5" value="start_battle player,spyder_dryadsgrove_ferris"/>
-    <property name="act6" value="char_talk spyder_dryadsgrove_ferris,post_battle_lose"/>
+    <property name="act5" value="translated_dialog gram_hub_partizip_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_partizip_example"/>
+    <property name="act7" value="translated_dialog gram_hub_partizip_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_dryadsgrove_ferris_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice gewartete:wartende:Weiter,gram_npc_spyder_dryadsgrove_ferris_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_partizip,gram_npc_spyder_dryadsgrove_ferris_answer,wartende,gram_npc_spyder_dryadsgrove_ferris_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_dryadsgrove_ferris"/>
+    <property name="act12" value="char_talk spyder_dryadsgrove_ferris,post_battle_lose"/>
     <property name="behav1" value="talk spyder_dryadsgrove_ferris"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dryadsgrove_ferris"/>
    </properties>
@@ -798,7 +828,13 @@
   <object id="266" name="Talk Boy Healthy" type="event" x="320" y="528" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_dryadsgrove_boy_healthy"/>
-    <property name="act2" value="translated_dialog_choice yes:no,ruff"/>
+    <property name="act2" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dryadsgrove_boy_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_dryadsgrove_boy_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nominal,gram_npc_spyder_dryadsgrove_boy_answer,Wegen der Reparatur,gram_npc_spyder_dryadsgrove_boy_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice yes:no,ruff"/>
     <property name="behav1" value="talk spyder_dryadsgrove_boy"/>
     <property name="cond1" value="is char_healed player"/>
     <property name="cond2" value="not variable_set ruff:yes"/>
@@ -826,6 +862,12 @@
   <object id="274" name="Talk Boy Not Healthy" type="event" x="336" y="528" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_dryadsgrove_boy_not_healthy"/>
+    <property name="act2" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dryadsgrove_boy_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_dryadsgrove_boy_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nominal,gram_npc_spyder_dryadsgrove_boy_answer,Wegen der Reparatur,gram_npc_spyder_dryadsgrove_boy_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dryadsgrove_boy"/>
     <property name="cond1" value="not char_healed player"/>
    </properties>
@@ -852,6 +894,12 @@
   <object id="277" name="Ruff Party No" type="event" x="352" y="544" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_dryadsgrove_boy_after"/>
+    <property name="act2" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dryadsgrove_boy_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_dryadsgrove_boy_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nominal,gram_npc_spyder_dryadsgrove_boy_answer,Wegen der Reparatur,gram_npc_spyder_dryadsgrove_boy_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dryadsgrove_boy"/>
     <property name="cond1" value="is variable_set ruff:proceed"/>
    </properties>
@@ -860,7 +908,13 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_dryadsgrove_boy_after"/>
     <property name="act2" value="translated_dialog spyder_dryadsgrove_boy_question"/>
-    <property name="act3" value="translated_dialog_choice yes:no,returnruff"/>
+    <property name="act3" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act5" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_dryadsgrove_boy_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_dryadsgrove_boy_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_nominal,gram_npc_spyder_dryadsgrove_boy_answer,Wegen der Reparatur,gram_npc_spyder_dryadsgrove_boy_claimed,2,1"/>
+    <property name="act9" value="translated_dialog_choice yes:no,returnruff"/>
     <property name="behav1" value="talk spyder_dryadsgrove_boy"/>
     <property name="cond1" value="is variable_set ruff:proceed"/>
     <property name="cond2" value="is has_monster player,wolffsky"/>

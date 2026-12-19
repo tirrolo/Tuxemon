@@ -156,6 +156,12 @@ events:
   Post Talk Carlos:
     actions:
     - char_talk spyder_cottontunnel_carlos,post_battle_lose
+    - translated_dialog gram_hub_als_rule
+    - translated_dialog gram_hub_als_example
+    - translated_dialog gram_hub_als_prompt
+    - set_variable gram_npc_spyder_cottontunnel_carlos_answer:pending
+    - translated_dialog_choice Als:Wenn:Weiter,gram_npc_spyder_cottontunnel_carlos_answer
+    - practice_feedback gram_hub_als,gram_npc_spyder_cottontunnel_carlos_answer,Als,gram_npc_spyder_cottontunnel_carlos_claimed,2,1
     behav:
     - talk spyder_cottontunnel_carlos
     conditions:
@@ -185,6 +191,12 @@ events:
   Talk Angry Brute:
     actions:
     - translated_dialog spyder_dragonscave_angrybrute1
+    - translated_dialog gram_hub_n_dekl_rule
+    - translated_dialog gram_hub_n_dekl_example
+    - translated_dialog gram_hub_n_dekl_prompt
+    - set_variable gram_npc_spyder_dragonscave_angrybrute_answer:pending
+    - translated_dialog_choice Kollegen:Kollege:Weiter,gram_npc_spyder_dragonscave_angrybrute_answer
+    - practice_feedback gram_hub_n_dekl,gram_npc_spyder_dragonscave_angrybrute_answer,Kollegen,gram_npc_spyder_dragonscave_angrybrute_claimed,2,1
     behav:
     - talk spyder_dragonscave_angrybrute
     type: event
@@ -195,6 +207,12 @@ events:
     - translated_dialog spyder_cottontunnel_benden1
     - set_variable cottontunnelbenden:yes
     - pathfind spyder_dragonscave_benden,2,8
+    - translated_dialog gram_hub_worauf_rule
+    - translated_dialog gram_hub_worauf_example
+    - translated_dialog gram_hub_worauf_prompt
+    - set_variable gram_npc_spyder_dragonscave_benden_answer:pending
+    - translated_dialog_choice Woran:Worauf:Weiter,gram_npc_spyder_dragonscave_benden_answer
+    - practice_feedback gram_hub_worauf,gram_npc_spyder_dragonscave_benden_answer,Worauf,gram_npc_spyder_dragonscave_benden_claimed,2,1
     - remove_npc spyder_dragonscave_benden
     - unlock_controls
     behav:
@@ -209,6 +227,12 @@ events:
     - translated_dialog spyder_cottontunnel_benden1
     - set_variable cottontunnelbenden:yes
     - pathfind spyder_dragonscave_benden,2,8
+    - translated_dialog gram_hub_worauf_rule
+    - translated_dialog gram_hub_worauf_example
+    - translated_dialog gram_hub_worauf_prompt
+    - set_variable gram_npc_spyder_dragonscave_benden_answer:pending
+    - translated_dialog_choice Woran:Worauf:Weiter,gram_npc_spyder_dragonscave_benden_answer
+    - practice_feedback gram_hub_worauf,gram_npc_spyder_dragonscave_benden_answer,Worauf,gram_npc_spyder_dragonscave_benden_claimed,2,1
     - remove_npc spyder_dragonscave_benden
     - unlock_controls
     behav:
@@ -237,6 +261,12 @@ events:
   Talk Concerned Brute:
     actions:
     - translated_dialog spyder_dragonscave_concernedbrute1
+    - translated_dialog gram_hub_mixed_adj_rule
+    - translated_dialog gram_hub_mixed_adj_example
+    - translated_dialog gram_hub_mixed_adj_prompt
+    - set_variable gram_npc_spyder_dragonscave_concernedbrute_answer:pending
+    - translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_dragonscave_concernedbrute_answer
+    - practice_feedback gram_hub_mixed_adj,gram_npc_spyder_dragonscave_concernedbrute_answer,Satz B,gram_npc_spyder_dragonscave_concernedbrute_claimed,2,1
     behav:
     - talk spyder_dragonscave_concernedbrute
     type: event
@@ -249,12 +279,24 @@ events:
   Talk Professor:
     actions:
     - translated_dialog spyder_cottontunnel_professor1
+    - translated_dialog gram_hub_wenn_rule
+    - translated_dialog gram_hub_wenn_example
+    - translated_dialog gram_hub_wenn_prompt
+    - set_variable gram_npc_spyder_cottontunnel_professor_answer:pending
+    - translated_dialog_choice als:wenn:Weiter,gram_npc_spyder_cottontunnel_professor_answer
+    - practice_feedback gram_hub_wenn,gram_npc_spyder_cottontunnel_professor_answer,wenn,gram_npc_spyder_cottontunnel_professor_claimed,2,1
     behav:
     - talk spyder_cottontunnel_professor
     type: event
   Talk ShopAssistant:
     actions:
     - translated_dialog spyder_cottontunnel_shopassistant1
+    - translated_dialog gram_hub_bevor_rule
+    - translated_dialog gram_hub_bevor_example
+    - translated_dialog gram_hub_bevor_prompt
+    - set_variable gram_npc_spyder_cottontunnel_shopassistant_answer:pending
+    - translated_dialog_choice Bevor wir losfahren:Bevor fahren wir los:Weiter,gram_npc_spyder_cottontunnel_shopassistant_answer
+    - practice_feedback gram_hub_bevor,gram_npc_spyder_cottontunnel_shopassistant_answer,Bevor wir losfahren,gram_npc_spyder_cottontunnel_shopassistant_claimed,2,1
     behav:
     - talk spyder_cottontunnel_shopassistant
     type: event

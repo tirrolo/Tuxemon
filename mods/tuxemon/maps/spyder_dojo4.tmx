@@ -71,13 +71,19 @@
   </object>
   <object id="24" name="Talk Thri" type="event" x="128" y="16" width="16" height="16">
    <properties>
-    <property name="act11" value="translated_dialog spyder_dojo_thri1"/>
-    <property name="act12" value="add_monster sampsage,35,spyder_dojo_thri,5,10"/>
-    <property name="act13" value="add_monster sampsack,35,spyder_dojo_thri,5,10"/>
-    <property name="act14" value="start_battle player,spyder_dojo_thri"/>
-    <property name="act31" value="translated_dialog spyder_dojo_thri2"/>
-    <property name="act32" value="translated_dialog_choice strength:strategy,thriquestion"/>
-    <property name="act35" value="set_variable dojothrichoice:yes"/>
+    <property name="act1" value="translated_dialog spyder_dojo_thri1"/>
+    <property name="act2" value="add_monster sampsage,35,spyder_dojo_thri,5,10"/>
+    <property name="act3" value="add_monster sampsack,35,spyder_dojo_thri,5,10"/>
+    <property name="act4" value="translated_dialog gram_hub_verbmix_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_verbmix_example"/>
+    <property name="act6" value="translated_dialog gram_hub_verbmix_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_dojo_thri_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_dojo_thri_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_verbmix,gram_npc_spyder_dojo_thri_answer,Satz A,gram_npc_spyder_dojo_thri_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_dojo_thri"/>
+    <property name="act11" value="translated_dialog spyder_dojo_thri2"/>
+    <property name="act12" value="translated_dialog_choice strength:strategy,thriquestion"/>
+    <property name="act13" value="set_variable dojothrichoice:yes"/>
     <property name="behav1" value="talk spyder_dojo_thri"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dojo_thri"/>
    </properties>

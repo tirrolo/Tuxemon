@@ -19,6 +19,12 @@ events:
     actions:
     - char_face shady_guy,player
     - translated_dialog shady_guy_dialog
+    - translated_dialog gram_hub_akk_adj_rule
+    - translated_dialog gram_hub_akk_adj_example
+    - translated_dialog gram_hub_akk_adj_prompt
+    - set_variable gram_npc_shady_guy_answer:pending
+    - translated_dialog_choice alten:alte:Weiter,gram_npc_shady_guy_answer
+    - practice_feedback gram_hub_akk_adj,gram_npc_shady_guy_answer,alten,gram_npc_shady_guy_claimed,2,1
     - translated_dialog_choice yes:no,shady
     behav:
     - talk shady_guy
@@ -47,6 +53,12 @@ events:
     actions:
     - char_face happy_guy,player
     - translated_dialog happy_guy_dialog
+    - translated_dialog gram_hub_ging_rule
+    - translated_dialog gram_hub_ging_example
+    - translated_dialog gram_hub_ging_prompt
+    - set_variable gram_npc_happy_guy_answer:pending
+    - translated_dialog_choice ging:gehte:Weiter,gram_npc_happy_guy_answer
+    - practice_feedback gram_hub_ging,gram_npc_happy_guy_answer,ging,gram_npc_happy_guy_claimed,2,1
     - translated_dialog_choice yes:no,happy
     behav:
     - talk happy_guy
@@ -160,6 +172,12 @@ events:
   Lovelace Offers Feeder Swap:
     actions:
     - translated_dialog spyder_candycafe_lovelace_swap_transmitter
+    - translated_dialog gram_hub_verbmix_rule
+    - translated_dialog gram_hub_verbmix_example
+    - translated_dialog gram_hub_verbmix_prompt
+    - set_variable gram_npc_spyder_candycafe_lovelace_answer:pending
+    - translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_candycafe_lovelace_answer
+    - practice_feedback gram_hub_verbmix,gram_npc_spyder_candycafe_lovelace_answer,Satz A,gram_npc_spyder_candycafe_lovelace_claimed,2,1
     - translated_dialog_choice yes:no,invention_swap_feeder
     behav:
     - talk spyder_candycafe_lovelace
@@ -170,6 +188,12 @@ events:
   Lovelace Offers Invention:
     actions:
     - translated_dialog spyder_candycafe_lovelace_intro
+    - translated_dialog gram_hub_verbmix_rule
+    - translated_dialog gram_hub_verbmix_example
+    - translated_dialog gram_hub_verbmix_prompt
+    - set_variable gram_npc_spyder_candycafe_lovelace_answer:pending
+    - translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_candycafe_lovelace_answer
+    - practice_feedback gram_hub_verbmix,gram_npc_spyder_candycafe_lovelace_answer,Satz A,gram_npc_spyder_candycafe_lovelace_claimed,2,1
     - translated_dialog_choice xp_transmitter:xp_feeder,invention_choice
     behav:
     - talk spyder_candycafe_lovelace
@@ -179,6 +203,12 @@ events:
   Lovelace Offers Transmitter Swap:
     actions:
     - translated_dialog spyder_candycafe_lovelace_swap_feeder
+    - translated_dialog gram_hub_verbmix_rule
+    - translated_dialog gram_hub_verbmix_example
+    - translated_dialog gram_hub_verbmix_prompt
+    - set_variable gram_npc_spyder_candycafe_lovelace_answer:pending
+    - translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_candycafe_lovelace_answer
+    - practice_feedback gram_hub_verbmix,gram_npc_spyder_candycafe_lovelace_answer,Satz A,gram_npc_spyder_candycafe_lovelace_claimed,2,1
     - translated_dialog_choice yes:no,invention_swap_transmitter
     behav:
     - talk spyder_candycafe_lovelace
@@ -207,6 +237,12 @@ events:
   Lovelace While Equipped:
     actions:
     - translated_dialog spyder_candycafe_lovelace_equipped
+    - translated_dialog gram_hub_verbmix_rule
+    - translated_dialog gram_hub_verbmix_example
+    - translated_dialog gram_hub_verbmix_prompt
+    - set_variable gram_npc_spyder_candycafe_lovelace_answer:pending
+    - translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_candycafe_lovelace_answer
+    - practice_feedback gram_hub_verbmix,gram_npc_spyder_candycafe_lovelace_answer,Satz A,gram_npc_spyder_candycafe_lovelace_claimed,2,1
     behav:
     - talk spyder_candycafe_lovelace
     conditions:

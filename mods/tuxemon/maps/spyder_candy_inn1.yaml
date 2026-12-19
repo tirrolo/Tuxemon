@@ -59,24 +59,43 @@ events:
   Talk Guard:
     actions:
     - translated_dialog spyder_candyinn_henrik1
+    - translated_dialog gram_hub_ersatz_rule
+    - translated_dialog gram_hub_ersatz_example
+    - translated_dialog gram_hub_ersatz_prompt
+    - set_variable gram_npc_spyder_candy_henrik_answer:pending
+    - translated_dialog_choice hat trainiert müssen:hat trainieren müssen:Weiter,gram_npc_spyder_candy_henrik_answer
+    - practice_feedback gram_hub_ersatz,gram_npc_spyder_candy_henrik_answer,hat trainieren müssen,gram_npc_spyder_candy_henrik_claimed,2,1
     behav:
     - talk spyder_candy_henrik
     type: event
   Talk Maniac:
     actions:
     - translated_dialog spyder_candyinn_bob1
+    - translated_dialog gram_hub_dat_adj_rule
+    - translated_dialog gram_hub_dat_adj_example
+    - translated_dialog gram_hub_dat_adj_prompt
+    - set_variable gram_npc_spyder_candyinn_bob_answer:pending
+    - translated_dialog_choice netten:nette:Weiter,gram_npc_spyder_candyinn_bob_answer
+    - practice_feedback gram_hub_dat_adj,gram_npc_spyder_candyinn_bob_answer,netten,gram_npc_spyder_candyinn_bob_claimed,2,1
     behav:
     - talk spyder_candyinn_bob
     type: event
   Talk Pirate:
     actions:
     - translated_dialog spyder_candyinn_lyle1
+    - translated_dialog gram_hub_genitiv_rule
+    - translated_dialog gram_hub_genitiv_example
+    - translated_dialog gram_hub_genitiv_prompt
+    - set_variable gram_npc_spyder_candyinn_lyle_answer:pending
+    - translated_dialog_choice starkem:starken:Weiter,gram_npc_spyder_candyinn_lyle_answer
+    - practice_feedback gram_hub_genitiv,gram_npc_spyder_candyinn_lyle_answer,starken,gram_npc_spyder_candyinn_lyle_claimed,2,1
     behav:
     - talk spyder_candyinn_lyle
     type: event
   Talk Prof:
     actions:
     - translated_dialog spyder_candyinn_prof1
+    - set_variable gram_formats_topic:Fehlersuche
     behav:
     - talk spyder_candyinn_prof
     type: event
@@ -92,3 +111,166 @@ events:
     width: 3
     x: 10
     y: 11
+  "Grammar formats Fehlersuche start":
+    actions:
+    - "set_variable gram_formats_topic:done"
+    - "translated_dialog gram_formats_helfen_fehler_rule"
+    - "translated_dialog gram_formats_helfen_fehler_example"
+    - "translated_dialog gram_formats_helfen_fehler_prompt1"
+    - "set_variable gram_formats_helfen_fehler_part1:pending"
+    - "translated_dialog_choice der am Hafen wartet:den freundlichen Trainer:Weiter,gram_formats_helfen_fehler_part1"
+    conditions:
+    - "is variable_set gram_formats_topic:Fehlersuche"
+    type: event
+  "gram_formats_helfen_fehler first step correct":
+    actions:
+    - "set_variable gram_formats_helfen_fehler_part1:done"
+    - "translated_dialog gram_formats_helfen_fehler_prompt2"
+    - "set_variable gram_formats_helfen_fehler_part2:pending"
+    - "translated_dialog_choice dem freundlichen Trainer:den freundlichen Trainer:Weiter,gram_formats_helfen_fehler_part2"
+    conditions:
+    - "is variable_set gram_formats_helfen_fehler_part1:den freundlichen Trainer"
+    type: event
+  "gram_formats_helfen_fehler first step wrong with penalty":
+    actions:
+    - "translated_dialog gram_formats_helfen_fehler_wrong1"
+    - "modify_money player,-5"
+    - "set_variable gram_formats_helfen_fehler_part1:done"
+    - "translated_dialog gram_formats_passiv_fehler_rule"
+    - "translated_dialog gram_formats_passiv_fehler_example"
+    - "translated_dialog gram_formats_passiv_fehler_prompt1"
+    - "set_variable gram_formats_passiv_fehler_part1:pending"
+    - "translated_dialog_choice müssen geprüft worden:Die Karten:Weiter,gram_formats_passiv_fehler_part1"
+    conditions:
+    - "is variable_set gram_formats_helfen_fehler_part1:der am Hafen wartet"
+    - "is money_is player,greater_or_equal,5"
+    type: event
+  "gram_formats_helfen_fehler first step wrong at money floor":
+    actions:
+    - "translated_dialog gram_formats_helfen_fehler_wrong1"
+    - "set_variable gram_formats_helfen_fehler_part1:done"
+    - "translated_dialog gram_formats_passiv_fehler_rule"
+    - "translated_dialog gram_formats_passiv_fehler_example"
+    - "translated_dialog gram_formats_passiv_fehler_prompt1"
+    - "set_variable gram_formats_passiv_fehler_part1:pending"
+    - "translated_dialog_choice müssen geprüft worden:Die Karten:Weiter,gram_formats_passiv_fehler_part1"
+    conditions:
+    - "is variable_set gram_formats_helfen_fehler_part1:der am Hafen wartet"
+    - "is money_is player,less_than,5"
+    type: event
+  "gram_formats_helfen_fehler first correct":
+    actions:
+    - "translated_dialog gram_formats_helfen_fehler_correct"
+    - "modify_money player,10"
+    - "set_variable gram_formats_helfen_fehler_claimed:yes"
+    - "set_variable gram_formats_helfen_fehler_part2:done"
+    - "translated_dialog gram_formats_passiv_fehler_rule"
+    - "translated_dialog gram_formats_passiv_fehler_example"
+    - "translated_dialog gram_formats_passiv_fehler_prompt1"
+    - "set_variable gram_formats_passiv_fehler_part1:pending"
+    - "translated_dialog_choice müssen geprüft worden:Die Karten:Weiter,gram_formats_passiv_fehler_part1"
+    conditions:
+    - "is variable_set gram_formats_helfen_fehler_part2:dem freundlichen Trainer"
+    - "not variable_set gram_formats_helfen_fehler_claimed:yes"
+    type: event
+  "gram_formats_helfen_fehler repeated correct":
+    actions:
+    - "translated_dialog gram_formats_helfen_fehler_correct"
+    - "set_variable gram_formats_helfen_fehler_part2:done"
+    - "translated_dialog gram_formats_passiv_fehler_rule"
+    - "translated_dialog gram_formats_passiv_fehler_example"
+    - "translated_dialog gram_formats_passiv_fehler_prompt1"
+    - "set_variable gram_formats_passiv_fehler_part1:pending"
+    - "translated_dialog_choice müssen geprüft worden:Die Karten:Weiter,gram_formats_passiv_fehler_part1"
+    conditions:
+    - "is variable_set gram_formats_helfen_fehler_part2:dem freundlichen Trainer"
+    - "is variable_set gram_formats_helfen_fehler_claimed:yes"
+    type: event
+  "gram_formats_helfen_fehler second step wrong with penalty":
+    actions:
+    - "translated_dialog gram_formats_helfen_fehler_wrong2"
+    - "modify_money player,-5"
+    - "set_variable gram_formats_helfen_fehler_part2:done"
+    - "translated_dialog gram_formats_passiv_fehler_rule"
+    - "translated_dialog gram_formats_passiv_fehler_example"
+    - "translated_dialog gram_formats_passiv_fehler_prompt1"
+    - "set_variable gram_formats_passiv_fehler_part1:pending"
+    - "translated_dialog_choice müssen geprüft worden:Die Karten:Weiter,gram_formats_passiv_fehler_part1"
+    conditions:
+    - "is variable_set gram_formats_helfen_fehler_part2:den freundlichen Trainer"
+    - "is money_is player,greater_or_equal,5"
+    type: event
+  "gram_formats_helfen_fehler second step wrong at money floor":
+    actions:
+    - "translated_dialog gram_formats_helfen_fehler_wrong2"
+    - "set_variable gram_formats_helfen_fehler_part2:done"
+    - "translated_dialog gram_formats_passiv_fehler_rule"
+    - "translated_dialog gram_formats_passiv_fehler_example"
+    - "translated_dialog gram_formats_passiv_fehler_prompt1"
+    - "set_variable gram_formats_passiv_fehler_part1:pending"
+    - "translated_dialog_choice müssen geprüft worden:Die Karten:Weiter,gram_formats_passiv_fehler_part1"
+    conditions:
+    - "is variable_set gram_formats_helfen_fehler_part2:den freundlichen Trainer"
+    - "is money_is player,less_than,5"
+    type: event
+  "gram_formats_passiv_fehler first step correct":
+    actions:
+    - "set_variable gram_formats_passiv_fehler_part1:done"
+    - "translated_dialog gram_formats_passiv_fehler_prompt2"
+    - "set_variable gram_formats_passiv_fehler_part2:pending"
+    - "translated_dialog_choice müssen prüfen werden:müssen geprüft werden:Weiter,gram_formats_passiv_fehler_part2"
+    conditions:
+    - "is variable_set gram_formats_passiv_fehler_part1:müssen geprüft worden"
+    type: event
+  "gram_formats_passiv_fehler first step wrong with penalty":
+    actions:
+    - "translated_dialog gram_formats_passiv_fehler_wrong1"
+    - "modify_money player,-5"
+    - "set_variable gram_formats_passiv_fehler_part1:done"
+    conditions:
+    - "is variable_set gram_formats_passiv_fehler_part1:Die Karten"
+    - "is money_is player,greater_or_equal,5"
+    type: event
+  "gram_formats_passiv_fehler first step wrong at money floor":
+    actions:
+    - "translated_dialog gram_formats_passiv_fehler_wrong1"
+    - "set_variable gram_formats_passiv_fehler_part1:done"
+    conditions:
+    - "is variable_set gram_formats_passiv_fehler_part1:Die Karten"
+    - "is money_is player,less_than,5"
+    type: event
+  "gram_formats_passiv_fehler first correct":
+    actions:
+    - "translated_dialog gram_formats_passiv_fehler_correct"
+    - "modify_money player,10"
+    - "set_variable gram_formats_passiv_fehler_claimed:yes"
+    - "set_variable gram_formats_passiv_fehler_part2:done"
+    conditions:
+    - "is variable_set gram_formats_passiv_fehler_part2:müssen geprüft werden"
+    - "not variable_set gram_formats_passiv_fehler_claimed:yes"
+    type: event
+  "gram_formats_passiv_fehler repeated correct":
+    actions:
+    - "translated_dialog gram_formats_passiv_fehler_correct"
+    - "set_variable gram_formats_passiv_fehler_part2:done"
+    conditions:
+    - "is variable_set gram_formats_passiv_fehler_part2:müssen geprüft werden"
+    - "is variable_set gram_formats_passiv_fehler_claimed:yes"
+    type: event
+  "gram_formats_passiv_fehler second step wrong with penalty":
+    actions:
+    - "translated_dialog gram_formats_passiv_fehler_wrong2"
+    - "modify_money player,-5"
+    - "set_variable gram_formats_passiv_fehler_part2:done"
+    conditions:
+    - "is variable_set gram_formats_passiv_fehler_part2:müssen prüfen werden"
+    - "is money_is player,greater_or_equal,5"
+    type: event
+  "gram_formats_passiv_fehler second step wrong at money floor":
+    actions:
+    - "translated_dialog gram_formats_passiv_fehler_wrong2"
+    - "set_variable gram_formats_passiv_fehler_part2:done"
+    conditions:
+    - "is variable_set gram_formats_passiv_fehler_part2:müssen prüfen werden"
+    - "is money_is player,less_than,5"
+    type: event

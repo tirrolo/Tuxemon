@@ -130,12 +130,18 @@
   </object>
   <object id="40" name="Talk Bravo" type="event" x="192" y="32" width="16" height="16">
    <properties>
-    <property name="act10" value="char_talk spyder_wayfarer1_bravo,pre_battle"/>
-    <property name="act11" value="add_monster elofly,12,spyder_wayfarer1_bravo,5,10"/>
-    <property name="act12" value="add_monster flacono,12,spyder_wayfarer1_bravo,5,10"/>
-    <property name="act13" value="char_plague spyderbite,infected,spyder_wayfarer1_bravo"/>
-    <property name="act14" value="start_battle player,spyder_wayfarer1_bravo"/>
-    <property name="act15" value="char_talk spyder_wayfarer1_bravo,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_wayfarer1_bravo,pre_battle"/>
+    <property name="act2" value="add_monster elofly,12,spyder_wayfarer1_bravo,5,10"/>
+    <property name="act3" value="add_monster flacono,12,spyder_wayfarer1_bravo,5,10"/>
+    <property name="act4" value="char_plague spyderbite,infected,spyder_wayfarer1_bravo"/>
+    <property name="act5" value="translated_dialog gram_hub_jedesto_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_jedesto_example"/>
+    <property name="act7" value="translated_dialog gram_hub_jedesto_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_wayfarer1_bravo_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Je mehr ich übe:Desto mehr ich übe:Weiter,gram_npc_spyder_wayfarer1_bravo_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_jedesto,gram_npc_spyder_wayfarer1_bravo_answer,Je mehr ich übe,gram_npc_spyder_wayfarer1_bravo_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_wayfarer1_bravo"/>
+    <property name="act12" value="char_talk spyder_wayfarer1_bravo,post_battle_lose"/>
     <property name="behav1" value="talk spyder_wayfarer1_bravo"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_wayfarer1_bravo"/>
    </properties>
@@ -148,13 +154,19 @@
   </object>
   <object id="42" name="Talk James" type="event" x="128" y="112" width="16" height="16">
    <properties>
-    <property name="act10" value="char_talk spyder_wayfarer1_james,pre_battle"/>
-    <property name="act11" value="add_monster botbot,12,spyder_wayfarer1_james,5,10"/>
-    <property name="act12" value="add_monster picc,12,spyder_wayfarer1_james,5,10"/>
-    <property name="act13" value="add_monster b_ver_1,12,spyder_wayfarer1_james,5,10"/>
-    <property name="act14" value="char_plague spyderbite,infected,spyder_wayfarer1_james"/>
-    <property name="act15" value="start_battle player,spyder_wayfarer1_james"/>
-    <property name="act16" value="char_talk spyder_wayfarer1_james,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_wayfarer1_james,pre_battle"/>
+    <property name="act2" value="add_monster botbot,12,spyder_wayfarer1_james,5,10"/>
+    <property name="act3" value="add_monster picc,12,spyder_wayfarer1_james,5,10"/>
+    <property name="act4" value="add_monster b_ver_1,12,spyder_wayfarer1_james,5,10"/>
+    <property name="act5" value="char_plague spyderbite,infected,spyder_wayfarer1_james"/>
+    <property name="act6" value="translated_dialog gram_hub_alsob_rule"/>
+    <property name="act7" value="translated_dialog gram_hub_alsob_example"/>
+    <property name="act8" value="translated_dialog gram_hub_alsob_prompt"/>
+    <property name="act9" value="set_variable gram_npc_spyder_wayfarer1_james_answer:pending"/>
+    <property name="act10" value="translated_dialog_choice als ob er weiß alles:als ob er alles wüsste:Weiter,gram_npc_spyder_wayfarer1_james_answer"/>
+    <property name="act11" value="practice_feedback gram_hub_alsob,gram_npc_spyder_wayfarer1_james_answer,als ob er alles wüsste,gram_npc_spyder_wayfarer1_james_claimed,2,1"/>
+    <property name="act12" value="start_battle player,spyder_wayfarer1_james"/>
+    <property name="act13" value="char_talk spyder_wayfarer1_james,post_battle_lose"/>
     <property name="behav1" value="talk spyder_wayfarer1_james"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_wayfarer1_james"/>
    </properties>
@@ -191,13 +203,25 @@
   <object id="51" name="Post Talk James" type="event" x="128" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_wayfarer1_james,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_alsob_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_alsob_example"/>
+    <property name="act4" value="translated_dialog gram_hub_alsob_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_wayfarer1_james_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice als ob er weiß alles:als ob er alles wüsste:Weiter,gram_npc_spyder_wayfarer1_james_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_alsob,gram_npc_spyder_wayfarer1_james_answer,als ob er alles wüsste,gram_npc_spyder_wayfarer1_james_claimed,2,1"/>
     <property name="behav1" value="talk spyder_wayfarer1_james"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_wayfarer1_james"/>
    </properties>
   </object>
   <object id="52" name="Post Talk Bravo" type="event" x="192" y="16" width="16" height="16">
    <properties>
-    <property name="act10" value="char_talk spyder_wayfarer1_bravo,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_wayfarer1_bravo,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_jedesto_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_jedesto_example"/>
+    <property name="act4" value="translated_dialog gram_hub_jedesto_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_wayfarer1_bravo_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Je mehr ich übe:Desto mehr ich übe:Weiter,gram_npc_spyder_wayfarer1_bravo_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_jedesto,gram_npc_spyder_wayfarer1_bravo_answer,Je mehr ich übe,gram_npc_spyder_wayfarer1_bravo_claimed,2,1"/>
     <property name="behav1" value="talk spyder_wayfarer1_bravo"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_wayfarer1_bravo"/>
    </properties>

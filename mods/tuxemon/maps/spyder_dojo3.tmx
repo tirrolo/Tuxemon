@@ -138,85 +138,115 @@
   </object>
   <object id="28" name="Talk Saturn" type="event" x="128" y="0" width="16" height="16">
    <properties>
-    <property name="act11" value="char_talk spyder_dojo_saturn,pre_battle"/>
-    <property name="act12" value="add_monster hampotamos,30,spyder_dojo_saturn,5,10"/>
-    <property name="act13" value="add_monster baobaraffe,30,spyder_dojo_saturn,5,10"/>
-    <property name="act14" value="add_monster shnark,30,spyder_dojo_saturn,5,10"/>
-    <property name="act15" value="add_monster sludgehog,30,spyder_dojo_saturn,5,10"/>
-    <property name="act16" value="start_battle player,spyder_dojo_saturn"/>
-    <property name="act17" value="char_talk spyder_dojo_saturn,post_battle_lose"/>
-    <property name="act20" value="set_monster_health"/>
-    <property name="act30" value="set_monster_status"/>
-    <property name="act40" value="add_item tm_all_in"/>
-    <property name="act41" value="translated_dialog tm_all_in,,center,center,center"/>
+    <property name="act1" value="char_talk spyder_dojo_saturn,pre_battle"/>
+    <property name="act2" value="add_monster hampotamos,30,spyder_dojo_saturn,5,10"/>
+    <property name="act3" value="add_monster baobaraffe,30,spyder_dojo_saturn,5,10"/>
+    <property name="act4" value="add_monster shnark,30,spyder_dojo_saturn,5,10"/>
+    <property name="act5" value="add_monster sludgehog,30,spyder_dojo_saturn,5,10"/>
+    <property name="act6" value="translated_dialog gram_hub_plusquam_rule"/>
+    <property name="act7" value="translated_dialog gram_hub_plusquam_example"/>
+    <property name="act8" value="translated_dialog gram_hub_plusquam_prompt"/>
+    <property name="act9" value="set_variable gram_npc_spyder_dojo_saturn_answer:pending"/>
+    <property name="act10" value="translated_dialog_choice gelernt hatte:gelernt war:Weiter,gram_npc_spyder_dojo_saturn_answer"/>
+    <property name="act11" value="practice_feedback gram_hub_plusquam,gram_npc_spyder_dojo_saturn_answer,gelernt hatte,gram_npc_spyder_dojo_saturn_claimed,2,1"/>
+    <property name="act12" value="start_battle player,spyder_dojo_saturn"/>
+    <property name="act13" value="char_talk spyder_dojo_saturn,post_battle_lose"/>
+    <property name="act14" value="set_monster_health"/>
+    <property name="act15" value="set_monster_status"/>
+    <property name="act16" value="add_item tm_all_in"/>
+    <property name="act17" value="translated_dialog tm_all_in,,center,center,center"/>
     <property name="behav1" value="talk spyder_dojo_saturn"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dojo_saturn"/>
    </properties>
   </object>
   <object id="29" name="Talk Hephastus" type="event" x="144" y="0" width="16" height="16">
    <properties>
-    <property name="act11" value="char_talk spyder_dojo_hephastus,pre_battle"/>
-    <property name="act12" value="add_monster mystikapi,30,spyder_dojo_hephastus,5,10"/>
-    <property name="act13" value="add_monster lightmare,30,spyder_dojo_hephastus,5,10"/>
-    <property name="act14" value="add_monster cocrune,30,spyder_dojo_hephastus,5,10"/>
-    <property name="act15" value="add_monster embra,30,spyder_dojo_hephastus,5,10"/>
-    <property name="act16" value="start_battle player,spyder_dojo_hephastus"/>
-    <property name="act17" value="char_talk spyder_dojo_hephastus,post_battle_lose"/>
-    <property name="act20" value="set_monster_health"/>
-    <property name="act30" value="set_monster_status"/>
-    <property name="act40" value="add_item tm_blade"/>
-    <property name="act41" value="translated_dialog tm_blade,,center,center,center"/>
+    <property name="act1" value="char_talk spyder_dojo_hephastus,pre_battle"/>
+    <property name="act2" value="add_monster mystikapi,30,spyder_dojo_hephastus,5,10"/>
+    <property name="act3" value="add_monster lightmare,30,spyder_dojo_hephastus,5,10"/>
+    <property name="act4" value="add_monster cocrune,30,spyder_dojo_hephastus,5,10"/>
+    <property name="act5" value="add_monster embra,30,spyder_dojo_hephastus,5,10"/>
+    <property name="act6" value="translated_dialog gram_hub_gegessen_rule"/>
+    <property name="act7" value="translated_dialog gram_hub_gegessen_example"/>
+    <property name="act8" value="translated_dialog gram_hub_gegessen_prompt"/>
+    <property name="act9" value="set_variable gram_npc_spyder_dojo_hephastus_answer:pending"/>
+    <property name="act10" value="translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_dojo_hephastus_answer"/>
+    <property name="act11" value="practice_feedback gram_hub_gegessen,gram_npc_spyder_dojo_hephastus_answer,hat gegessen,gram_npc_spyder_dojo_hephastus_claimed,2,1"/>
+    <property name="act12" value="start_battle player,spyder_dojo_hephastus"/>
+    <property name="act13" value="char_talk spyder_dojo_hephastus,post_battle_lose"/>
+    <property name="act14" value="set_monster_health"/>
+    <property name="act15" value="set_monster_status"/>
+    <property name="act16" value="add_item tm_blade"/>
+    <property name="act17" value="translated_dialog tm_blade,,center,center,center"/>
     <property name="behav1" value="talk spyder_dojo_hephastus"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dojo_hephastus"/>
    </properties>
   </object>
   <object id="19" name="Talk Hermes" type="event" x="160" y="0" width="16" height="16">
    <properties>
-    <property name="act11" value="char_talk spyder_dojo_hermes,pre_battle"/>
-    <property name="act12" value="add_monster capiti,30,spyder_dojo_hermes,5,10"/>
-    <property name="act13" value="add_monster graffiki,30,spyder_dojo_hermes,5,10"/>
-    <property name="act14" value="add_monster volcoli,30,spyder_dojo_hermes,5,10"/>
-    <property name="act15" value="add_monster eaglace,30,spyder_dojo_hermes,5,10"/>
-    <property name="act16" value="start_battle player,spyder_dojo_hermes"/>
-    <property name="act17" value="char_talk spyder_dojo_hermes,post_battle_lose"/>
-    <property name="act20" value="set_monster_health"/>
-    <property name="act30" value="set_monster_status"/>
-    <property name="act40" value="add_item tm_panjandrum"/>
-    <property name="act41" value="translated_dialog tm_panjandrum,,center,center,center"/>
+    <property name="act1" value="char_talk spyder_dojo_hermes,pre_battle"/>
+    <property name="act2" value="add_monster capiti,30,spyder_dojo_hermes,5,10"/>
+    <property name="act3" value="add_monster graffiki,30,spyder_dojo_hermes,5,10"/>
+    <property name="act4" value="add_monster volcoli,30,spyder_dojo_hermes,5,10"/>
+    <property name="act5" value="add_monster eaglace,30,spyder_dojo_hermes,5,10"/>
+    <property name="act6" value="translated_dialog gram_hub_gelaufen_rule"/>
+    <property name="act7" value="translated_dialog gram_hub_gelaufen_example"/>
+    <property name="act8" value="translated_dialog gram_hub_gelaufen_prompt"/>
+    <property name="act9" value="set_variable gram_npc_spyder_dojo_hermes_answer:pending"/>
+    <property name="act10" value="translated_dialog_choice sind gelaufen:haben gelaufen:Weiter,gram_npc_spyder_dojo_hermes_answer"/>
+    <property name="act11" value="practice_feedback gram_hub_gelaufen,gram_npc_spyder_dojo_hermes_answer,sind gelaufen,gram_npc_spyder_dojo_hermes_claimed,2,1"/>
+    <property name="act12" value="start_battle player,spyder_dojo_hermes"/>
+    <property name="act13" value="char_talk spyder_dojo_hermes,post_battle_lose"/>
+    <property name="act14" value="set_monster_health"/>
+    <property name="act15" value="set_monster_status"/>
+    <property name="act16" value="add_item tm_panjandrum"/>
+    <property name="act17" value="translated_dialog tm_panjandrum,,center,center,center"/>
     <property name="behav1" value="talk spyder_dojo_hermes"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dojo_hermes"/>
    </properties>
   </object>
   <object id="13" name="Talk Orion" type="event" x="176" y="0" width="16" height="16">
    <properties>
-    <property name="act11" value="char_talk spyder_dojo_orion,pre_battle"/>
-    <property name="act12" value="add_monster skwib,30,spyder_dojo_orion,5,10"/>
-    <property name="act13" value="add_monster miaownolith,30,spyder_dojo_orion,5,10"/>
-    <property name="act14" value="add_monster grimachin,30,spyder_dojo_orion,5,10"/>
-    <property name="act15" value="add_monster drashimi,30,spyder_dojo_orion,5,10"/>
-    <property name="act16" value="start_battle player,spyder_dojo_orion"/>
-    <property name="act17" value="char_talk spyder_dojo_orion,post_battle_lose"/>
-    <property name="act20" value="set_monster_health"/>
-    <property name="act30" value="set_monster_status"/>
-    <property name="act40" value="add_item tm_shadow_boxing"/>
-    <property name="act41" value="translated_dialog tm_shadow_boxing,,center,center,center"/>
+    <property name="act1" value="char_talk spyder_dojo_orion,pre_battle"/>
+    <property name="act2" value="add_monster skwib,30,spyder_dojo_orion,5,10"/>
+    <property name="act3" value="add_monster miaownolith,30,spyder_dojo_orion,5,10"/>
+    <property name="act4" value="add_monster grimachin,30,spyder_dojo_orion,5,10"/>
+    <property name="act5" value="add_monster drashimi,30,spyder_dojo_orion,5,10"/>
+    <property name="act6" value="translated_dialog gram_hub_kaeme_rule"/>
+    <property name="act7" value="translated_dialog gram_hub_kaeme_example"/>
+    <property name="act8" value="translated_dialog gram_hub_kaeme_prompt"/>
+    <property name="act9" value="set_variable gram_npc_spyder_dojo_orion_answer:pending"/>
+    <property name="act10" value="translated_dialog_choice kam:käme:Weiter,gram_npc_spyder_dojo_orion_answer"/>
+    <property name="act11" value="practice_feedback gram_hub_kaeme,gram_npc_spyder_dojo_orion_answer,käme,gram_npc_spyder_dojo_orion_claimed,2,1"/>
+    <property name="act12" value="start_battle player,spyder_dojo_orion"/>
+    <property name="act13" value="char_talk spyder_dojo_orion,post_battle_lose"/>
+    <property name="act14" value="set_monster_health"/>
+    <property name="act15" value="set_monster_status"/>
+    <property name="act16" value="add_item tm_shadow_boxing"/>
+    <property name="act17" value="translated_dialog tm_shadow_boxing,,center,center,center"/>
     <property name="behav1" value="talk spyder_dojo_orion"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dojo_orion"/>
    </properties>
   </object>
   <object id="39" name="Talk Ares" type="event" x="192" y="0" width="16" height="16">
    <properties>
-    <property name="act01" value="char_talk spyder_dojo_ares,pre_battle"/>
-    <property name="act02" value="add_monster urcine,30,spyder_dojo_ares,5,10"/>
-    <property name="act03" value="add_monster flambear,30,spyder_dojo_ares,5,10"/>
-    <property name="act04" value="add_monster boltnu,30,spyder_dojo_ares,5,10"/>
-    <property name="act05" value="add_monster tourbidi,30,spyder_dojo_ares,5,10"/>
-    <property name="act08" value="start_battle player,spyder_dojo_ares"/>
-    <property name="act09" value="char_talk spyder_dojo_ares,post_battle_lose"/>
-    <property name="act20" value="set_monster_health"/>
-    <property name="act30" value="set_monster_status"/>
-    <property name="act40" value="add_item tm_scope"/>
-    <property name="act41" value="translated_dialog tm_scope,,center,center,center"/>
+    <property name="act1" value="char_talk spyder_dojo_ares,pre_battle"/>
+    <property name="act2" value="add_monster urcine,30,spyder_dojo_ares,5,10"/>
+    <property name="act3" value="add_monster flambear,30,spyder_dojo_ares,5,10"/>
+    <property name="act4" value="add_monster boltnu,30,spyder_dojo_ares,5,10"/>
+    <property name="act5" value="add_monster tourbidi,30,spyder_dojo_ares,5,10"/>
+    <property name="act6" value="translated_dialog gram_hub_ging_rule"/>
+    <property name="act7" value="translated_dialog gram_hub_ging_example"/>
+    <property name="act8" value="translated_dialog gram_hub_ging_prompt"/>
+    <property name="act9" value="set_variable gram_npc_spyder_dojo_ares_answer:pending"/>
+    <property name="act10" value="translated_dialog_choice ging:gehte:Weiter,gram_npc_spyder_dojo_ares_answer"/>
+    <property name="act11" value="practice_feedback gram_hub_ging,gram_npc_spyder_dojo_ares_answer,ging,gram_npc_spyder_dojo_ares_claimed,2,1"/>
+    <property name="act12" value="start_battle player,spyder_dojo_ares"/>
+    <property name="act13" value="char_talk spyder_dojo_ares,post_battle_lose"/>
+    <property name="act14" value="set_monster_health"/>
+    <property name="act15" value="set_monster_status"/>
+    <property name="act16" value="add_item tm_scope"/>
+    <property name="act17" value="translated_dialog tm_scope,,center,center,center"/>
     <property name="behav1" value="talk spyder_dojo_ares"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dojo_ares"/>
    </properties>
@@ -266,6 +296,12 @@
   <object id="32" name="Post Talk Saturn" type="event" x="128" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dojo_saturn,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_plusquam_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_plusquam_example"/>
+    <property name="act4" value="translated_dialog gram_hub_plusquam_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dojo_saturn_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice gelernt hatte:gelernt war:Weiter,gram_npc_spyder_dojo_saturn_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_plusquam,gram_npc_spyder_dojo_saturn_answer,gelernt hatte,gram_npc_spyder_dojo_saturn_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dojo_saturn"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dojo_saturn"/>
    </properties>
@@ -273,6 +309,12 @@
   <object id="33" name="Post Talk Hephastus" type="event" x="144" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dojo_hephastus,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_gegessen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_gegessen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_gegessen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dojo_hephastus_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_dojo_hephastus_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_gegessen,gram_npc_spyder_dojo_hephastus_answer,hat gegessen,gram_npc_spyder_dojo_hephastus_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dojo_hephastus"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dojo_hephastus"/>
    </properties>
@@ -280,6 +322,12 @@
   <object id="34" name="Post Talk Hermes" type="event" x="160" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dojo_hermes,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_gelaufen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_gelaufen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_gelaufen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dojo_hermes_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice sind gelaufen:haben gelaufen:Weiter,gram_npc_spyder_dojo_hermes_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_gelaufen,gram_npc_spyder_dojo_hermes_answer,sind gelaufen,gram_npc_spyder_dojo_hermes_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dojo_hermes"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dojo_hermes"/>
    </properties>
@@ -287,6 +335,12 @@
   <object id="35" name="Post Talk Orion" type="event" x="176" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dojo_orion,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_kaeme_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_kaeme_example"/>
+    <property name="act4" value="translated_dialog gram_hub_kaeme_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dojo_orion_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice kam:käme:Weiter,gram_npc_spyder_dojo_orion_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_kaeme,gram_npc_spyder_dojo_orion_answer,käme,gram_npc_spyder_dojo_orion_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dojo_orion"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dojo_orion"/>
    </properties>
@@ -294,6 +348,12 @@
   <object id="36" name="Post Talk Ares" type="event" x="192" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dojo_ares,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_ging_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_ging_example"/>
+    <property name="act4" value="translated_dialog gram_hub_ging_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dojo_ares_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice ging:gehte:Weiter,gram_npc_spyder_dojo_ares_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_ging,gram_npc_spyder_dojo_ares_answer,ging,gram_npc_spyder_dojo_ares_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dojo_ares"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dojo_ares"/>
    </properties>

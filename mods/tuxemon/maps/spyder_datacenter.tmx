@@ -522,6 +522,12 @@
   <object id="118" name="Talk Lagrange" type="event" x="48" y="80" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_datacenter_lagrange,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_nested_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nested_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nested_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_datacenter_lagrange_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_datacenter_lagrange_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nested,gram_npc_spyder_datacenter_lagrange_answer,Satz B,gram_npc_spyder_datacenter_lagrange_claimed,2,1"/>
     <property name="behav1" value="talk spyder_datacenter_lagrange"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_datacenter_lagrange"/>
    </properties>
@@ -529,6 +535,12 @@
   <object id="119" name="Talk Chomsky" type="event" x="144" y="80" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_datacenter_chomsky,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_jedesto_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_jedesto_example"/>
+    <property name="act4" value="translated_dialog gram_hub_jedesto_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_datacenter_chomsky_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Je mehr ich übe:Desto mehr ich übe:Weiter,gram_npc_spyder_datacenter_chomsky_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_jedesto,gram_npc_spyder_datacenter_chomsky_answer,Je mehr ich übe,gram_npc_spyder_datacenter_chomsky_claimed,2,1"/>
     <property name="behav1" value="talk spyder_datacenter_chomsky"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_datacenter_chomsky"/>
    </properties>
@@ -536,6 +548,12 @@
   <object id="120" name="Talk Bayliss" type="event" x="208" y="80" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_datacenter_bayliss,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_umzu_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_umzu_example"/>
+    <property name="act4" value="translated_dialog gram_hub_umzu_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_datacenter_bayliss_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice damit stärker zu werden:um stärker zu werden:Weiter,gram_npc_spyder_datacenter_bayliss_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_umzu,gram_npc_spyder_datacenter_bayliss_answer,um stärker zu werden,gram_npc_spyder_datacenter_bayliss_claimed,2,1"/>
     <property name="behav1" value="talk spyder_datacenter_bayliss"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_datacenter_bayliss"/>
    </properties>
@@ -543,6 +561,12 @@
   <object id="121" name="Talk Fermi" type="event" x="144" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_datacenter_fermi,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_alsob_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_alsob_example"/>
+    <property name="act4" value="translated_dialog gram_hub_alsob_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_datacenter_fermi_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice als ob er weiß alles:als ob er alles wüsste:Weiter,gram_npc_spyder_datacenter_fermi_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_alsob,gram_npc_spyder_datacenter_fermi_answer,als ob er alles wüsste,gram_npc_spyder_datacenter_fermi_claimed,2,1"/>
     <property name="behav1" value="talk spyder_datacenter_fermi"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_datacenter_fermi"/>
    </properties>
@@ -550,6 +574,12 @@
   <object id="122" name="Talk Onnes" type="event" x="208" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_datacenter_onnes,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_paired_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_paired_example"/>
+    <property name="act4" value="translated_dialog gram_hub_paired_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_datacenter_onnes_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_datacenter_onnes_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_paired,gram_npc_spyder_datacenter_onnes_answer,Satz A,gram_npc_spyder_datacenter_onnes_claimed,2,1"/>
     <property name="behav1" value="talk spyder_datacenter_onnes"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_datacenter_onnes"/>
    </properties>

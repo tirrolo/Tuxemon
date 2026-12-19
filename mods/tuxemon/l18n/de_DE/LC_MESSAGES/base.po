@@ -8985,9 +8985,21 @@ msgstr "Richtig: „Als ich jung war“ beschreibt diese abgeschlossene Phase in
 msgid "gram_more_inn_maniac_als_wrong"
 msgstr "Für diese vergangene Lebensphase sagt man „Als ich jung war“. „Wenn“ kann wiederholte Fälle meinen."
 
-# Repeatable German grammar training at the Paper Town homemaker.
+# Optional format practice at the Paper Town homemaker.
 msgid "gram_hub_intro"
-msgstr "Noch mehr Training? Wähle ein Thema.\nBeim ersten richtigen Lösen jeder Aufgabe bekommst du 10 Münzen.\nEine falsche Antwort kostet 5 Münzen, solange du genug hast.\n„Weiter“ beendet das Training. Du kannst jederzeit wiederkommen."
+msgstr "Lust auf eine Freitextübung? Du schreibst zwei unregelmäßige Verbformen. Für jede erstmals richtige Antwort gibt es 10 Münzen; eine falsche Antwort kostet 5 Münzen, wenn du genug hast. Mit „Weiter“ beendest du das Training."
+
+msgid "gram_npc_reward"
+msgstr "Gut gemacht! Für deine erste richtige Antwort erhältst du 2 Münzen."
+
+msgid "gram_npc_repeat"
+msgstr "Richtig! Diese Belohnung hast du hier schon erhalten."
+
+msgid "gram_npc_penalty"
+msgstr "Übe weiter: Für diese falsche Antwort verlierst du 1 Münze."
+
+msgid "gram_npc_no_money"
+msgstr "Übe weiter. Du hast keine Münze verloren."
 
 msgid "gram_hub_ging_rule"
 msgstr "Im Präteritum ändern viele starke Verben den Stammvokal. „Gehen“ wird zu „ging“."

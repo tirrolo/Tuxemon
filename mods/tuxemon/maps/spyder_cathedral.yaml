@@ -139,6 +139,12 @@ events:
   Talk Shady Guy:
     actions:
     - translated_dialog spyder_scoop_tuxemon1
+    - translated_dialog gram_hub_kaeme_rule
+    - translated_dialog gram_hub_kaeme_example
+    - translated_dialog gram_hub_kaeme_prompt
+    - set_variable gram_npc_spyder_shady_answer:pending
+    - translated_dialog_choice kam:käme:Weiter,gram_npc_spyder_shady_answer
+    - practice_feedback gram_hub_kaeme,gram_npc_spyder_shady_answer,käme,gram_npc_spyder_shady_claimed,2,1
     - translated_dialog_choice yes:no,selltuxemon
     behav:
     - talk spyder_shady

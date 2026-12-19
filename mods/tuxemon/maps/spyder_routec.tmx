@@ -61,8 +61,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_river,pre_battle"/>
     <property name="act2" value="add_monster manosting,29,spyder_searoutec_river,5,10"/>
-    <property name="act3" value="start_battle player,spyder_searoutec_river"/>
-    <property name="act4" value="char_talk spyder_searoutec_river,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_obwohl_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_obwohl_example"/>
+    <property name="act5" value="translated_dialog gram_hub_obwohl_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_searoutec_river_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Obwohl ich müde bin:Obwohl ich bin müde:Weiter,gram_npc_spyder_searoutec_river_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_obwohl,gram_npc_spyder_searoutec_river_answer,Obwohl ich müde bin,gram_npc_spyder_searoutec_river_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_searoutec_river"/>
+    <property name="act10" value="char_talk spyder_searoutec_river,post_battle_lose"/>
     <property name="behav1" value="talk spyder_searoutec_river"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_river"/>
    </properties>
@@ -75,15 +81,21 @@
   </object>
   <object id="204" name="Talk Wade" type="event" x="224" y="160" width="16" height="16">
    <properties>
-    <property name="act01" value="char_talk spyder_searoutec_wade,pre_battle"/>
-    <property name="act02" value="add_monster picc,25,spyder_searoutec_wade,5,10"/>
-    <property name="act03" value="add_monster picc,25,spyder_searoutec_wade,5,10"/>
-    <property name="act04" value="add_monster picc,25,spyder_searoutec_wade,5,10"/>
-    <property name="act05" value="add_monster picc,25,spyder_searoutec_wade,5,10"/>
-    <property name="act06" value="add_monster picc,25,spyder_searoutec_wade,5,10"/>
-    <property name="act07" value="add_monster picc,25,spyder_searoutec_wade,5,10"/>
-    <property name="act08" value="start_battle player,spyder_searoutec_wade"/>
-    <property name="act09" value="char_talk spyder_searoutec_wade,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_searoutec_wade,pre_battle"/>
+    <property name="act2" value="add_monster picc,25,spyder_searoutec_wade,5,10"/>
+    <property name="act3" value="add_monster picc,25,spyder_searoutec_wade,5,10"/>
+    <property name="act4" value="add_monster picc,25,spyder_searoutec_wade,5,10"/>
+    <property name="act5" value="add_monster picc,25,spyder_searoutec_wade,5,10"/>
+    <property name="act6" value="add_monster picc,25,spyder_searoutec_wade,5,10"/>
+    <property name="act7" value="add_monster picc,25,spyder_searoutec_wade,5,10"/>
+    <property name="act8" value="translated_dialog gram_hub_brachte_rule"/>
+    <property name="act9" value="translated_dialog gram_hub_brachte_example"/>
+    <property name="act10" value="translated_dialog gram_hub_brachte_prompt"/>
+    <property name="act11" value="set_variable gram_npc_spyder_searoutec_wade_answer:pending"/>
+    <property name="act12" value="translated_dialog_choice brachte:bringte:Weiter,gram_npc_spyder_searoutec_wade_answer"/>
+    <property name="act13" value="practice_feedback gram_hub_brachte,gram_npc_spyder_searoutec_wade_answer,brachte,gram_npc_spyder_searoutec_wade_claimed,2,1"/>
+    <property name="act14" value="start_battle player,spyder_searoutec_wade"/>
+    <property name="act15" value="char_talk spyder_searoutec_wade,post_battle_lose"/>
     <property name="behav1" value="talk spyder_searoutec_wade"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_wade"/>
    </properties>
@@ -96,12 +108,18 @@
   </object>
   <object id="206" name="Talk Gil" type="event" x="384" y="224" width="16" height="16">
    <properties>
-    <property name="act2" value="char_talk spyder_searoutec_gil,pre_battle"/>
+    <property name="act1" value="char_talk spyder_searoutec_gil,pre_battle"/>
+    <property name="act2" value="add_monster nudiflot_female,27,spyder_searoutec_gil,5,10"/>
     <property name="act3" value="add_monster nudiflot_female,27,spyder_searoutec_gil,5,10"/>
-    <property name="act4" value="add_monster nudiflot_female,27,spyder_searoutec_gil,5,10"/>
-    <property name="act5" value="add_monster nudimind,29,spyder_searoutec_gil,5,10"/>
-    <property name="act6" value="start_battle player,spyder_searoutec_gil"/>
-    <property name="act7" value="char_talk spyder_searoutec_gil,post_battle_lose"/>
+    <property name="act4" value="add_monster nudimind,29,spyder_searoutec_gil,5,10"/>
+    <property name="act5" value="translated_dialog gram_hub_nested_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_nested_example"/>
+    <property name="act7" value="translated_dialog gram_hub_nested_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_searoutec_gil_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_searoutec_gil_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_nested,gram_npc_spyder_searoutec_gil_answer,Satz B,gram_npc_spyder_searoutec_gil_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_searoutec_gil"/>
+    <property name="act12" value="char_talk spyder_searoutec_gil,post_battle_lose"/>
     <property name="behav1" value="talk spyder_searoutec_gil"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_gil"/>
    </properties>
@@ -117,8 +135,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_leek,pre_battle"/>
     <property name="act2" value="add_monster nudikill,32,spyder_searoutec_leek,5,10"/>
-    <property name="act3" value="start_battle player,spyder_searoutec_leek"/>
-    <property name="act4" value="char_talk spyder_searoutec_leek,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_paired_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_paired_example"/>
+    <property name="act5" value="translated_dialog gram_hub_paired_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_searoutec_leek_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_searoutec_leek_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_paired,gram_npc_spyder_searoutec_leek_answer,Satz A,gram_npc_spyder_searoutec_leek_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_searoutec_leek"/>
+    <property name="act10" value="char_talk spyder_searoutec_leek,post_battle_lose"/>
     <property name="behav1" value="talk spyder_searoutec_leek"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_leek"/>
    </properties>
@@ -134,8 +158,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_beech,pre_battle"/>
     <property name="act2" value="add_monster nostray,31,spyder_searoutec_beech,5,10"/>
-    <property name="act3" value="start_battle player,spyder_searoutec_beech"/>
-    <property name="act4" value="char_talk spyder_searoutec_beech,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_umzu_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_umzu_example"/>
+    <property name="act5" value="translated_dialog gram_hub_umzu_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_searoutec_beech_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice damit stärker zu werden:um stärker zu werden:Weiter,gram_npc_spyder_searoutec_beech_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_umzu,gram_npc_spyder_searoutec_beech_answer,um stärker zu werden,gram_npc_spyder_searoutec_beech_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_searoutec_beech"/>
+    <property name="act10" value="char_talk spyder_searoutec_beech,post_battle_lose"/>
     <property name="behav1" value="talk spyder_searoutec_beech"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_beech"/>
    </properties>
@@ -151,8 +181,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_rutherford,pre_battle"/>
     <property name="act2" value="add_monster incandesfin,31,spyder_searoutec_rutherford,5,10"/>
-    <property name="act3" value="start_battle player,spyder_searoutec_rutherford"/>
-    <property name="act4" value="char_talk spyder_searoutec_rutherford,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_gegessen_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_gegessen_example"/>
+    <property name="act5" value="translated_dialog gram_hub_gegessen_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_searoutec_rutherford_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_searoutec_rutherford_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_gegessen,gram_npc_spyder_searoutec_rutherford_answer,hat gegessen,gram_npc_spyder_searoutec_rutherford_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_searoutec_rutherford"/>
+    <property name="act10" value="char_talk spyder_searoutec_rutherford,post_battle_lose"/>
     <property name="behav1" value="talk spyder_searoutec_rutherford"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_rutherford"/>
    </properties>
@@ -168,8 +204,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_carstair,pre_battle"/>
     <property name="act2" value="add_monster axolightl,29,spyder_searoutec_carstair,5,10"/>
-    <property name="act3" value="start_battle player,spyder_searoutec_carstair"/>
-    <property name="act4" value="char_talk spyder_searoutec_carstair,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_alsob_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_alsob_example"/>
+    <property name="act5" value="translated_dialog gram_hub_alsob_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_searoutec_carstair_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice als ob er weiß alles:als ob er alles wüsste:Weiter,gram_npc_spyder_searoutec_carstair_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_alsob,gram_npc_spyder_searoutec_carstair_answer,als ob er alles wüsste,gram_npc_spyder_searoutec_carstair_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_searoutec_carstair"/>
+    <property name="act10" value="char_talk spyder_searoutec_carstair,post_battle_lose"/>
     <property name="behav1" value="talk spyder_searoutec_carstair"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_carstair"/>
    </properties>
@@ -186,8 +228,14 @@
     <property name="act2" value="add_monster sharpfin,27,spyder_searoutec_sandy,5,10"/>
     <property name="act3" value="add_monster sharpfin,27,spyder_searoutec_sandy,5,10"/>
     <property name="act4" value="add_monster bigfin,27,spyder_searoutec_sandy,5,10"/>
-    <property name="act5" value="start_battle player,spyder_searoutec_sandy"/>
-    <property name="act6" value="char_talk spyder_searoutec_sandy,post_battle_lose"/>
+    <property name="act5" value="translated_dialog gram_hub_gelaufen_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_gelaufen_example"/>
+    <property name="act7" value="translated_dialog gram_hub_gelaufen_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_searoutec_sandy_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice sind gelaufen:haben gelaufen:Weiter,gram_npc_spyder_searoutec_sandy_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_gelaufen,gram_npc_spyder_searoutec_sandy_answer,sind gelaufen,gram_npc_spyder_searoutec_sandy_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_searoutec_sandy"/>
+    <property name="act12" value="char_talk spyder_searoutec_sandy,post_battle_lose"/>
     <property name="behav1" value="talk spyder_searoutec_sandy"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_sandy"/>
    </properties>
@@ -263,8 +311,14 @@
     <property name="act4" value="add_monster nudimind,29,spyder_searoutec_more,5,10"/>
     <property name="act5" value="add_monster nudikill,28,spyder_searoutec_more,5,10"/>
     <property name="act6" value="add_monster bigfin,24,spyder_searoutec_more,5,10"/>
-    <property name="act7" value="start_battle player,spyder_searoutec_more"/>
-    <property name="act8" value="char_talk spyder_searoutec_more,post_battle_lose"/>
+    <property name="act7" value="translated_dialog gram_hub_akk_adj_rule"/>
+    <property name="act8" value="translated_dialog gram_hub_akk_adj_example"/>
+    <property name="act9" value="translated_dialog gram_hub_akk_adj_prompt"/>
+    <property name="act10" value="set_variable gram_npc_spyder_searoutec_more_answer:pending"/>
+    <property name="act11" value="translated_dialog_choice alten:alte:Weiter,gram_npc_spyder_searoutec_more_answer"/>
+    <property name="act12" value="practice_feedback gram_hub_akk_adj,gram_npc_spyder_searoutec_more_answer,alten,gram_npc_spyder_searoutec_more_claimed,2,1"/>
+    <property name="act13" value="start_battle player,spyder_searoutec_more"/>
+    <property name="act14" value="char_talk spyder_searoutec_more,post_battle_lose"/>
     <property name="behav1" value="talk spyder_searoutec_more"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_more"/>
    </properties>
@@ -314,8 +368,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_nigel,pre_battle"/>
     <property name="act2" value="add_monster agnigon,41,spyder_searoutec_nigel,5,10"/>
-    <property name="act3" value="start_battle player,spyder_searoutec_nigel"/>
-    <property name="act4" value="char_talk spyder_searoutec_nigel,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_vorgang_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_vorgang_example"/>
+    <property name="act5" value="translated_dialog gram_hub_vorgang_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_searoutec_nigel_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice wird repariert:ist repariert:Weiter,gram_npc_spyder_searoutec_nigel_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_vorgang,gram_npc_spyder_searoutec_nigel_answer,wird repariert,gram_npc_spyder_searoutec_nigel_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_searoutec_nigel"/>
+    <property name="act10" value="char_talk spyder_searoutec_nigel,post_battle_lose"/>
     <property name="behav1" value="talk spyder_searoutec_nigel"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_nigel"/>
     <property name="cond2" value="is variable_set hospitalcure:yes"/>
@@ -330,7 +390,13 @@
   </object>
   <object id="246" name="Talk Nigel" type="event" x="208" y="384" width="16" height="16">
    <properties>
-    <property name="act2" value="translated_dialog spyder_searoutec_nigel3"/>
+    <property name="act1" value="translated_dialog spyder_searoutec_nigel3"/>
+    <property name="act2" value="translated_dialog gram_hub_vorgang_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_vorgang_example"/>
+    <property name="act4" value="translated_dialog gram_hub_vorgang_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_nigel_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird repariert:ist repariert:Weiter,gram_npc_spyder_searoutec_nigel_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_vorgang,gram_npc_spyder_searoutec_nigel_answer,wird repariert,gram_npc_spyder_searoutec_nigel_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_nigel"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_nigel"/>
     <property name="cond2" value="not variable_set hospitalcure:yes"/>
@@ -363,6 +429,12 @@
   <object id="259" name="Talk Swimmer" type="event" x="240" y="496" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_searoutec_swimmer1"/>
+    <property name="act2" value="translated_dialog gram_hub_jedesto_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_jedesto_example"/>
+    <property name="act4" value="translated_dialog gram_hub_jedesto_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_beta_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Je mehr ich übe:Desto mehr ich übe:Weiter,gram_npc_spyder_searoutec_beta_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_jedesto,gram_npc_spyder_searoutec_beta_answer,Je mehr ich übe,gram_npc_spyder_searoutec_beta_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_beta"/>
    </properties>
   </object>
@@ -377,8 +449,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_stafford,pre_battle"/>
     <property name="act2" value="add_monster medushock,27,spyder_searoutec_stafford,5,10"/>
-    <property name="act3" value="start_battle player,spyder_searoutec_stafford"/>
-    <property name="act4" value="char_talk spyder_searoutec_stafford,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_angefangen_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_angefangen_example"/>
+    <property name="act5" value="translated_dialog gram_hub_angefangen_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_searoutec_stafford_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_searoutec_stafford_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_angefangen,gram_npc_spyder_searoutec_stafford_answer,hat angefangen,gram_npc_spyder_searoutec_stafford_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_searoutec_stafford"/>
+    <property name="act10" value="char_talk spyder_searoutec_stafford,post_battle_lose"/>
     <property name="behav1" value="talk spyder_searoutec_stafford"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_stafford"/>
    </properties>
@@ -395,8 +473,14 @@
     <property name="act1" value="char_talk spyder_searoutec_maurice,pre_battle"/>
     <property name="act2" value="add_monster brewdin,27,spyder_searoutec_maurice,5,10"/>
     <property name="act3" value="add_monster fancair,27,spyder_searoutec_maurice,5,10"/>
-    <property name="act4" value="start_battle player,spyder_searoutec_maurice"/>
-    <property name="act5" value="char_talk spyder_searoutec_maurice,post_battle_lose"/>
+    <property name="act4" value="translated_dialog gram_hub_ging_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_ging_example"/>
+    <property name="act6" value="translated_dialog gram_hub_ging_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_searoutec_maurice_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice ging:gehte:Weiter,gram_npc_spyder_searoutec_maurice_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_ging,gram_npc_spyder_searoutec_maurice_answer,ging,gram_npc_spyder_searoutec_maurice_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_searoutec_maurice"/>
+    <property name="act11" value="char_talk spyder_searoutec_maurice,post_battle_lose"/>
     <property name="behav1" value="talk spyder_searoutec_maurice"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_searoutec_maurice"/>
    </properties>
@@ -460,6 +544,12 @@
   <object id="282" name="Post Talk Maurice" type="event" x="112" y="480" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_maurice,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_ging_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_ging_example"/>
+    <property name="act4" value="translated_dialog gram_hub_ging_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_maurice_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice ging:gehte:Weiter,gram_npc_spyder_searoutec_maurice_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_ging,gram_npc_spyder_searoutec_maurice_answer,ging,gram_npc_spyder_searoutec_maurice_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_maurice"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_searoutec_maurice"/>
    </properties>
@@ -467,6 +557,12 @@
   <object id="283" name="Post Talk Nigel" type="event" x="176" y="384" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_nigel,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_vorgang_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_vorgang_example"/>
+    <property name="act4" value="translated_dialog gram_hub_vorgang_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_nigel_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird repariert:ist repariert:Weiter,gram_npc_spyder_searoutec_nigel_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_vorgang,gram_npc_spyder_searoutec_nigel_answer,wird repariert,gram_npc_spyder_searoutec_nigel_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_nigel"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_searoutec_nigel"/>
     <property name="cond2" value="is variable_set hospitalcure:yes"/>
@@ -475,6 +571,12 @@
   <object id="284" name="Post Talk Sandy" type="event" x="112" y="272" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_sandy,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_gelaufen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_gelaufen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_gelaufen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_sandy_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice sind gelaufen:haben gelaufen:Weiter,gram_npc_spyder_searoutec_sandy_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_gelaufen,gram_npc_spyder_searoutec_sandy_answer,sind gelaufen,gram_npc_spyder_searoutec_sandy_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_sandy"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_searoutec_sandy"/>
    </properties>
@@ -482,6 +584,12 @@
   <object id="285" name="Post Talk Beech" type="event" x="128" y="272" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_beech,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_umzu_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_umzu_example"/>
+    <property name="act4" value="translated_dialog gram_hub_umzu_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_beech_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice damit stärker zu werden:um stärker zu werden:Weiter,gram_npc_spyder_searoutec_beech_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_umzu,gram_npc_spyder_searoutec_beech_answer,um stärker zu werden,gram_npc_spyder_searoutec_beech_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_beech"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_searoutec_beech"/>
    </properties>
@@ -489,13 +597,25 @@
   <object id="286" name="Post Talk River" type="event" x="144" y="272" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_river,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_obwohl_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_obwohl_example"/>
+    <property name="act4" value="translated_dialog gram_hub_obwohl_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_river_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Obwohl ich müde bin:Obwohl ich bin müde:Weiter,gram_npc_spyder_searoutec_river_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_obwohl,gram_npc_spyder_searoutec_river_answer,Obwohl ich müde bin,gram_npc_spyder_searoutec_river_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_river"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_searoutec_river"/>
    </properties>
   </object>
   <object id="287" name="Post Talk Wade" type="event" x="160" y="272" width="16" height="16">
    <properties>
-    <property name="act01" value="char_talk spyder_searoutec_wade,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_searoutec_wade,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_brachte_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_brachte_example"/>
+    <property name="act4" value="translated_dialog gram_hub_brachte_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_wade_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice brachte:bringte:Weiter,gram_npc_spyder_searoutec_wade_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_brachte,gram_npc_spyder_searoutec_wade_answer,brachte,gram_npc_spyder_searoutec_wade_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_wade"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_searoutec_wade"/>
    </properties>
@@ -503,13 +623,25 @@
   <object id="288" name="Post Talk Stafford" type="event" x="416" y="544" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_stafford,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_angefangen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_angefangen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_angefangen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_stafford_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_searoutec_stafford_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_angefangen,gram_npc_spyder_searoutec_stafford_answer,hat angefangen,gram_npc_spyder_searoutec_stafford_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_stafford"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_searoutec_stafford"/>
    </properties>
   </object>
   <object id="289" name="Post Talk Gil" type="event" x="128" y="288" width="16" height="16">
    <properties>
-    <property name="act2" value="char_talk spyder_searoutec_gil,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_searoutec_gil,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_nested_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nested_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nested_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_gil_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_searoutec_gil_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nested,gram_npc_spyder_searoutec_gil_answer,Satz B,gram_npc_spyder_searoutec_gil_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_gil"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_searoutec_gil"/>
    </properties>
@@ -517,6 +649,12 @@
   <object id="290" name="Post Talk Carstair" type="event" x="144" y="288" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_carstair,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_alsob_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_alsob_example"/>
+    <property name="act4" value="translated_dialog gram_hub_alsob_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_carstair_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice als ob er weiß alles:als ob er alles wüsste:Weiter,gram_npc_spyder_searoutec_carstair_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_alsob,gram_npc_spyder_searoutec_carstair_answer,als ob er alles wüsste,gram_npc_spyder_searoutec_carstair_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_carstair"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_searoutec_carstair"/>
    </properties>
@@ -524,6 +662,12 @@
   <object id="291" name="Post Talk Rutherford" type="event" x="432" y="304" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_rutherford,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_gegessen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_gegessen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_gegessen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_rutherford_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_searoutec_rutherford_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_gegessen,gram_npc_spyder_searoutec_rutherford_answer,hat gegessen,gram_npc_spyder_searoutec_rutherford_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_rutherford"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_searoutec_rutherford"/>
    </properties>
@@ -531,6 +675,12 @@
   <object id="292" name="Post Talk Leek" type="event" x="416" y="304" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_leek,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_paired_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_paired_example"/>
+    <property name="act4" value="translated_dialog gram_hub_paired_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_leek_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_searoutec_leek_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_paired,gram_npc_spyder_searoutec_leek_answer,Satz A,gram_npc_spyder_searoutec_leek_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_leek"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_searoutec_leek"/>
    </properties>
@@ -538,6 +688,12 @@
   <object id="293" name="Post Talk More" type="event" x="512" y="480" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_searoutec_more,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_akk_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_akk_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_akk_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_searoutec_more_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice alten:alte:Weiter,gram_npc_spyder_searoutec_more_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_akk_adj,gram_npc_spyder_searoutec_more_answer,alten,gram_npc_spyder_searoutec_more_claimed,2,1"/>
     <property name="behav1" value="talk spyder_searoutec_more"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_searoutec_more"/>
    </properties>

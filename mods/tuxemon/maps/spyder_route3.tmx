@@ -233,10 +233,16 @@
    <properties>
     <property name="act1" value="char_talk spyder_route3_qqq,pre_battle"/>
     <property name="act2" value="add_monster cardiling,16,spyder_route3_qqq,5,10"/>
-    <property name="act3" value="start_battle player,spyder_route3_qqq"/>
-    <property name="act4" value="char_talk spyder_route3_qqq,post_battle_lose"/>
-    <property name="act7" value="pathfind spyder_route3_qqq,0,2"/>
-    <property name="act8" value="remove_npc spyder_route3_qqq"/>
+    <property name="act3" value="translated_dialog gram_hub_verbmix_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_verbmix_example"/>
+    <property name="act5" value="translated_dialog gram_hub_verbmix_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_route3_qqq_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_route3_qqq_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_verbmix,gram_npc_spyder_route3_qqq_answer,Satz A,gram_npc_spyder_route3_qqq_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_route3_qqq"/>
+    <property name="act10" value="char_talk spyder_route3_qqq,post_battle_lose"/>
+    <property name="act11" value="pathfind spyder_route3_qqq,0,2"/>
+    <property name="act12" value="remove_npc spyder_route3_qqq"/>
     <property name="behav1" value="talk spyder_route3_qqq"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route3_qqq"/>
    </properties>
@@ -253,8 +259,14 @@
     <property name="act1" value="char_talk spyder_route3_weaver,pre_battle"/>
     <property name="act2" value="add_monster pythwire,12,spyder_route3_weaver,5,10"/>
     <property name="act3" value="add_monster squabbit,12,spyder_route3_weaver,5,10"/>
-    <property name="act4" value="start_battle player,spyder_route3_weaver"/>
-    <property name="act5" value="char_talk spyder_route3_weaver,post_battle_lose"/>
+    <property name="act4" value="translated_dialog gram_hub_rel_dat_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_rel_dat_example"/>
+    <property name="act6" value="translated_dialog gram_hub_rel_dat_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_route3_weaver_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice der:die:Weiter,gram_npc_spyder_route3_weaver_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_rel_dat,gram_npc_spyder_route3_weaver_answer,der,gram_npc_spyder_route3_weaver_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_route3_weaver"/>
+    <property name="act11" value="char_talk spyder_route3_weaver,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route3_weaver"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route3_weaver"/>
    </properties>
@@ -373,8 +385,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_route3_novak,pre_battle"/>
     <property name="act2" value="add_monster elofly,13,spyder_route3_novak,5,10"/>
-    <property name="act3" value="start_battle player,spyder_route3_novak"/>
-    <property name="act4" value="char_talk spyder_route3_novak,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_ersatz_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_ersatz_example"/>
+    <property name="act5" value="translated_dialog gram_hub_ersatz_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_route3_novak_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice hat trainiert müssen:hat trainieren müssen:Weiter,gram_npc_spyder_route3_novak_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_ersatz,gram_npc_spyder_route3_novak_answer,hat trainieren müssen,gram_npc_spyder_route3_novak_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_route3_novak"/>
+    <property name="act10" value="char_talk spyder_route3_novak,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route3_novak"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route3_novak"/>
    </properties>
@@ -389,8 +407,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_route3_curie,pre_battle"/>
     <property name="act2" value="add_monster propellercat,13,spyder_route3_curie,5,10"/>
-    <property name="act3" value="start_battle player,spyder_route3_curie"/>
-    <property name="act4" value="char_talk spyder_route3_curie,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_plusquam_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_plusquam_example"/>
+    <property name="act5" value="translated_dialog gram_hub_plusquam_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_route3_curie_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice gelernt hatte:gelernt war:Weiter,gram_npc_spyder_route3_curie_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_plusquam,gram_npc_spyder_route3_curie_answer,gelernt hatte,gram_npc_spyder_route3_curie_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_route3_curie"/>
+    <property name="act10" value="char_talk spyder_route3_curie,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route3_curie"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route3_curie"/>
    </properties>
@@ -403,15 +427,21 @@
   </object>
   <object id="616" name="Connor Talk" type="event" x="304" y="16" width="16" height="16">
    <properties>
-    <property name="act00" value="char_talk spyder_route3_connor,pre_battle"/>
-    <property name="act01" value="add_monster weavifly,12,spyder_route3_connor,5,10"/>
-    <property name="act02" value="add_monster cataspike,8,spyder_route3_connor,5,10"/>
-    <property name="act03" value="add_monster cataspike,8,spyder_route3_connor,5,10"/>
-    <property name="act04" value="add_monster cataspike,8,spyder_route3_connor,5,10"/>
-    <property name="act05" value="add_monster cataspike,8,spyder_route3_connor,5,10"/>
-    <property name="act06" value="add_monster cataspike,8,spyder_route3_connor,5,10"/>
-    <property name="act07" value="start_battle player,spyder_route3_connor"/>
-    <property name="act08" value="char_talk spyder_route3_connor,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_route3_connor,pre_battle"/>
+    <property name="act2" value="add_monster weavifly,12,spyder_route3_connor,5,10"/>
+    <property name="act3" value="add_monster cataspike,8,spyder_route3_connor,5,10"/>
+    <property name="act4" value="add_monster cataspike,8,spyder_route3_connor,5,10"/>
+    <property name="act5" value="add_monster cataspike,8,spyder_route3_connor,5,10"/>
+    <property name="act6" value="add_monster cataspike,8,spyder_route3_connor,5,10"/>
+    <property name="act7" value="add_monster cataspike,8,spyder_route3_connor,5,10"/>
+    <property name="act8" value="translated_dialog gram_hub_kaeme_rule"/>
+    <property name="act9" value="translated_dialog gram_hub_kaeme_example"/>
+    <property name="act10" value="translated_dialog gram_hub_kaeme_prompt"/>
+    <property name="act11" value="set_variable gram_npc_spyder_route3_connor_answer:pending"/>
+    <property name="act12" value="translated_dialog_choice kam:käme:Weiter,gram_npc_spyder_route3_connor_answer"/>
+    <property name="act13" value="practice_feedback gram_hub_kaeme,gram_npc_spyder_route3_connor_answer,käme,gram_npc_spyder_route3_connor_claimed,2,1"/>
+    <property name="act14" value="start_battle player,spyder_route3_connor"/>
+    <property name="act15" value="char_talk spyder_route3_connor,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route3_connor"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route3_connor"/>
    </properties>
@@ -424,17 +454,23 @@
   </object>
   <object id="618" name="Talk Wanda" type="event" x="528" y="320" width="16" height="16">
    <properties>
-    <property name="act01" value="char_talk spyder_route3_wanda,pre_battle"/>
-    <property name="act02" value="add_monster nudiflot_male,8,spyder_route3_wanda,5,10"/>
-    <property name="act03" value="add_monster nudiflot_female,8,spyder_route3_wanda,5,10"/>
-    <property name="act04" value="add_monster nudiflot_male,8,spyder_route3_wanda,5,10"/>
-    <property name="act05" value="add_monster nudiflot_female,8,spyder_route3_wanda,5,10"/>
-    <property name="act06" value="add_monster nudiflot_male,8,spyder_route3_wanda,5,10"/>
-    <property name="act07" value="add_monster nudiflot_female,8,spyder_route3_wanda,5,10"/>
-    <property name="act08" value="start_battle player,spyder_route3_wanda"/>
-    <property name="act09" value="char_talk spyder_route3_wanda,post_battle_lose"/>
-    <property name="act10" value="add_item fishing_rod"/>
-    <property name="act11" value="translated_dialog fishing_rod,,center,center,center"/>
+    <property name="act1" value="char_talk spyder_route3_wanda,pre_battle"/>
+    <property name="act2" value="add_monster nudiflot_male,8,spyder_route3_wanda,5,10"/>
+    <property name="act3" value="add_monster nudiflot_female,8,spyder_route3_wanda,5,10"/>
+    <property name="act4" value="add_monster nudiflot_male,8,spyder_route3_wanda,5,10"/>
+    <property name="act5" value="add_monster nudiflot_female,8,spyder_route3_wanda,5,10"/>
+    <property name="act6" value="add_monster nudiflot_male,8,spyder_route3_wanda,5,10"/>
+    <property name="act7" value="add_monster nudiflot_female,8,spyder_route3_wanda,5,10"/>
+    <property name="act8" value="translated_dialog gram_hub_dessen_rule"/>
+    <property name="act9" value="translated_dialog gram_hub_dessen_example"/>
+    <property name="act10" value="translated_dialog gram_hub_dessen_prompt"/>
+    <property name="act11" value="set_variable gram_npc_spyder_route3_wanda_answer:pending"/>
+    <property name="act12" value="translated_dialog_choice deren:dessen:Weiter,gram_npc_spyder_route3_wanda_answer"/>
+    <property name="act13" value="practice_feedback gram_hub_dessen,gram_npc_spyder_route3_wanda_answer,dessen,gram_npc_spyder_route3_wanda_claimed,2,1"/>
+    <property name="act14" value="start_battle player,spyder_route3_wanda"/>
+    <property name="act15" value="char_talk spyder_route3_wanda,post_battle_lose"/>
+    <property name="act16" value="add_item fishing_rod"/>
+    <property name="act17" value="translated_dialog fishing_rod,,center,center,center"/>
     <property name="behav1" value="talk spyder_route3_wanda"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route3_wanda"/>
    </properties>
@@ -448,7 +484,13 @@
   </object>
   <object id="620" name="Talk Twig 2" type="event" x="400" y="224" width="16" height="16">
    <properties>
-    <property name="act2" value="translated_dialog spyder_route3_twig3"/>
+    <property name="act1" value="translated_dialog spyder_route3_twig3"/>
+    <property name="act2" value="translated_dialog gram_hub_dat_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_dat_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_dat_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route3_twig_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice netten:nette:Weiter,gram_npc_spyder_route3_twig_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_dat_adj,gram_npc_spyder_route3_twig_answer,netten,gram_npc_spyder_route3_twig_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route3_twig"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route3_twig"/>
    </properties>
@@ -458,8 +500,14 @@
     <property name="act1" value="char_talk spyder_route3_twig,pre_battle"/>
     <property name="act2" value="add_monster aardorn,11,spyder_route3_twig,5,10"/>
     <property name="act3" value="add_monster tumblequill,11,spyder_route3_twig,5,10"/>
-    <property name="act4" value="start_battle player,spyder_route3_twig"/>
-    <property name="act5" value="char_talk spyder_route3_twig,post_battle_lose"/>
+    <property name="act4" value="translated_dialog gram_hub_dat_adj_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_dat_adj_example"/>
+    <property name="act6" value="translated_dialog gram_hub_dat_adj_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_route3_twig_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice netten:nette:Weiter,gram_npc_spyder_route3_twig_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_dat_adj,gram_npc_spyder_route3_twig_answer,netten,gram_npc_spyder_route3_twig_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_route3_twig"/>
+    <property name="act11" value="char_talk spyder_route3_twig,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route3_twig"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route3_twig"/>
    </properties>
@@ -473,7 +521,13 @@
   </object>
   <object id="623" name="Talk Surat 2" type="event" x="144" y="256" width="16" height="16">
    <properties>
-    <property name="act2" value="translated_dialog spyder_route3_surat3"/>
+    <property name="act1" value="translated_dialog spyder_route3_surat3"/>
+    <property name="act2" value="translated_dialog gram_hub_ohne_artikel_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_ohne_artikel_example"/>
+    <property name="act4" value="translated_dialog gram_hub_ohne_artikel_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route3_surat_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Frischen:Frischer:Weiter,gram_npc_spyder_route3_surat_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_ohne_artikel,gram_npc_spyder_route3_surat_answer,Frischer,gram_npc_spyder_route3_surat_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route3_surat"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route3_surat"/>
    </properties>
@@ -483,8 +537,14 @@
     <property name="act1" value="char_talk spyder_route3_surat,pre_battle"/>
     <property name="act2" value="add_monster rockat,12,spyder_route3_surat,5,10"/>
     <property name="act3" value="add_monster grintot,12,spyder_route3_surat,5,10"/>
-    <property name="act4" value="start_battle player,spyder_route3_surat"/>
-    <property name="act5" value="char_talk spyder_route3_surat,post_battle_lose"/>
+    <property name="act4" value="translated_dialog gram_hub_ohne_artikel_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_ohne_artikel_example"/>
+    <property name="act6" value="translated_dialog gram_hub_ohne_artikel_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_route3_surat_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice Frischen:Frischer:Weiter,gram_npc_spyder_route3_surat_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_ohne_artikel,gram_npc_spyder_route3_surat_answer,Frischer,gram_npc_spyder_route3_surat_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_route3_surat"/>
+    <property name="act11" value="char_talk spyder_route3_surat,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route3_surat"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route3_surat"/>
    </properties>
@@ -497,7 +557,13 @@
   </object>
   <object id="626" name="Talk Roxby 2" type="event" x="208" y="288" width="16" height="16">
    <properties>
-    <property name="act2" value="translated_dialog spyder_route3_roxby3"/>
+    <property name="act1" value="translated_dialog spyder_route3_roxby3"/>
+    <property name="act2" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act4" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route3_roxby_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_route3_roxby_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_route3_roxby_answer,Satz A,gram_npc_spyder_route3_roxby_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route3_roxby"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route3_roxby"/>
    </properties>
@@ -507,8 +573,14 @@
     <property name="act1" value="char_talk spyder_route3_roxby,pre_battle"/>
     <property name="act2" value="add_monster rockitten,13,spyder_route3_roxby,5,10"/>
     <property name="act3" value="add_monster ignibus,13,spyder_route3_roxby,5,10"/>
-    <property name="act4" value="start_battle player,spyder_route3_roxby"/>
-    <property name="act5" value="char_talk spyder_route3_roxby,post_battle_lose"/>
+    <property name="act4" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act6" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_route3_roxby_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_route3_roxby_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_route3_roxby_answer,Satz A,gram_npc_spyder_route3_roxby_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_route3_roxby"/>
+    <property name="act11" value="char_talk spyder_route3_roxby,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route3_roxby"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route3_roxby"/>
    </properties>
@@ -697,6 +769,12 @@
   <object id="708" name="Post Curie Talk" type="event" x="512" y="496" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route3_curie,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_plusquam_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_plusquam_example"/>
+    <property name="act4" value="translated_dialog gram_hub_plusquam_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route3_curie_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice gelernt hatte:gelernt war:Weiter,gram_npc_spyder_route3_curie_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_plusquam,gram_npc_spyder_route3_curie_answer,gelernt hatte,gram_npc_spyder_route3_curie_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route3_curie"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route3_curie"/>
    </properties>
@@ -704,6 +782,12 @@
   <object id="709" name="Post Novak Talk" type="event" x="144" y="480" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route3_novak,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_ersatz_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_ersatz_example"/>
+    <property name="act4" value="translated_dialog gram_hub_ersatz_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route3_novak_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat trainiert müssen:hat trainieren müssen:Weiter,gram_npc_spyder_route3_novak_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_ersatz,gram_npc_spyder_route3_novak_answer,hat trainieren müssen,gram_npc_spyder_route3_novak_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route3_novak"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route3_novak"/>
    </properties>
@@ -711,6 +795,12 @@
   <object id="710" name="Post Talk Wanda" type="event" x="480" y="272" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route3_wanda,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_dessen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_dessen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_dessen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route3_wanda_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice deren:dessen:Weiter,gram_npc_spyder_route3_wanda_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_dessen,gram_npc_spyder_route3_wanda_answer,dessen,gram_npc_spyder_route3_wanda_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route3_wanda"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route3_wanda"/>
    </properties>
@@ -718,6 +808,12 @@
   <object id="711" name="Post Connor Talk" type="event" x="320" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route3_connor,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_kaeme_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_kaeme_example"/>
+    <property name="act4" value="translated_dialog gram_hub_kaeme_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route3_connor_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice kam:käme:Weiter,gram_npc_spyder_route3_connor_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_kaeme,gram_npc_spyder_route3_connor_answer,käme,gram_npc_spyder_route3_connor_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route3_connor"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route3_connor"/>
    </properties>
@@ -725,6 +821,12 @@
   <object id="712" name="Post Enforcer Talk" type="event" x="240" y="144" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route3_weaver,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_rel_dat_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_rel_dat_example"/>
+    <property name="act4" value="translated_dialog gram_hub_rel_dat_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route3_weaver_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice der:die:Weiter,gram_npc_spyder_route3_weaver_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_rel_dat,gram_npc_spyder_route3_weaver_answer,der,gram_npc_spyder_route3_weaver_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route3_weaver"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route3_weaver"/>
    </properties>

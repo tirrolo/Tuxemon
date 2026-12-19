@@ -132,6 +132,12 @@ events:
     - add_monster vivipere,5
     - translated_dialog vivipere,,center,center,center
     - set_variable flower_talkedpetshop:yes
+    - translated_dialog gram_hub_gegessen_rule
+    - translated_dialog gram_hub_gegessen_example
+    - translated_dialog gram_hub_gegessen_prompt
+    - set_variable gram_npc_spyder_flowerpetshop_denzel_answer:pending
+    - translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_flowerpetshop_denzel_answer
+    - practice_feedback gram_hub_gegessen,gram_npc_spyder_flowerpetshop_denzel_answer,hat gegessen,gram_npc_spyder_flowerpetshop_denzel_claimed,2,1
     behav:
     - talk spyder_flowerpetshop_denzel
     conditions:
@@ -141,6 +147,12 @@ events:
     actions:
     - translated_dialog spyder_flower_petshopkeeper3
     - set_variable check_vivipere_morph:yes
+    - translated_dialog gram_hub_gegessen_rule
+    - translated_dialog gram_hub_gegessen_example
+    - translated_dialog gram_hub_gegessen_prompt
+    - set_variable gram_npc_spyder_flowerpetshop_denzel_answer:pending
+    - translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_flowerpetshop_denzel_answer
+    - practice_feedback gram_hub_gegessen,gram_npc_spyder_flowerpetshop_denzel_answer,hat gegessen,gram_npc_spyder_flowerpetshop_denzel_claimed,2,1
     behav:
     - talk spyder_flowerpetshop_denzel
     conditions:

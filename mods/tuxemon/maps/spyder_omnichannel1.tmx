@@ -101,8 +101,14 @@
     <property name="act1" value="char_talk spyder_omnichannel_william,pre_battle"/>
     <property name="act2" value="add_monster elowind,41,spyder_omnichannel_william,5,10"/>
     <property name="act3" value="add_monster cardiwing,41,spyder_omnichannel_william,5,10"/>
-    <property name="act4" value="start_battle player,spyder_omnichannel_william"/>
-    <property name="act5" value="char_talk spyder_omnichannel_william,post_battle_lose"/>
+    <property name="act4" value="translated_dialog gram_hub_ging_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_ging_example"/>
+    <property name="act6" value="translated_dialog gram_hub_ging_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_omnichannel_william_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice ging:gehte:Weiter,gram_npc_spyder_omnichannel_william_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_ging,gram_npc_spyder_omnichannel_william_answer,ging,gram_npc_spyder_omnichannel_william_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_omnichannel_william"/>
+    <property name="act11" value="char_talk spyder_omnichannel_william,post_battle_lose"/>
     <property name="behav1" value="talk spyder_omnichannel_william"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_omnichannel_william"/>
    </properties>
@@ -177,6 +183,12 @@
     <property name="act2" value="add_item spyder_pass"/>
     <property name="act3" value="translated_dialog spyder_pass,,center,center,center"/>
     <property name="act4" value="set_variable nurse_spyder:yes"/>
+    <property name="act5" value="translated_dialog gram_hub_nested_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_nested_example"/>
+    <property name="act7" value="translated_dialog gram_hub_nested_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_omnichannel_danita_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_omnichannel_danita_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_nested,gram_npc_spyder_omnichannel_danita_answer,Satz B,gram_npc_spyder_omnichannel_danita_claimed,2,1"/>
     <property name="behav1" value="talk spyder_omnichannel_danita"/>
     <property name="cond1" value="not variable_set nurse_spyder:yes"/>
    </properties>
@@ -191,6 +203,12 @@
   <object id="46" name="Talk Spyder Rookie" type="event" x="192" y="160" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_omnichannel1_spyderrookie"/>
+    <property name="act2" value="translated_dialog gram_hub_paired_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_paired_example"/>
+    <property name="act4" value="translated_dialog gram_hub_paired_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_omnichannel_talbot_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_omnichannel_talbot_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_paired,gram_npc_spyder_omnichannel_talbot_answer,Satz A,gram_npc_spyder_omnichannel_talbot_claimed,2,1"/>
     <property name="behav1" value="talk spyder_omnichannel_talbot"/>
    </properties>
   </object>

@@ -174,8 +174,14 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_routea_vince3"/>
     <property name="act2" value="add_monster sapsnap,18,spyder_routea_vince,5,10"/>
-    <property name="act3" value="start_battle player,spyder_routea_vince"/>
-    <property name="act4" value="translated_dialog spyder_routea_vince4"/>
+    <property name="act3" value="translated_dialog gram_hub_verbmix_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_verbmix_example"/>
+    <property name="act5" value="translated_dialog gram_hub_verbmix_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_routea_vince_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_routea_vince_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_verbmix,gram_npc_spyder_routea_vince_answer,Satz A,gram_npc_spyder_routea_vince_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_routea_vince"/>
+    <property name="act10" value="translated_dialog spyder_routea_vince4"/>
     <property name="behav1" value="talk spyder_routea_vince"/>
     <property name="cond1" value="is variable_set vincefirst:yes"/>
     <property name="cond2" value="is variable_set vincesecond:yes"/>
@@ -403,6 +409,12 @@
   <object id="94" name="Talk Firefighter" type="event" x="288" y="192" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_routea_firefighter"/>
+    <property name="act2" value="translated_dialog gram_hub_gegessen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_gegessen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_gegessen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routea_jarod_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_routea_jarod_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_gegessen,gram_npc_spyder_routea_jarod_answer,hat gegessen,gram_npc_spyder_routea_jarod_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_jarod"/>
    </properties>
   </object>
@@ -410,6 +422,12 @@
    <properties>
     <property name="act1" value="char_talk spyder_routea_vince,pre_battle"/>
     <property name="act2" value="set_variable vincefirst:yes"/>
+    <property name="act3" value="translated_dialog gram_hub_verbmix_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_verbmix_example"/>
+    <property name="act5" value="translated_dialog gram_hub_verbmix_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_routea_vince_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_routea_vince_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_verbmix,gram_npc_spyder_routea_vince_answer,Satz A,gram_npc_spyder_routea_vince_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_vince"/>
     <property name="cond1" value="not variable_set vincefirst:yes"/>
    </properties>
@@ -418,6 +436,12 @@
    <properties>
     <property name="act1" value="char_talk spyder_routea_vince,post_battle_lose"/>
     <property name="act2" value="set_variable vincesecond:yes"/>
+    <property name="act3" value="translated_dialog gram_hub_verbmix_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_verbmix_example"/>
+    <property name="act5" value="translated_dialog gram_hub_verbmix_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_routea_vince_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_routea_vince_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_verbmix,gram_npc_spyder_routea_vince_answer,Satz A,gram_npc_spyder_routea_vince_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_vince"/>
     <property name="cond1" value="is variable_set vincefirst:yes"/>
     <property name="cond2" value="not variable_set vincesecond:yes"/>
@@ -490,6 +514,12 @@
   <object id="119" name="Post Talk Koan" type="event" x="16" y="592" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routea_koan,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_angefangen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_angefangen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_angefangen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routea_koan_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_routea_koan_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_angefangen,gram_npc_spyder_routea_koan_answer,hat angefangen,gram_npc_spyder_routea_koan_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_koan"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routea_koan"/>
    </properties>
@@ -497,6 +527,12 @@
   <object id="120" name="Post Talk Lexi" type="event" x="16" y="480" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routea_lexi,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_brachte_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_brachte_example"/>
+    <property name="act4" value="translated_dialog gram_hub_brachte_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routea_lexi_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice brachte:bringte:Weiter,gram_npc_spyder_routea_lexi_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_brachte,gram_npc_spyder_routea_lexi_answer,brachte,gram_npc_spyder_routea_lexi_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_lexi"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routea_lexi"/>
    </properties>
@@ -504,6 +540,12 @@
   <object id="121" name="Post Talk Dagger" type="event" x="16" y="352" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routea_dagger,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_vorgang_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_vorgang_example"/>
+    <property name="act4" value="translated_dialog gram_hub_vorgang_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routea_dagger_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird repariert:ist repariert:Weiter,gram_npc_spyder_routea_dagger_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_vorgang,gram_npc_spyder_routea_dagger_answer,wird repariert,gram_npc_spyder_routea_dagger_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_dagger"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routea_dagger"/>
    </properties>
@@ -511,6 +553,12 @@
   <object id="122" name="Talk Vince4" type="event" x="32" y="304" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_routea_vince4"/>
+    <property name="act2" value="translated_dialog gram_hub_verbmix_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_verbmix_example"/>
+    <property name="act4" value="translated_dialog gram_hub_verbmix_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routea_vince_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_routea_vince_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_verbmix,gram_npc_spyder_routea_vince_answer,Satz A,gram_npc_spyder_routea_vince_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_vince"/>
     <property name="cond1" value="is variable_set vincefirst:yes"/>
     <property name="cond2" value="is variable_set vincesecond:yes"/>
@@ -520,6 +568,12 @@
   <object id="123" name="Post Talk Rosy" type="event" x="176" y="256" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routea_rosy,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_ersatz_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_ersatz_example"/>
+    <property name="act4" value="translated_dialog gram_hub_ersatz_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routea_rosy_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat trainiert müssen:hat trainieren müssen:Weiter,gram_npc_spyder_routea_rosy_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_ersatz,gram_npc_spyder_routea_rosy_answer,hat trainieren müssen,gram_npc_spyder_routea_rosy_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_rosy"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routea_rosy"/>
    </properties>
@@ -527,6 +581,12 @@
   <object id="124" name="Post Talk Doris" type="event" x="160" y="320" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routea_doris,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_obwohl_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_obwohl_example"/>
+    <property name="act4" value="translated_dialog gram_hub_obwohl_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routea_doris_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Obwohl ich müde bin:Obwohl ich bin müde:Weiter,gram_npc_spyder_routea_doris_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_obwohl,gram_npc_spyder_routea_doris_answer,Obwohl ich müde bin,gram_npc_spyder_routea_doris_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_doris"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routea_doris"/>
    </properties>
@@ -534,6 +594,12 @@
   <object id="125" name="Post Talk Connie" type="event" x="192" y="400" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routea_connie,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_akk_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_akk_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_akk_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routea_connie_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice alten:alte:Weiter,gram_npc_spyder_routea_connie_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_akk_adj,gram_npc_spyder_routea_connie_answer,alten,gram_npc_spyder_routea_connie_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_connie"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routea_connie"/>
    </properties>
@@ -541,6 +607,12 @@
   <object id="126" name="Post Talk Joe" type="event" x="192" y="528" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routea_joe,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_gelaufen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_gelaufen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_gelaufen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routea_joe_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice sind gelaufen:haben gelaufen:Weiter,gram_npc_spyder_routea_joe_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_gelaufen,gram_npc_spyder_routea_joe_answer,sind gelaufen,gram_npc_spyder_routea_joe_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_joe"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routea_joe"/>
    </properties>
@@ -548,6 +620,12 @@
   <object id="127" name="Talk Lotu" type="event" x="240" y="480" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routea_lotu,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_kaeme_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_kaeme_example"/>
+    <property name="act4" value="translated_dialog gram_hub_kaeme_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routea_lotu_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice kam:käme:Weiter,gram_npc_spyder_routea_lotu_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_kaeme,gram_npc_spyder_routea_lotu_answer,käme,gram_npc_spyder_routea_lotu_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_lotu"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routea_lotu"/>
    </properties>
@@ -561,14 +639,20 @@
   <object id="129" name="Talk Nurse" type="event" x="64" y="432" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_generic_nurse"/>
-    <property name="act11" value="char_stop player"/>
-    <property name="act12" value="lock_controls"/>
-    <property name="act13" value="screen_transition 1"/>
-    <property name="act14" value="wait 0.5"/>
-    <property name="act15" value="unlock_controls"/>
-    <property name="act20" value="set_monster_health"/>
-    <property name="act30" value="set_monster_status"/>
-    <property name="act40" value="translated_dialog spyder_output_nurse4"/>
+    <property name="act2" value="char_stop player"/>
+    <property name="act3" value="lock_controls"/>
+    <property name="act4" value="screen_transition 1"/>
+    <property name="act5" value="wait 0.5"/>
+    <property name="act6" value="unlock_controls"/>
+    <property name="act7" value="set_monster_health"/>
+    <property name="act8" value="set_monster_status"/>
+    <property name="act9" value="translated_dialog spyder_output_nurse4"/>
+    <property name="act10" value="translated_dialog gram_hub_plusquam_rule"/>
+    <property name="act11" value="translated_dialog gram_hub_plusquam_example"/>
+    <property name="act12" value="translated_dialog gram_hub_plusquam_prompt"/>
+    <property name="act13" value="set_variable gram_npc_spyder_routea_nurse_answer:pending"/>
+    <property name="act14" value="translated_dialog_choice gelernt hatte:gelernt war:Weiter,gram_npc_spyder_routea_nurse_answer"/>
+    <property name="act15" value="practice_feedback gram_hub_plusquam,gram_npc_spyder_routea_nurse_answer,gelernt hatte,gram_npc_spyder_routea_nurse_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routea_nurse"/>
    </properties>
   </object>

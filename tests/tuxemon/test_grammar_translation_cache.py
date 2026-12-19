@@ -5,6 +5,8 @@ import tempfile
 from pathlib import Path
 from xml.etree import ElementTree
 
+import yaml
+
 from tuxemon.locale.compiler import GettextCompiler
 from tuxemon.locale.finder import LocaleInfo
 from tuxemon.locale.locale import TranslatorManager
@@ -45,16 +47,37 @@ def test_recent_po_update_rebuilds_stale_mo():
 
 
 def test_compiled_german_catalog_resolves_every_practice_dialogue():
-    map_path = ROOT / "maps" / "spyder_paper_town.tmx"
-    root = ElementTree.parse(map_path).getroot()
     keys = set()
-    for prop in root.findall(".//object[@type='event']/properties/property"):
-        value = prop.get("value", "")
-        if value.startswith(("translated_dialog gram_hub_", "translated_dialog gram_formats_")):
-            keys.add(value.split(" ", 1)[1])
-        elif value.startswith("input_variable gram_formats_"):
-            keys.add(value.split(" ", 1)[1].split(",", 1)[0])
-    assert len(keys) == 240
+    for path in (ROOT / "maps").glob("spyder_*.*"):
+        if path.suffix == ".tmx":
+            values = [
+                prop.get("value", "")
+                for prop in ElementTree.parse(path).findall(
+                    ".//object[@type='event']/properties/property"
+                )
+            ]
+        elif path.suffix == ".yaml":
+            source = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+            values = [
+                action
+                for event in (source.get("events") or {}).values()
+                if isinstance(event, dict)
+                for action in event.get("actions", [])
+            ]
+        else:
+            continue
+        for value in values:
+            if value.startswith(
+                ("translated_dialog gram_hub_", "translated_dialog gram_formats_")
+            ):
+                keys.add(value.split(" ", 1)[1])
+            elif value.startswith("input_variable gram_formats_"):
+                keys.add(value.split(" ", 1)[1].split(",", 1)[0])
+            elif value.startswith("practice_feedback "):
+                prefix = value.split(" ", 1)[1].split(",", 1)[0]
+                keys.update((f"{prefix}_correct", f"{prefix}_wrong"))
+    keys.update(("gram_npc_reward", "gram_npc_repeat", "gram_npc_penalty", "gram_npc_no_money"))
+    assert len(keys) == 243
 
     with tempfile.TemporaryDirectory() as temporary:
         compiler = GettextCompiler(Path(temporary))

@@ -77,6 +77,12 @@ events:
   Talk Granny Piper No Monster:
     actions:
     - translated_dialog spyder_papertown_grannypiper9
+    - translated_dialog gram_hub_angefangen_rule
+    - translated_dialog gram_hub_angefangen_example
+    - translated_dialog gram_hub_angefangen_prompt
+    - set_variable gram_npc_spyder_grannypiper_answer:pending
+    - translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_grannypiper_answer
+    - practice_feedback gram_hub_angefangen,gram_npc_spyder_grannypiper_answer,hat angefangen,gram_npc_spyder_grannypiper_claimed,2,1
     behav:
     - talk spyder_grannypiper
     conditions:
@@ -88,6 +94,12 @@ events:
     actions:
     - translated_dialog spyder_papertown_grannypiper3
     - set_variable introducedaycare:yes
+    - translated_dialog gram_hub_angefangen_rule
+    - translated_dialog gram_hub_angefangen_example
+    - translated_dialog gram_hub_angefangen_prompt
+    - set_variable gram_npc_spyder_grannypiper_answer:pending
+    - translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_grannypiper_answer
+    - practice_feedback gram_hub_angefangen,gram_npc_spyder_grannypiper_answer,hat angefangen,gram_npc_spyder_grannypiper_claimed,2,1
     behav:
     - talk spyder_grannypiper
     conditions:
@@ -98,6 +110,12 @@ events:
     actions:
     - translated_dialog spyder_papertown_grannypiper4
     - daycare player
+    - translated_dialog gram_hub_angefangen_rule
+    - translated_dialog gram_hub_angefangen_example
+    - translated_dialog gram_hub_angefangen_prompt
+    - set_variable gram_npc_spyder_grannypiper_answer:pending
+    - translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_grannypiper_answer
+    - practice_feedback gram_hub_angefangen,gram_npc_spyder_grannypiper_answer,hat angefangen,gram_npc_spyder_grannypiper_claimed,2,1
     behav:
     - talk spyder_grannypiper
     conditions:
@@ -109,6 +127,12 @@ events:
     actions:
     - translated_dialog spyder_papertown_grannypiper1
     - set_variable spokengrannypiper:yes
+    - translated_dialog gram_hub_angefangen_rule
+    - translated_dialog gram_hub_angefangen_example
+    - translated_dialog gram_hub_angefangen_prompt
+    - set_variable gram_npc_spyder_grannypiper_answer:pending
+    - translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_grannypiper_answer
+    - practice_feedback gram_hub_angefangen,gram_npc_spyder_grannypiper_answer,hat angefangen,gram_npc_spyder_grannypiper_claimed,2,1
     behav:
     - talk spyder_grannypiper
     conditions:
@@ -118,6 +142,12 @@ events:
   Talk Granny Piper2:
     actions:
     - translated_dialog spyder_papertown_grannypiper2
+    - translated_dialog gram_hub_angefangen_rule
+    - translated_dialog gram_hub_angefangen_example
+    - translated_dialog gram_hub_angefangen_prompt
+    - set_variable gram_npc_spyder_grannypiper_answer:pending
+    - translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_grannypiper_answer
+    - practice_feedback gram_hub_angefangen,gram_npc_spyder_grannypiper_answer,hat angefangen,gram_npc_spyder_grannypiper_claimed,2,1
     behav:
     - talk spyder_grannypiper
     conditions:

@@ -185,6 +185,12 @@
   <object id="29" name="Cayden Talk" type="event" x="32" y="96" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cotton_cafegoth"/>
+    <property name="act2" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_cottoncafe_cayden_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_cottoncafe_cayden_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nominal,gram_npc_spyder_cottoncafe_cayden_answer,Wegen der Reparatur,gram_npc_spyder_cottoncafe_cayden_claimed,2,1"/>
     <property name="behav1" value="talk spyder_cottoncafe_cayden"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_cottoncafe_cayden"/>
    </properties>
@@ -206,12 +212,24 @@
   <object id="32" name="Lotus Talk" type="event" x="48" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cotton_cafegranny"/>
+    <property name="act2" value="translated_dialog gram_hub_partizip_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_partizip_example"/>
+    <property name="act4" value="translated_dialog gram_hub_partizip_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_cottoncafe_lotus_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice gewartete:wartende:Weiter,gram_npc_spyder_cottoncafe_lotus_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_partizip,gram_npc_spyder_cottoncafe_lotus_answer,wartende,gram_npc_spyder_cottoncafe_lotus_claimed,2,1"/>
     <property name="behav1" value="talk spyder_cottoncafe_lotus"/>
    </properties>
   </object>
   <object id="33" name="Wilford Talk" type="event" x="160" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cotton_cafeassistant"/>
+    <property name="act2" value="translated_dialog gram_hub_trans_perf_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_trans_perf_example"/>
+    <property name="act4" value="translated_dialog gram_hub_trans_perf_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_cottoncafe_wilford_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_cottoncafe_wilford_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_trans_perf,gram_npc_spyder_cottoncafe_wilford_answer,Satz A,gram_npc_spyder_cottoncafe_wilford_claimed,2,1"/>
     <property name="behav1" value="talk spyder_cottoncafe_wilford"/>
    </properties>
   </object>
@@ -261,7 +279,13 @@
   <object id="43" name="ask battle cayden" type="event" x="16" y="144" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_request_fight"/>
-    <property name="act2" value="translated_dialog_choice yes:no,cafebattle"/>
+    <property name="act2" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_cottoncafe_cayden_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_cottoncafe_cayden_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nominal,gram_npc_spyder_cottoncafe_cayden_answer,Wegen der Reparatur,gram_npc_spyder_cottoncafe_cayden_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice yes:no,cafebattle"/>
     <property name="behav1" value="talk spyder_cottoncafe_cayden"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_cottoncafe_cayden"/>
    </properties>

@@ -103,6 +103,12 @@
   <object id="39" name="Talk Guard" type="event" x="96" y="272" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_nimrod_guard1"/>
+    <property name="act2" value="translated_dialog gram_hub_trans_perf_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_trans_perf_example"/>
+    <property name="act4" value="translated_dialog gram_hub_trans_perf_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_nimrod_jake_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_nimrod_jake_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_trans_perf,gram_npc_spyder_nimrod_jake_answer,Satz A,gram_npc_spyder_nimrod_jake_claimed,2,1"/>
     <property name="behav1" value="talk spyder_nimrod_jake"/>
    </properties>
   </object>
@@ -117,8 +123,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_nimrod_rebel,pre_battle"/>
     <property name="act2" value="add_monster grimachin,30,spyder_nimrod_rebel,5,10"/>
-    <property name="act3" value="start_battle player,spyder_nimrod_rebel"/>
-    <property name="act4" value="char_talk spyder_nimrod_rebel,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_wenn_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_wenn_example"/>
+    <property name="act5" value="translated_dialog gram_hub_wenn_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_nimrod_rebel_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice als:wenn:Weiter,gram_npc_spyder_nimrod_rebel_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_wenn,gram_npc_spyder_nimrod_rebel_answer,wenn,gram_npc_spyder_nimrod_rebel_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_nimrod_rebel"/>
+    <property name="act10" value="char_talk spyder_nimrod_rebel,post_battle_lose"/>
     <property name="behav1" value="talk spyder_nimrod_rebel"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_nimrod_rebel"/>
    </properties>
@@ -149,17 +161,23 @@
   </object>
   <object id="45" name="Talk Tru" type="event" x="96" y="240" width="16" height="16">
    <properties>
-    <property name="act01" value="char_talk spyder_nimrod_tru,pre_battle"/>
-    <property name="act02" value="add_monster grimachin,25,spyder_nimrod_tru,5,10"/>
-    <property name="act03" value="add_monster tigrock,30,spyder_nimrod_tru,5,10"/>
-    <property name="act04" value="add_monster komodraw,30,spyder_nimrod_tru,5,10"/>
-    <property name="act05" value="add_monster sharpfin,30,spyder_nimrod_tru,5,10"/>
-    <property name="act06" value="add_monster embazook,30,spyder_nimrod_tru,5,10"/>
-    <property name="act07" value="start_battle player,spyder_nimrod_tru"/>
-    <property name="act08" value="char_talk spyder_nimrod_tru,post_battle_lose"/>
-    <property name="act09" value="translated_dialog spyder_nimrod_tru3"/>
-    <property name="act11" value="pathfind spyder_nimrod_jake,0,17"/>
-    <property name="act12" value="remove_npc spyder_nimrod_jake"/>
+    <property name="act1" value="char_talk spyder_nimrod_tru,pre_battle"/>
+    <property name="act2" value="add_monster grimachin,25,spyder_nimrod_tru,5,10"/>
+    <property name="act3" value="add_monster tigrock,30,spyder_nimrod_tru,5,10"/>
+    <property name="act4" value="add_monster komodraw,30,spyder_nimrod_tru,5,10"/>
+    <property name="act5" value="add_monster sharpfin,30,spyder_nimrod_tru,5,10"/>
+    <property name="act6" value="add_monster embazook,30,spyder_nimrod_tru,5,10"/>
+    <property name="act7" value="translated_dialog gram_hub_umzu_rule"/>
+    <property name="act8" value="translated_dialog gram_hub_umzu_example"/>
+    <property name="act9" value="translated_dialog gram_hub_umzu_prompt"/>
+    <property name="act10" value="set_variable gram_npc_spyder_nimrod_tru_answer:pending"/>
+    <property name="act11" value="translated_dialog_choice damit stärker zu werden:um stärker zu werden:Weiter,gram_npc_spyder_nimrod_tru_answer"/>
+    <property name="act12" value="practice_feedback gram_hub_umzu,gram_npc_spyder_nimrod_tru_answer,um stärker zu werden,gram_npc_spyder_nimrod_tru_claimed,2,1"/>
+    <property name="act13" value="start_battle player,spyder_nimrod_tru"/>
+    <property name="act14" value="char_talk spyder_nimrod_tru,post_battle_lose"/>
+    <property name="act15" value="translated_dialog spyder_nimrod_tru3"/>
+    <property name="act16" value="pathfind spyder_nimrod_jake,0,17"/>
+    <property name="act17" value="remove_npc spyder_nimrod_jake"/>
     <property name="behav1" value="talk spyder_nimrod_tru"/>
     <property name="cond1" value="not battle_outcome_count player,won,spyder_nimrod_tru,1"/>
    </properties>
@@ -233,6 +251,12 @@
   <object id="58" name="Post Talk Rebel" type="event" x="176" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_nimrod_rebel,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_wenn_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_wenn_example"/>
+    <property name="act4" value="translated_dialog gram_hub_wenn_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_nimrod_rebel_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice als:wenn:Weiter,gram_npc_spyder_nimrod_rebel_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_wenn,gram_npc_spyder_nimrod_rebel_answer,wenn,gram_npc_spyder_nimrod_rebel_claimed,2,1"/>
     <property name="behav1" value="talk spyder_nimrod_rebel"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_nimrod_rebel"/>
    </properties>
@@ -247,6 +271,12 @@
   <object id="60" name="Post Talk Tru" type="event" x="96" y="224" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_nimrod_tru3"/>
+    <property name="act2" value="translated_dialog gram_hub_umzu_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_umzu_example"/>
+    <property name="act4" value="translated_dialog gram_hub_umzu_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_nimrod_tru_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice damit stärker zu werden:um stärker zu werden:Weiter,gram_npc_spyder_nimrod_tru_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_umzu,gram_npc_spyder_nimrod_tru_answer,um stärker zu werden,gram_npc_spyder_nimrod_tru_claimed,2,1"/>
     <property name="behav1" value="talk spyder_nimrod_tru"/>
     <property name="cond1" value="is battle_outcome_count player,won,spyder_nimrod_tru,1"/>
    </properties>
@@ -316,7 +346,13 @@
   <object id="67" name="Talk Elara" type="event" x="80" y="208" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_xeon_creation_trigger"/>
-    <property name="act2" value="translated_dialog_choice no:yes,xeon_creation"/>
+    <property name="act2" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_nimrod_elara_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_nimrod_elara_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nominal,gram_npc_spyder_nimrod_elara_answer,Wegen der Reparatur,gram_npc_spyder_nimrod_elara_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice no:yes,xeon_creation"/>
     <property name="behav1" value="talk spyder_nimrod_elara"/>
     <property name="cond1" value="not variable_set xeon_creation"/>
    </properties>
@@ -324,6 +360,12 @@
   <object id="68" name="Talk Elara Yes" type="event" x="96" y="208" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_xeon_creation_trigger_after"/>
+    <property name="act2" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_nimrod_elara_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_nimrod_elara_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nominal,gram_npc_spyder_nimrod_elara_answer,Wegen der Reparatur,gram_npc_spyder_nimrod_elara_claimed,2,1"/>
     <property name="behav1" value="talk spyder_nimrod_elara"/>
     <property name="cond1" value="is variable_set xeon_creation:done"/>
    </properties>
@@ -331,6 +373,12 @@
   <object id="69" name="Talk Elara No" type="event" x="64" y="208" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_xeon_creation_trigger_no"/>
+    <property name="act2" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_nimrod_elara_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_nimrod_elara_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nominal,gram_npc_spyder_nimrod_elara_answer,Wegen der Reparatur,gram_npc_spyder_nimrod_elara_claimed,2,1"/>
     <property name="behav1" value="talk spyder_nimrod_elara"/>
     <property name="cond1" value="is variable_set xeon_creation:no"/>
    </properties>

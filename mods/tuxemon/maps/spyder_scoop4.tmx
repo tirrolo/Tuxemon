@@ -90,8 +90,14 @@
     <property name="act1" value="char_talk spyder_scoop_orba,pre_battle"/>
     <property name="act2" value="add_monster abesnaki,35,spyder_scoop_orba,5,10"/>
     <property name="act3" value="add_monster spighter,35,spyder_scoop_orba,5,10"/>
-    <property name="act4" value="start_battle player,spyder_scoop_orba"/>
-    <property name="act5" value="translated_dialog spyder_scoop_orba2"/>
+    <property name="act4" value="translated_dialog gram_hub_trotz_nominal_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_trotz_nominal_example"/>
+    <property name="act6" value="translated_dialog gram_hub_trotz_nominal_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_scoop_orba_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_scoop_orba_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_trotz_nominal,gram_npc_spyder_scoop_orba_answer,Satz A,gram_npc_spyder_scoop_orba_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_scoop_orba"/>
+    <property name="act11" value="translated_dialog spyder_scoop_orba2"/>
     <property name="behav1" value="talk spyder_scoop_orba"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_scoop_orba"/>
    </properties>
@@ -131,6 +137,12 @@
   <object id="37" name="Post Talk Arachne" type="event" x="176" y="160" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_scoop_arachne2"/>
+    <property name="act2" value="translated_dialog gram_hub_worauf_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_worauf_example"/>
+    <property name="act4" value="translated_dialog gram_hub_worauf_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_scoop_arachne_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Woran:Worauf:Weiter,gram_npc_spyder_scoop_arachne_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_worauf,gram_npc_spyder_scoop_arachne_answer,Worauf,gram_npc_spyder_scoop_arachne_claimed,2,1"/>
     <property name="behav1" value="talk spyder_scoop_arachne"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_scoop_arachne"/>
     <property name="cond2" value="not variable_set scooplandrace:yes"/>
@@ -145,19 +157,25 @@
   </object>
   <object id="39" name="Talk Landrace" type="event" x="160" y="112" width="16" height="16">
    <properties>
-    <property name="act2" value="translated_dialog spyder_scoop_landrace1"/>
-    <property name="act3" value="wild_encounter sludgehog,40,3,,interior"/>
-    <property name="act4" value="translated_dialog spyder_scoop_landrace2"/>
-    <property name="act6" value="set_variable scooplandrace:yes"/>
-    <property name="act61" value="remove_npc spyder_scoop_landrace"/>
-    <property name="act71" value="pathfind spyder_scoop_weaver,10,3"/>
-    <property name="act81" value="remove_npc spyder_scoop_weaver"/>
-    <property name="act89" value="pathfind spyder_scoop_arachne,10,4"/>
-    <property name="act90" value="char_face spyder_scoop_arachne,down"/>
-    <property name="act91" value="translated_dialog spyder_scoop_landrace3"/>
-    <property name="act92" value="pathfind spyder_scoop_arachne,10,3"/>
-    <property name="act93" value="char_face spyder_scoop_arachne,right"/>
-    <property name="act95" value="remove_npc spyder_scoop_arachne"/>
+    <property name="act1" value="translated_dialog spyder_scoop_landrace1"/>
+    <property name="act2" value="wild_encounter sludgehog,40,3,,interior"/>
+    <property name="act3" value="translated_dialog spyder_scoop_landrace2"/>
+    <property name="act4" value="set_variable scooplandrace:yes"/>
+    <property name="act5" value="translated_dialog gram_hub_zustand_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_zustand_example"/>
+    <property name="act7" value="translated_dialog gram_hub_zustand_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_scoop_landrace_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice ist geschlossen:wurde geschlossen:Weiter,gram_npc_spyder_scoop_landrace_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_zustand,gram_npc_spyder_scoop_landrace_answer,ist geschlossen,gram_npc_spyder_scoop_landrace_claimed,2,1"/>
+    <property name="act11" value="remove_npc spyder_scoop_landrace"/>
+    <property name="act12" value="pathfind spyder_scoop_weaver,10,3"/>
+    <property name="act13" value="remove_npc spyder_scoop_weaver"/>
+    <property name="act14" value="pathfind spyder_scoop_arachne,10,4"/>
+    <property name="act15" value="char_face spyder_scoop_arachne,down"/>
+    <property name="act16" value="translated_dialog spyder_scoop_landrace3"/>
+    <property name="act17" value="pathfind spyder_scoop_arachne,10,3"/>
+    <property name="act18" value="char_face spyder_scoop_arachne,right"/>
+    <property name="act19" value="remove_npc spyder_scoop_arachne"/>
     <property name="behav1" value="talk spyder_scoop_landrace"/>
     <property name="cond1" value="not variable_set scooplandrace:yes"/>
    </properties>
@@ -172,11 +190,17 @@
   </object>
   <object id="41" name="Talk LapinouA" type="event" x="16" y="64" width="16" height="16">
    <properties>
-    <property name="act2" value="translated_dialog spyder_scoop_lapinou1"/>
-    <property name="act3" value="wild_encounter lapinou,30,3,,interior"/>
-    <property name="act4" value="translated_dialog spyder_scoop_lapinou2"/>
-    <property name="act6" value="set_variable scooplapinoua:yes"/>
-    <property name="act7" value="remove_npc spyder_scoop_lapinoua"/>
+    <property name="act1" value="translated_dialog spyder_scoop_lapinou1"/>
+    <property name="act2" value="wild_encounter lapinou,30,3,,interior"/>
+    <property name="act3" value="translated_dialog spyder_scoop_lapinou2"/>
+    <property name="act4" value="set_variable scooplapinoua:yes"/>
+    <property name="act5" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act7" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_scoop_lapinoua_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_scoop_lapinoua_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_nominal,gram_npc_spyder_scoop_lapinoua_answer,Wegen der Reparatur,gram_npc_spyder_scoop_lapinoua_claimed,2,1"/>
+    <property name="act11" value="remove_npc spyder_scoop_lapinoua"/>
     <property name="behav1" value="talk spyder_scoop_lapinoua"/>
     <property name="cond1" value="not variable_set scooplapinoua:yes"/>
    </properties>
@@ -191,11 +215,17 @@
   </object>
   <object id="43" name="Talk LapinouB" type="event" x="144" y="256" width="16" height="16">
    <properties>
-    <property name="act2" value="translated_dialog spyder_scoop_lapinou1"/>
-    <property name="act3" value="wild_encounter lapinou,30,3,,interior"/>
-    <property name="act4" value="translated_dialog spyder_scoop_lapinou2"/>
-    <property name="act6" value="set_variable scooplapinoub:yes"/>
-    <property name="act7" value="remove_npc spyder_scoop_lapinoub"/>
+    <property name="act1" value="translated_dialog spyder_scoop_lapinou1"/>
+    <property name="act2" value="wild_encounter lapinou,30,3,,interior"/>
+    <property name="act3" value="translated_dialog spyder_scoop_lapinou2"/>
+    <property name="act4" value="set_variable scooplapinoub:yes"/>
+    <property name="act5" value="translated_dialog gram_hub_partizip_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_partizip_example"/>
+    <property name="act7" value="translated_dialog gram_hub_partizip_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_scoop_lapinoub_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice gewartete:wartende:Weiter,gram_npc_spyder_scoop_lapinoub_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_partizip,gram_npc_spyder_scoop_lapinoub_answer,wartende,gram_npc_spyder_scoop_lapinoub_claimed,2,1"/>
+    <property name="act11" value="remove_npc spyder_scoop_lapinoub"/>
     <property name="behav1" value="talk spyder_scoop_lapinoub"/>
     <property name="cond1" value="not variable_set scooplapinoub:yes"/>
    </properties>
@@ -210,11 +240,17 @@
   </object>
   <object id="45" name="Talk LapinouC" type="event" x="16" y="256" width="16" height="16">
    <properties>
-    <property name="act2" value="translated_dialog spyder_scoop_lapinou1"/>
-    <property name="act3" value="wild_encounter lapinou,30,3,,interior"/>
-    <property name="act4" value="translated_dialog spyder_scoop_lapinou2"/>
-    <property name="act6" value="set_variable scooplapinouc:yes"/>
-    <property name="act7" value="remove_npc spyder_scoop_lapinouc"/>
+    <property name="act1" value="translated_dialog spyder_scoop_lapinou1"/>
+    <property name="act2" value="wild_encounter lapinou,30,3,,interior"/>
+    <property name="act3" value="translated_dialog spyder_scoop_lapinou2"/>
+    <property name="act4" value="set_variable scooplapinouc:yes"/>
+    <property name="act5" value="translated_dialog gram_hub_trans_perf_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_trans_perf_example"/>
+    <property name="act7" value="translated_dialog gram_hub_trans_perf_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_scoop_lapinouc_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_scoop_lapinouc_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_trans_perf,gram_npc_spyder_scoop_lapinouc_answer,Satz A,gram_npc_spyder_scoop_lapinouc_claimed,2,1"/>
+    <property name="act11" value="remove_npc spyder_scoop_lapinouc"/>
     <property name="behav1" value="talk spyder_scoop_lapinouc"/>
     <property name="cond1" value="not variable_set scooplapinouc:yes"/>
    </properties>
@@ -228,11 +264,17 @@
   </object>
   <object id="47" name="Talk CochiniA" type="event" x="64" y="160" width="16" height="16">
    <properties>
-    <property name="act2" value="translated_dialog spyder_scoop_cochini1"/>
-    <property name="act3" value="wild_encounter cochini,30,3,,interior"/>
-    <property name="act4" value="translated_dialog spyder_scoop_cochini2"/>
-    <property name="act6" value="set_variable scoopcochinia:yes"/>
-    <property name="act7" value="remove_npc spyder_scoop_cochinia"/>
+    <property name="act1" value="translated_dialog spyder_scoop_cochini1"/>
+    <property name="act2" value="wild_encounter cochini,30,3,,interior"/>
+    <property name="act3" value="translated_dialog spyder_scoop_cochini2"/>
+    <property name="act4" value="set_variable scoopcochinia:yes"/>
+    <property name="act5" value="translated_dialog gram_hub_mixed_adj_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_mixed_adj_example"/>
+    <property name="act7" value="translated_dialog gram_hub_mixed_adj_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_scoop_cochinia_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_scoop_cochinia_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_mixed_adj,gram_npc_spyder_scoop_cochinia_answer,Satz B,gram_npc_spyder_scoop_cochinia_claimed,2,1"/>
+    <property name="act11" value="remove_npc spyder_scoop_cochinia"/>
     <property name="behav1" value="talk spyder_scoop_cochinia"/>
     <property name="cond1" value="not variable_set scoopcochinia:yes"/>
    </properties>
@@ -247,11 +289,17 @@
   </object>
   <object id="49" name="Talk CochiniB" type="event" x="16" y="304" width="16" height="16">
    <properties>
-    <property name="act2" value="translated_dialog spyder_scoop_cochini1"/>
-    <property name="act3" value="wild_encounter cochini,30,3,,interior"/>
-    <property name="act4" value="translated_dialog spyder_scoop_cochini2"/>
-    <property name="act6" value="set_variable scoopcochinib:yes"/>
-    <property name="act7" value="remove_npc spyder_scoop_cochinib"/>
+    <property name="act1" value="translated_dialog spyder_scoop_cochini1"/>
+    <property name="act2" value="wild_encounter cochini,30,3,,interior"/>
+    <property name="act3" value="translated_dialog spyder_scoop_cochini2"/>
+    <property name="act4" value="set_variable scoopcochinib:yes"/>
+    <property name="act5" value="translated_dialog gram_hub_praeteritum_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_praeteritum_example"/>
+    <property name="act7" value="translated_dialog gram_hub_praeteritum_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_scoop_cochinib_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice wird gesperrt:wurde gesperrt:Weiter,gram_npc_spyder_scoop_cochinib_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_praeteritum,gram_npc_spyder_scoop_cochinib_answer,wurde gesperrt,gram_npc_spyder_scoop_cochinib_claimed,2,1"/>
+    <property name="act11" value="remove_npc spyder_scoop_cochinib"/>
     <property name="behav1" value="talk spyder_scoop_cochinib"/>
     <property name="cond1" value="not variable_set scoopcochinib:yes"/>
    </properties>
@@ -265,11 +313,17 @@
   </object>
   <object id="51" name="Talk CochiniC" type="event" x="144" y="288" width="16" height="16">
    <properties>
-    <property name="act2" value="translated_dialog spyder_scoop_cochini1"/>
-    <property name="act3" value="wild_encounter cochini,30,3,,interior"/>
-    <property name="act4" value="translated_dialog spyder_scoop_cochini2"/>
-    <property name="act6" value="set_variable scoopcochinic:yes"/>
-    <property name="act7" value="remove_npc spyder_scoop_cochinic"/>
+    <property name="act1" value="translated_dialog spyder_scoop_cochini1"/>
+    <property name="act2" value="wild_encounter cochini,30,3,,interior"/>
+    <property name="act3" value="translated_dialog spyder_scoop_cochini2"/>
+    <property name="act4" value="set_variable scoopcochinic:yes"/>
+    <property name="act5" value="translated_dialog gram_hub_perfekt_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_perfekt_example"/>
+    <property name="act7" value="translated_dialog gram_hub_perfekt_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_scoop_cochinic_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice ist repariert worden:ist repariert:Weiter,gram_npc_spyder_scoop_cochinic_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_perfekt,gram_npc_spyder_scoop_cochinic_answer,ist repariert worden,gram_npc_spyder_scoop_cochinic_claimed,2,1"/>
+    <property name="act11" value="remove_npc spyder_scoop_cochinic"/>
     <property name="behav1" value="talk spyder_scoop_cochinic"/>
     <property name="cond1" value="not variable_set scoopcochinic:yes"/>
    </properties>
@@ -317,6 +371,12 @@
   <object id="59" name="Post Talk Orba" type="event" x="32" y="224" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_scoop_orba2"/>
+    <property name="act2" value="translated_dialog gram_hub_trotz_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_trotz_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_trotz_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_scoop_orba_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_scoop_orba_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_trotz_nominal,gram_npc_spyder_scoop_orba_answer,Satz A,gram_npc_spyder_scoop_orba_claimed,2,1"/>
     <property name="behav1" value="talk spyder_scoop_orba"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_scoop_orba"/>
    </properties>
@@ -324,6 +384,12 @@
   <object id="60" name="Post Talk Weaver" type="event" x="96" y="96" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_scoop_weaver2"/>
+    <property name="act2" value="translated_dialog gram_hub_bevor_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_bevor_example"/>
+    <property name="act4" value="translated_dialog gram_hub_bevor_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_scoop_weaver_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Bevor wir losfahren:Bevor fahren wir los:Weiter,gram_npc_spyder_scoop_weaver_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_bevor,gram_npc_spyder_scoop_weaver_answer,Bevor wir losfahren,gram_npc_spyder_scoop_weaver_claimed,2,1"/>
     <property name="behav1" value="talk spyder_scoop_weaver"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_scoop_weaver"/>
     <property name="cond2" value="not variable_set scooplandrace:yes"/>
@@ -335,8 +401,14 @@
     <property name="act2" value="add_monster cardiwing,40,spyder_scoop_arachne,5,10"/>
     <property name="act3" value="add_monster spighter,40,spyder_scoop_arachne,5,10"/>
     <property name="act4" value="add_monster abesnaki,40,spyder_scoop_arachne,5,10"/>
-    <property name="act5" value="start_battle player,spyder_scoop_arachne"/>
-    <property name="act6" value="translated_dialog spyder_scoop_arachne2"/>
+    <property name="act5" value="translated_dialog gram_hub_worauf_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_worauf_example"/>
+    <property name="act7" value="translated_dialog gram_hub_worauf_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_scoop_arachne_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice Woran:Worauf:Weiter,gram_npc_spyder_scoop_arachne_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_worauf,gram_npc_spyder_scoop_arachne_answer,Worauf,gram_npc_spyder_scoop_arachne_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_scoop_arachne"/>
+    <property name="act12" value="translated_dialog spyder_scoop_arachne2"/>
     <property name="behav1" value="talk spyder_scoop_arachne"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_scoop_arachne"/>
    </properties>

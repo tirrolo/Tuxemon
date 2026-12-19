@@ -122,6 +122,12 @@ events:
   Talk Magician:
     actions:
     - translated_dialog spyder_magician_timber
+    - translated_dialog gram_hub_plusquam_rule
+    - translated_dialog gram_hub_plusquam_example
+    - translated_dialog gram_hub_plusquam_prompt
+    - set_variable gram_npc_spyder_timbercafe_grady_answer:pending
+    - translated_dialog_choice gelernt hatte:gelernt war:Weiter,gram_npc_spyder_timbercafe_grady_answer
+    - practice_feedback gram_hub_plusquam,gram_npc_spyder_timbercafe_grady_answer,gelernt hatte,gram_npc_spyder_timbercafe_grady_claimed,2,1
     behav:
     - talk spyder_timbercafe_grady
     type: event

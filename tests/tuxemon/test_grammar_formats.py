@@ -5,6 +5,7 @@ from types import SimpleNamespace
 from xml.etree import ElementTree
 
 from babel.messages.pofile import read_po
+import yaml
 
 from tuxemon.event.actions.input_variable import InputVariableAction
 from tuxemon.db import BoundingBox, Operator, SpatialCondition
@@ -40,21 +41,52 @@ def conds(event):
 
 def format_events():
     root = ElementTree.parse(MAP).getroot()
-    return root, {
+    events = {
         event.get("name"): props(event)
         for event in root.findall(".//object[@type='event']")
-        if int(event.get("id")) >= 459
+        if 460 <= int(event.get("id")) <= 468
     }
+    for filename in ("spyder_paper_manor.yaml", "spyder_candy_inn1.yaml"):
+        path = ROOT / "maps" / filename
+        source = yaml.safe_load(path.read_text(encoding="utf-8"))
+        for name, event in source["events"].items():
+            if not name.startswith(("Grammar formats ", "gram_formats_")):
+                continue
+            data = {
+                f"act{i}": value
+                for i, value in enumerate(event.get("actions", []), 1)
+            }
+            data.update(
+                (f"cond{i}", value)
+                for i, value in enumerate(event.get("conditions", []), 1)
+            )
+            events[name] = data
+    return root, events
 
 
 def test_formats_menu_and_two_question_paths():
     root, events = format_events()
-    assert len(events) == 40
+    assert len(events) == 39
     assert root.get("nextobjectid") == "499"
-    menu = events["Grammar formats menu"]
-    assert "is variable_set gram_hub_topic:Formate" in conds(menu)
+    menu = next(
+        props(event)
+        for event in root.findall(".//object[@type='event']")
+        if event.get("name") == "Grammar hub menu"
+    )
     assert "set_variable gram_formats_topic:pending" in acts(menu)
-    assert "translated_dialog_choice Freitext:Baukasten:Fehlersuche:Weiter,gram_formats_topic" in acts(menu)
+    assert "translated_dialog_choice Freitext:Weiter,gram_formats_topic" in acts(menu)
+
+    for filename, character, trigger in (
+        ("spyder_paper_manor.yaml", "spyder_papermanor_princeton", "Baukasten"),
+        ("spyder_candy_inn1.yaml", "spyder_candyinn_prof", "Fehlersuche"),
+    ):
+        path = ROOT / "maps" / filename
+        source = yaml.safe_load(path.read_text(encoding="utf-8"))
+        assert any(
+            f"set_variable gram_formats_topic:{trigger}" in event.get("actions", [])
+            and f"talk {character}" in event.get("behav", [])
+            for event in source["events"].values()
+        )
     for topic, slugs in TOPICS.items():
         start = events[f"Grammar formats {topic} start"]
         assert f"is variable_set gram_formats_topic:{topic}" in conds(start)
@@ -209,15 +241,15 @@ def test_money_condition_keeps_variable_amounts_working():
 
 
 def test_new_format_text_exists_in_both_catalogs():
-    root = ElementTree.parse(MAP).getroot()
+    _, events = format_events()
     keys = set()
-    for prop in root.findall(".//property"):
-        value = prop.get("value", "")
-        if value.startswith("translated_dialog gram_formats_"):
-            keys.add(value.split(" ", 1)[1])
-        elif value.startswith("input_variable gram_formats_"):
-            keys.add(value.split(" ", 1)[1].split(",", 1)[0])
-    assert len(keys) == 39
+    for event in events.values():
+        for value in acts(event):
+            if value.startswith("translated_dialog gram_formats_"):
+                keys.add(value.split(" ", 1)[1])
+            elif value.startswith("input_variable gram_formats_"):
+                keys.add(value.split(" ", 1)[1].split(",", 1)[0])
+    assert len(keys) == 38
     for locale in ("de_DE", "en_US"):
         path = ROOT / "l18n" / locale / "LC_MESSAGES" / "base.po"
         with path.open("rb") as source:

@@ -126,7 +126,13 @@
   <object id="42" name="Open Berry Shop" type="event" x="192" y="64" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_timber_berryseller"/>
-    <property name="act3" value="open_shop spyder_timberscoop_bram,buy_item"/>
+    <property name="act2" value="open_shop spyder_timberscoop_bram,buy_item"/>
+    <property name="act3" value="translated_dialog gram_hub_verbmix_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_verbmix_example"/>
+    <property name="act5" value="translated_dialog gram_hub_verbmix_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_timberscoop_bram_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_timberscoop_bram_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_verbmix,gram_npc_spyder_timberscoop_bram_answer,Satz A,gram_npc_spyder_timberscoop_bram_claimed,2,1"/>
     <property name="behav1" value="talk spyder_timberscoop_bram"/>
    </properties>
   </object>

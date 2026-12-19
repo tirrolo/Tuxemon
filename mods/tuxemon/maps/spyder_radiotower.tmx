@@ -94,6 +94,12 @@
   <object id="22" name="Talk Donald" type="event" x="176" y="208" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_omnichannel_donald1"/>
+    <property name="act2" value="translated_dialog gram_hub_modal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_modal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_modal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_scoop_donald_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice müssen geprüft:müssen geprüft werden:Weiter,gram_npc_spyder_scoop_donald_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_modal,gram_npc_spyder_scoop_donald_answer,müssen geprüft werden,gram_npc_spyder_scoop_donald_claimed,2,1"/>
     <property name="behav1" value="talk spyder_scoop_donald"/>
    </properties>
   </object>

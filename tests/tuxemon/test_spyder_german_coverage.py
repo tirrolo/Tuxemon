@@ -6,6 +6,7 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 from babel.messages.pofile import read_po
+import yaml
 
 
 ROOT = Path(__file__).resolve().parents[2] / "mods" / "tuxemon"
@@ -32,7 +33,13 @@ def spyder_dialogue_keys():
                 for prop in ElementTree.parse(path).findall(".//property")
             ]
         elif path.suffix == ".yaml":
-            values = path.read_text(encoding="utf-8").splitlines()
+            data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+            values = [
+                action
+                for event in (data.get("events") or {}).values()
+                if isinstance(event, dict)
+                for action in event.get("actions", [])
+            ]
         else:
             continue
         for value in values:
@@ -116,8 +123,8 @@ def test_spyder_grammar_choices_have_feedback_and_skip():
             options, variable = choices[0].removeprefix(
                 "translated_dialog_choice "
             ).rsplit(",", 1)
-            if variable.startswith(("gram_hub_", "gram_formats_")):
-                continue  # The repeatable practice menus have their own checks.
+            if variable.startswith(("gram_hub_", "gram_formats_", "gram_npc_")):
+                continue  # Repeatable and distributed practice has separate checks.
             exercise_count += 1
             correct, wrong, skip = options.split(":")
             assert skip == "Weiter"

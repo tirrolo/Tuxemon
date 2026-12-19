@@ -288,6 +288,12 @@
   <object id="72" name="Post Talk astor" type="event" x="176" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_walled_astor,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_modal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_modal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_modal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_walled_astor_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice müssen geprüft:müssen geprüft werden:Weiter,gram_npc_spyder_walled_astor_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_modal,gram_npc_spyder_walled_astor_answer,müssen geprüft werden,gram_npc_spyder_walled_astor_claimed,2,1"/>
     <property name="behav1" value="talk spyder_walled_astor"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_walled_astor"/>
    </properties>
@@ -295,6 +301,12 @@
   <object id="73" name="Post Talk girard" type="event" x="64" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_walled_girard,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_trotz_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_trotz_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_trotz_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_walled_girard_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_walled_girard_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_trotz_nominal,gram_npc_spyder_walled_girard_answer,Satz A,gram_npc_spyder_walled_girard_claimed,2,1"/>
     <property name="behav1" value="talk spyder_walled_girard"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_walled_girard"/>
    </properties>
@@ -302,6 +314,12 @@
   <object id="74" name="Post Talk ford" type="event" x="64" y="96" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_walled_ford,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_partizip_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_partizip_example"/>
+    <property name="act4" value="translated_dialog gram_hub_partizip_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_walled_ford_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice gewartete:wartende:Weiter,gram_npc_spyder_walled_ford_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_partizip,gram_npc_spyder_walled_ford_answer,wartende,gram_npc_spyder_walled_ford_claimed,2,1"/>
     <property name="behav1" value="talk spyder_walled_ford"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_walled_ford"/>
    </properties>
@@ -309,6 +327,12 @@
   <object id="75" name="Post Talk vanderbilt" type="event" x="176" y="96" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_walled_vanderbilt,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_bevor_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_bevor_example"/>
+    <property name="act4" value="translated_dialog gram_hub_bevor_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_walled_vanderbilt_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Bevor wir losfahren:Bevor fahren wir los:Weiter,gram_npc_spyder_walled_vanderbilt_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_bevor,gram_npc_spyder_walled_vanderbilt_answer,Bevor wir losfahren,gram_npc_spyder_walled_vanderbilt_claimed,2,1"/>
     <property name="behav1" value="talk spyder_walled_vanderbilt"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_walled_vanderbilt"/>
    </properties>
@@ -316,6 +340,12 @@
   <object id="76" name="Post Talk fugger" type="event" x="176" y="32" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_walled_fugger,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_trans_perf_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_trans_perf_example"/>
+    <property name="act4" value="translated_dialog gram_hub_trans_perf_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_walled_fugger_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_walled_fugger_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_trans_perf,gram_npc_spyder_walled_fugger_answer,Satz A,gram_npc_spyder_walled_fugger_claimed,2,1"/>
     <property name="behav1" value="talk spyder_walled_fugger"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_walled_fugger"/>
    </properties>
@@ -323,6 +353,12 @@
   <object id="77" name="Post Talk carnegie" type="event" x="48" y="32" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_walled_carnegie,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_nebensatz_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nebensatz_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nebensatz_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_walled_carnegie_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird repariert:repariert wird:Weiter,gram_npc_spyder_walled_carnegie_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nebensatz,gram_npc_spyder_walled_carnegie_answer,repariert wird,gram_npc_spyder_walled_carnegie_claimed,2,1"/>
     <property name="behav1" value="talk spyder_walled_carnegie"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_walled_carnegie"/>
    </properties>

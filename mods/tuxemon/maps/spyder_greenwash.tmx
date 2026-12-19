@@ -238,6 +238,12 @@
   <object id="89" name="Post Talk Broer" type="event" x="160" y="96" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_greenwash_broer,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_plusquam_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_plusquam_example"/>
+    <property name="act4" value="translated_dialog gram_hub_plusquam_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_greenwash_broer_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice gelernt hatte:gelernt war:Weiter,gram_npc_spyder_greenwash_broer_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_plusquam,gram_npc_spyder_greenwash_broer_answer,gelernt hatte,gram_npc_spyder_greenwash_broer_claimed,2,1"/>
     <property name="behav1" value="talk spyder_greenwash_broer"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_greenwash_broer"/>
    </properties>
@@ -245,6 +251,12 @@
   <object id="90" name="Post Talk Clarence" type="event" x="176" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_greenwash_clarence,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_verbmix_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_verbmix_example"/>
+    <property name="act4" value="translated_dialog gram_hub_verbmix_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_greenwash_clarence_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_greenwash_clarence_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_verbmix,gram_npc_spyder_greenwash_clarence_answer,Satz A,gram_npc_spyder_greenwash_clarence_claimed,2,1"/>
     <property name="behav1" value="talk spyder_greenwash_clarence"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_greenwash_clarence"/>
    </properties>
@@ -252,6 +264,12 @@
   <object id="91" name="Post Talk Lewie" type="event" x="144" y="176" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_greenwash_lewie,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_n_dekl_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_n_dekl_example"/>
+    <property name="act4" value="translated_dialog gram_hub_n_dekl_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_greenwash_lewie_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Kollegen:Kollege:Weiter,gram_npc_spyder_greenwash_lewie_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_n_dekl,gram_npc_spyder_greenwash_lewie_answer,Kollegen,gram_npc_spyder_greenwash_lewie_claimed,2,1"/>
     <property name="behav1" value="talk spyder_greenwash_lewie"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_greenwash_lewie"/>
    </properties>
@@ -259,6 +277,12 @@
   <object id="92" name="Post Talk Chip" type="event" x="96" y="272" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_greenwash_chip,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_ersatz_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_ersatz_example"/>
+    <property name="act4" value="translated_dialog gram_hub_ersatz_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_greenwash_chip_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat trainiert müssen:hat trainieren müssen:Weiter,gram_npc_spyder_greenwash_chip_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_ersatz,gram_npc_spyder_greenwash_chip_answer,hat trainieren müssen,gram_npc_spyder_greenwash_chip_claimed,2,1"/>
     <property name="behav1" value="talk spyder_greenwash_chip"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_greenwash_chip"/>
    </properties>
@@ -266,6 +290,12 @@
   <object id="93" name="Post Talk Morehouse" type="event" x="144" y="304" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_greenwash_morehouse,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_praeteritum_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_praeteritum_example"/>
+    <property name="act4" value="translated_dialog gram_hub_praeteritum_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_greenwash_morehouse_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird gesperrt:wurde gesperrt:Weiter,gram_npc_spyder_greenwash_morehouse_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_praeteritum,gram_npc_spyder_greenwash_morehouse_answer,wurde gesperrt,gram_npc_spyder_greenwash_morehouse_claimed,2,1"/>
     <property name="behav1" value="talk spyder_greenwash_morehouse"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_greenwash_morehouse"/>
    </properties>

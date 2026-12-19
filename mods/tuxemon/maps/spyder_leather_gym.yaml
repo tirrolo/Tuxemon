@@ -13,12 +13,24 @@ events:
   Brad:
     actions:
     - translated_dialog spyder_leathergym_brad1
+    - translated_dialog gram_hub_akk_adj_rule
+    - translated_dialog gram_hub_akk_adj_example
+    - translated_dialog gram_hub_akk_adj_prompt
+    - set_variable gram_npc_spyder_leathergym_bradfort_answer:pending
+    - translated_dialog_choice alten:alte:Weiter,gram_npc_spyder_leathergym_bradfort_answer
+    - practice_feedback gram_hub_akk_adj,gram_npc_spyder_leathergym_bradfort_answer,alten,gram_npc_spyder_leathergym_bradfort_claimed,2,1
     behav:
     - talk spyder_leathergym_bradfort
     type: event
   Bradfort:
     actions:
     - translated_dialog spyder_leathergym_bradfort1
+    - translated_dialog gram_hub_ging_rule
+    - translated_dialog gram_hub_ging_example
+    - translated_dialog gram_hub_ging_prompt
+    - set_variable gram_npc_spyder_leathergym_brad_answer:pending
+    - translated_dialog_choice ging:gehte:Weiter,gram_npc_spyder_leathergym_brad_answer
+    - practice_feedback gram_hub_ging,gram_npc_spyder_leathergym_brad_answer,ging,gram_npc_spyder_leathergym_brad_claimed,2,1
     - start_battle spyder_leathergym_chad,spyder_leathergym_brad
     - set_variable chadvsbrad:done
     behav:
@@ -27,6 +39,12 @@ events:
   Chad:
     actions:
     - translated_dialog spyder_leathergym_chad1
+    - translated_dialog gram_hub_vorgang_rule
+    - translated_dialog gram_hub_vorgang_example
+    - translated_dialog gram_hub_vorgang_prompt
+    - set_variable gram_npc_spyder_leathergym_chad_answer:pending
+    - translated_dialog_choice wird repariert:ist repariert:Weiter,gram_npc_spyder_leathergym_chad_answer
+    - practice_feedback gram_hub_vorgang,gram_npc_spyder_leathergym_chad_answer,wird repariert,gram_npc_spyder_leathergym_chad_claimed,2,1
     - start_battle spyder_leathergym_brad,spyder_leathergym_chad
     - set_variable chadvsbrad:done
     behav:
@@ -44,6 +62,12 @@ events:
   Chardfort:
     actions:
     - translated_dialog spyder_leathergym_chadfort1
+    - translated_dialog gram_hub_obwohl_rule
+    - translated_dialog gram_hub_obwohl_example
+    - translated_dialog gram_hub_obwohl_prompt
+    - set_variable gram_npc_spyder_leathergym_chadfort_answer:pending
+    - translated_dialog_choice Obwohl ich müde bin:Obwohl ich bin müde:Weiter,gram_npc_spyder_leathergym_chadfort_answer
+    - practice_feedback gram_hub_obwohl,gram_npc_spyder_leathergym_chadfort_answer,Obwohl ich müde bin,gram_npc_spyder_leathergym_chadfort_claimed,2,1
     behav:
     - talk spyder_leathergym_chadfort
     type: event
@@ -106,6 +130,12 @@ events:
   Gigachad:
     actions:
     - translated_dialog spyder_leathergym_gigachad1
+    - translated_dialog gram_hub_gegessen_rule
+    - translated_dialog gram_hub_gegessen_example
+    - translated_dialog gram_hub_gegessen_prompt
+    - set_variable gram_npc_spyder_leathergym_gigachad_answer:pending
+    - translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_leathergym_gigachad_answer
+    - practice_feedback gram_hub_gegessen,gram_npc_spyder_leathergym_gigachad_answer,hat gegessen,gram_npc_spyder_leathergym_gigachad_claimed,2,1
     behav:
     - talk spyder_leathergym_gigachad
     type: event
@@ -166,6 +196,12 @@ events:
   Virgin:
     actions:
     - translated_dialog spyder_leathergym_virgin1
+    - translated_dialog gram_hub_gelaufen_rule
+    - translated_dialog gram_hub_gelaufen_example
+    - translated_dialog gram_hub_gelaufen_prompt
+    - set_variable gram_npc_spyder_leathergym_virgin_answer:pending
+    - translated_dialog_choice sind gelaufen:haben gelaufen:Weiter,gram_npc_spyder_leathergym_virgin_answer
+    - practice_feedback gram_hub_gelaufen,gram_npc_spyder_leathergym_virgin_answer,sind gelaufen,gram_npc_spyder_leathergym_virgin_claimed,2,1
     behav:
     - talk spyder_leathergym_virgin
     type: event

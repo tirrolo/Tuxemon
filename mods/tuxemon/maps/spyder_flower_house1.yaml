@@ -33,12 +33,24 @@ events:
   Talk Firefighter:
     actions:
     - translated_dialog spyder_flowerhouse1_firefighter
+    - translated_dialog gram_hub_akk_adj_rule
+    - translated_dialog gram_hub_akk_adj_example
+    - translated_dialog gram_hub_akk_adj_prompt
+    - set_variable gram_npc_spyder_flowerhouse1_willie_answer:pending
+    - translated_dialog_choice alten:alte:Weiter,gram_npc_spyder_flowerhouse1_willie_answer
+    - practice_feedback gram_hub_akk_adj,gram_npc_spyder_flowerhouse1_willie_answer,alten,gram_npc_spyder_flowerhouse1_willie_claimed,2,1
     behav:
     - talk spyder_flowerhouse1_willie
     type: event
   Talk Granny:
     actions:
     - translated_dialog spyder_flowerhouse1_granny
+    - translated_dialog gram_hub_ging_rule
+    - translated_dialog gram_hub_ging_example
+    - translated_dialog gram_hub_ging_prompt
+    - set_variable gram_npc_spyder_flowerhouse1_jonette_answer:pending
+    - translated_dialog_choice ging:gehte:Weiter,gram_npc_spyder_flowerhouse1_jonette_answer
+    - practice_feedback gram_hub_ging,gram_npc_spyder_flowerhouse1_jonette_answer,ging,gram_npc_spyder_flowerhouse1_jonette_claimed,2,1
     behav:
     - talk spyder_flowerhouse1_jonette
     type: event

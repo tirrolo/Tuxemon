@@ -404,8 +404,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_route2_roddick,pre_battle"/>
     <property name="act2" value="add_monster spighter,8,spyder_route2_roddick,5,10"/>
-    <property name="act3" value="start_battle player,spyder_route2_roddick"/>
-    <property name="act4" value="char_talk spyder_route2_roddick,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_brachte_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_brachte_example"/>
+    <property name="act5" value="translated_dialog gram_hub_brachte_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_route2_roddick_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice brachte:bringte:Weiter,gram_npc_spyder_route2_roddick_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_brachte,gram_npc_spyder_route2_roddick_answer,brachte,gram_npc_spyder_route2_roddick_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_route2_roddick"/>
+    <property name="act10" value="char_talk spyder_route2_roddick,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route2_roddick"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route2_roddick"/>
    </properties>
@@ -415,8 +421,14 @@
     <property name="act1" value="char_talk spyder_route2_marion,pre_battle"/>
     <property name="act2" value="add_monster aardorn,7,spyder_route2_marion,5,10"/>
     <property name="act3" value="add_monster aardorn,7,spyder_route2_marion,5,10"/>
-    <property name="act4" value="start_battle player,spyder_route2_marion"/>
-    <property name="act5" value="char_talk spyder_route2_marion,post_battle_lose"/>
+    <property name="act4" value="translated_dialog gram_hub_angefangen_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_angefangen_example"/>
+    <property name="act6" value="translated_dialog gram_hub_angefangen_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_route2_marion_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_route2_marion_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_angefangen,gram_npc_spyder_route2_marion_answer,hat angefangen,gram_npc_spyder_route2_marion_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_route2_marion"/>
+    <property name="act11" value="char_talk spyder_route2_marion,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route2_marion"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route2_marion"/>
    </properties>
@@ -427,8 +439,14 @@
     <property name="act2" value="add_monster cardiling,7,spyder_route2_graf,5,10"/>
     <property name="act3" value="add_monster cataspike,5,spyder_route2_graf,5,10"/>
     <property name="act4" value="add_monster cataspike,5,spyder_route2_graf,5,10"/>
-    <property name="act5" value="start_battle player,spyder_route2_graf"/>
-    <property name="act6" value="char_talk spyder_route2_graf,post_battle_lose"/>
+    <property name="act5" value="translated_dialog gram_hub_gelaufen_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_gelaufen_example"/>
+    <property name="act7" value="translated_dialog gram_hub_gelaufen_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_route2_graf_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice sind gelaufen:haben gelaufen:Weiter,gram_npc_spyder_route2_graf_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_gelaufen,gram_npc_spyder_route2_graf_answer,sind gelaufen,gram_npc_spyder_route2_graf_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_route2_graf"/>
+    <property name="act12" value="char_talk spyder_route2_graf,post_battle_lose"/>
     <property name="behav1" value="talk spyder_route2_graf"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_route2_graf"/>
    </properties>
@@ -560,6 +578,12 @@
   <object id="211" name="Post Talk roddick" type="event" x="192" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route2_roddick,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_brachte_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_brachte_example"/>
+    <property name="act4" value="translated_dialog gram_hub_brachte_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route2_roddick_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice brachte:bringte:Weiter,gram_npc_spyder_route2_roddick_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_brachte,gram_npc_spyder_route2_roddick_answer,brachte,gram_npc_spyder_route2_roddick_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route2_roddick"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route2_roddick"/>
    </properties>
@@ -567,6 +591,12 @@
   <object id="212" name="Post Talk marion" type="event" x="208" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route2_marion,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_angefangen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_angefangen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_angefangen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route2_marion_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_route2_marion_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_angefangen,gram_npc_spyder_route2_marion_answer,hat angefangen,gram_npc_spyder_route2_marion_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route2_marion"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route2_marion"/>
    </properties>
@@ -574,6 +604,12 @@
   <object id="213" name="Post Talk graf" type="event" x="224" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route2_graf,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_gelaufen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_gelaufen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_gelaufen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route2_graf_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice sind gelaufen:haben gelaufen:Weiter,gram_npc_spyder_route2_graf_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_gelaufen,gram_npc_spyder_route2_graf_answer,sind gelaufen,gram_npc_spyder_route2_graf_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route2_graf"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route2_graf"/>
    </properties>

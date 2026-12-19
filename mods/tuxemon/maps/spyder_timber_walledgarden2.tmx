@@ -272,6 +272,12 @@
   <object id="79" name="Post Talk rufus" type="event" x="144" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_walled_rufus,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_wenn_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_wenn_example"/>
+    <property name="act4" value="translated_dialog gram_hub_wenn_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_walled_rufus_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice als:wenn:Weiter,gram_npc_spyder_walled_rufus_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_wenn,gram_npc_spyder_walled_rufus_answer,wenn,gram_npc_spyder_walled_rufus_claimed,2,1"/>
     <property name="behav1" value="talk spyder_walled_rufus"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_walled_rufus"/>
    </properties>
@@ -279,6 +285,12 @@
   <object id="80" name="Post Talk crassus" type="event" x="144" y="208" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_walled_crassus,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_walled_crassus_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_walled_crassus_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nominal,gram_npc_spyder_walled_crassus_answer,Wegen der Reparatur,gram_npc_spyder_walled_crassus_claimed,2,1"/>
     <property name="behav1" value="talk spyder_walled_crassus"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_walled_crassus"/>
    </properties>
@@ -286,6 +298,12 @@
   <object id="81" name="Post Talk osman" type="event" x="144" y="160" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_walled_osman,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_als_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_als_example"/>
+    <property name="act4" value="translated_dialog gram_hub_als_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_walled_osman_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Als:Wenn:Weiter,gram_npc_spyder_walled_osman_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_als,gram_npc_spyder_walled_osman_answer,Als,gram_npc_spyder_walled_osman_claimed,2,1"/>
     <property name="behav1" value="talk spyder_walled_osman"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_walled_osman"/>
    </properties>
@@ -293,6 +311,12 @@
   <object id="82" name="Post Talk Alexander" type="event" x="96" y="160" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_walled_alexander,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_perfekt_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_perfekt_example"/>
+    <property name="act4" value="translated_dialog gram_hub_perfekt_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_walled_alexander_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice ist repariert worden:ist repariert:Weiter,gram_npc_spyder_walled_alexander_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_perfekt,gram_npc_spyder_walled_alexander_answer,ist repariert worden,gram_npc_spyder_walled_alexander_claimed,2,1"/>
     <property name="behav1" value="talk spyder_walled_alexander"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_walled_alexander"/>
    </properties>
@@ -300,6 +324,12 @@
   <object id="83" name="Post Talk augustus" type="event" x="80" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_walled_augustus,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_zustand_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_zustand_example"/>
+    <property name="act4" value="translated_dialog gram_hub_zustand_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_walled_augustus_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice ist geschlossen:wurde geschlossen:Weiter,gram_npc_spyder_walled_augustus_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_zustand,gram_npc_spyder_walled_augustus_answer,ist geschlossen,gram_npc_spyder_walled_augustus_claimed,2,1"/>
     <property name="behav1" value="talk spyder_walled_augustus"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_walled_augustus"/>
    </properties>
@@ -307,6 +337,12 @@
   <object id="84" name="Post Talk musa" type="event" x="160" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_walled_musa,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_waehrend_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_waehrend_example"/>
+    <property name="act4" value="translated_dialog gram_hub_waehrend_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_walled_musa_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Während ich lernen:Während ich lerne:Weiter,gram_npc_spyder_walled_musa_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_waehrend,gram_npc_spyder_walled_musa_answer,Während ich lerne,gram_npc_spyder_walled_musa_claimed,2,1"/>
     <property name="behav1" value="talk spyder_walled_musa"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_walled_musa"/>
    </properties>

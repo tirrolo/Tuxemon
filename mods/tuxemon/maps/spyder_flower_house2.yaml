@@ -22,6 +22,12 @@ events:
   Talk Scientist:
     actions:
     - translated_dialog spyder_flowerhouse2_scientist
+    - translated_dialog gram_hub_vorgang_rule
+    - translated_dialog gram_hub_vorgang_example
+    - translated_dialog gram_hub_vorgang_prompt
+    - set_variable gram_npc_spyder_flowerhouse2_bruce_answer:pending
+    - translated_dialog_choice wird repariert:ist repariert:Weiter,gram_npc_spyder_flowerhouse2_bruce_answer
+    - practice_feedback gram_hub_vorgang,gram_npc_spyder_flowerhouse2_bruce_answer,wird repariert,gram_npc_spyder_flowerhouse2_bruce_claimed,2,1
     behav:
     - talk spyder_flowerhouse2_bruce
     type: event
@@ -32,6 +38,12 @@ events:
     - translated_dialog spyder_flowerhouse2_soldier2
     - translated_dialog spyder_flowerhouse2_soldier3
     - translated_dialog spyder_flowerhouse2_soldier4
+    - translated_dialog gram_hub_obwohl_rule
+    - translated_dialog gram_hub_obwohl_example
+    - translated_dialog gram_hub_obwohl_prompt
+    - set_variable gram_npc_spyder_flowerhouse2_pip_answer:pending
+    - translated_dialog_choice Obwohl ich müde bin:Obwohl ich bin müde:Weiter,gram_npc_spyder_flowerhouse2_pip_answer
+    - practice_feedback gram_hub_obwohl,gram_npc_spyder_flowerhouse2_pip_answer,Obwohl ich müde bin,gram_npc_spyder_flowerhouse2_pip_claimed,2,1
     behav:
     - talk spyder_flowerhouse2_pip
     conditions:
@@ -41,6 +53,12 @@ events:
     actions:
     - translated_dialog spyder_flowerhouse2_soldier5
     - set_variable soldier_on_mission:on
+    - translated_dialog gram_hub_obwohl_rule
+    - translated_dialog gram_hub_obwohl_example
+    - translated_dialog gram_hub_obwohl_prompt
+    - set_variable gram_npc_spyder_flowerhouse2_pip_answer:pending
+    - translated_dialog_choice Obwohl ich müde bin:Obwohl ich bin müde:Weiter,gram_npc_spyder_flowerhouse2_pip_answer
+    - practice_feedback gram_hub_obwohl,gram_npc_spyder_flowerhouse2_pip_answer,Obwohl ich müde bin,gram_npc_spyder_flowerhouse2_pip_claimed,2,1
     behav:
     - talk spyder_flowerhouse2_pip
     conditions:

@@ -61,6 +61,170 @@ events:
   Talk Princeton:
     actions:
     - translated_dialog spyder_papermanor_oldman
+    - set_variable gram_formats_topic:Baukasten
     behav:
     - talk spyder_papermanor_princeton
+    type: event
+  "Grammar formats Baukasten start":
+    actions:
+    - "set_variable gram_formats_topic:done"
+    - "translated_dialog gram_formats_obwohl_bau_rule"
+    - "translated_dialog gram_formats_obwohl_bau_example"
+    - "translated_dialog gram_formats_obwohl_bau_prompt1"
+    - "set_variable gram_formats_obwohl_bau_part1:pending"
+    - "translated_dialog_choice ich bin müde:ich müde bin:Weiter,gram_formats_obwohl_bau_part1"
+    conditions:
+    - "is variable_set gram_formats_topic:Baukasten"
+    type: event
+  "gram_formats_obwohl_bau first step correct":
+    actions:
+    - "set_variable gram_formats_obwohl_bau_part1:done"
+    - "translated_dialog gram_formats_obwohl_bau_prompt2"
+    - "set_variable gram_formats_obwohl_bau_part2:pending"
+    - "translated_dialog_choice ich trainiere weiter:trainiere ich weiter:Weiter,gram_formats_obwohl_bau_part2"
+    conditions:
+    - "is variable_set gram_formats_obwohl_bau_part1:ich müde bin"
+    type: event
+  "gram_formats_obwohl_bau first step wrong with penalty":
+    actions:
+    - "translated_dialog gram_formats_obwohl_bau_wrong1"
+    - "modify_money player,-5"
+    - "set_variable gram_formats_obwohl_bau_part1:done"
+    - "translated_dialog gram_formats_nachdem_bau_rule"
+    - "translated_dialog gram_formats_nachdem_bau_example"
+    - "translated_dialog gram_formats_nachdem_bau_prompt1"
+    - "set_variable gram_formats_nachdem_bau_part1:pending"
+    - "translated_dialog_choice wir angekommen waren:wir waren angekommen:Weiter,gram_formats_nachdem_bau_part1"
+    conditions:
+    - "is variable_set gram_formats_obwohl_bau_part1:ich bin müde"
+    - "is money_is player,greater_or_equal,5"
+    type: event
+  "gram_formats_obwohl_bau first step wrong at money floor":
+    actions:
+    - "translated_dialog gram_formats_obwohl_bau_wrong1"
+    - "set_variable gram_formats_obwohl_bau_part1:done"
+    - "translated_dialog gram_formats_nachdem_bau_rule"
+    - "translated_dialog gram_formats_nachdem_bau_example"
+    - "translated_dialog gram_formats_nachdem_bau_prompt1"
+    - "set_variable gram_formats_nachdem_bau_part1:pending"
+    - "translated_dialog_choice wir angekommen waren:wir waren angekommen:Weiter,gram_formats_nachdem_bau_part1"
+    conditions:
+    - "is variable_set gram_formats_obwohl_bau_part1:ich bin müde"
+    - "is money_is player,less_than,5"
+    type: event
+  "gram_formats_obwohl_bau first correct":
+    actions:
+    - "translated_dialog gram_formats_obwohl_bau_correct"
+    - "modify_money player,10"
+    - "set_variable gram_formats_obwohl_bau_claimed:yes"
+    - "set_variable gram_formats_obwohl_bau_part2:done"
+    - "translated_dialog gram_formats_nachdem_bau_rule"
+    - "translated_dialog gram_formats_nachdem_bau_example"
+    - "translated_dialog gram_formats_nachdem_bau_prompt1"
+    - "set_variable gram_formats_nachdem_bau_part1:pending"
+    - "translated_dialog_choice wir angekommen waren:wir waren angekommen:Weiter,gram_formats_nachdem_bau_part1"
+    conditions:
+    - "is variable_set gram_formats_obwohl_bau_part2:trainiere ich weiter"
+    - "not variable_set gram_formats_obwohl_bau_claimed:yes"
+    type: event
+  "gram_formats_obwohl_bau repeated correct":
+    actions:
+    - "translated_dialog gram_formats_obwohl_bau_correct"
+    - "set_variable gram_formats_obwohl_bau_part2:done"
+    - "translated_dialog gram_formats_nachdem_bau_rule"
+    - "translated_dialog gram_formats_nachdem_bau_example"
+    - "translated_dialog gram_formats_nachdem_bau_prompt1"
+    - "set_variable gram_formats_nachdem_bau_part1:pending"
+    - "translated_dialog_choice wir angekommen waren:wir waren angekommen:Weiter,gram_formats_nachdem_bau_part1"
+    conditions:
+    - "is variable_set gram_formats_obwohl_bau_part2:trainiere ich weiter"
+    - "is variable_set gram_formats_obwohl_bau_claimed:yes"
+    type: event
+  "gram_formats_obwohl_bau second step wrong with penalty":
+    actions:
+    - "translated_dialog gram_formats_obwohl_bau_wrong2"
+    - "modify_money player,-5"
+    - "set_variable gram_formats_obwohl_bau_part2:done"
+    - "translated_dialog gram_formats_nachdem_bau_rule"
+    - "translated_dialog gram_formats_nachdem_bau_example"
+    - "translated_dialog gram_formats_nachdem_bau_prompt1"
+    - "set_variable gram_formats_nachdem_bau_part1:pending"
+    - "translated_dialog_choice wir angekommen waren:wir waren angekommen:Weiter,gram_formats_nachdem_bau_part1"
+    conditions:
+    - "is variable_set gram_formats_obwohl_bau_part2:ich trainiere weiter"
+    - "is money_is player,greater_or_equal,5"
+    type: event
+  "gram_formats_obwohl_bau second step wrong at money floor":
+    actions:
+    - "translated_dialog gram_formats_obwohl_bau_wrong2"
+    - "set_variable gram_formats_obwohl_bau_part2:done"
+    - "translated_dialog gram_formats_nachdem_bau_rule"
+    - "translated_dialog gram_formats_nachdem_bau_example"
+    - "translated_dialog gram_formats_nachdem_bau_prompt1"
+    - "set_variable gram_formats_nachdem_bau_part1:pending"
+    - "translated_dialog_choice wir angekommen waren:wir waren angekommen:Weiter,gram_formats_nachdem_bau_part1"
+    conditions:
+    - "is variable_set gram_formats_obwohl_bau_part2:ich trainiere weiter"
+    - "is money_is player,less_than,5"
+    type: event
+  "gram_formats_nachdem_bau first step correct":
+    actions:
+    - "set_variable gram_formats_nachdem_bau_part1:done"
+    - "translated_dialog gram_formats_nachdem_bau_prompt2"
+    - "set_variable gram_formats_nachdem_bau_part2:pending"
+    - "translated_dialog_choice suchten wir den Kapitän:wir suchten den Kapitän:Weiter,gram_formats_nachdem_bau_part2"
+    conditions:
+    - "is variable_set gram_formats_nachdem_bau_part1:wir angekommen waren"
+    type: event
+  "gram_formats_nachdem_bau first step wrong with penalty":
+    actions:
+    - "translated_dialog gram_formats_nachdem_bau_wrong1"
+    - "modify_money player,-5"
+    - "set_variable gram_formats_nachdem_bau_part1:done"
+    conditions:
+    - "is variable_set gram_formats_nachdem_bau_part1:wir waren angekommen"
+    - "is money_is player,greater_or_equal,5"
+    type: event
+  "gram_formats_nachdem_bau first step wrong at money floor":
+    actions:
+    - "translated_dialog gram_formats_nachdem_bau_wrong1"
+    - "set_variable gram_formats_nachdem_bau_part1:done"
+    conditions:
+    - "is variable_set gram_formats_nachdem_bau_part1:wir waren angekommen"
+    - "is money_is player,less_than,5"
+    type: event
+  "gram_formats_nachdem_bau first correct":
+    actions:
+    - "translated_dialog gram_formats_nachdem_bau_correct"
+    - "modify_money player,10"
+    - "set_variable gram_formats_nachdem_bau_claimed:yes"
+    - "set_variable gram_formats_nachdem_bau_part2:done"
+    conditions:
+    - "is variable_set gram_formats_nachdem_bau_part2:suchten wir den Kapitän"
+    - "not variable_set gram_formats_nachdem_bau_claimed:yes"
+    type: event
+  "gram_formats_nachdem_bau repeated correct":
+    actions:
+    - "translated_dialog gram_formats_nachdem_bau_correct"
+    - "set_variable gram_formats_nachdem_bau_part2:done"
+    conditions:
+    - "is variable_set gram_formats_nachdem_bau_part2:suchten wir den Kapitän"
+    - "is variable_set gram_formats_nachdem_bau_claimed:yes"
+    type: event
+  "gram_formats_nachdem_bau second step wrong with penalty":
+    actions:
+    - "translated_dialog gram_formats_nachdem_bau_wrong2"
+    - "modify_money player,-5"
+    - "set_variable gram_formats_nachdem_bau_part2:done"
+    conditions:
+    - "is variable_set gram_formats_nachdem_bau_part2:wir suchten den Kapitän"
+    - "is money_is player,greater_or_equal,5"
+    type: event
+  "gram_formats_nachdem_bau second step wrong at money floor":
+    actions:
+    - "translated_dialog gram_formats_nachdem_bau_wrong2"
+    - "set_variable gram_formats_nachdem_bau_part2:done"
+    conditions:
+    - "is variable_set gram_formats_nachdem_bau_part2:wir suchten den Kapitän"
+    - "is money_is player,less_than,5"
     type: event

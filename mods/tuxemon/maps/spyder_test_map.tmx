@@ -91,14 +91,20 @@
   </object>
   <object id="602" name="Talk Cleo" type="event" x="304" y="48" width="16" height="16">
    <properties>
-    <property name="act09" value="set_bubble spyder_route5_cleo,exclamation"/>
-    <property name="act10" value="char_talk spyder_route5_cleo,pre_battle"/>
-    <property name="act20" value="add_monster memnomnom,5,spyder_route5_cleo,99,99"/>
-    <property name="act30" value="add_monster memnomnom,5,spyder_route5_cleo,99,99"/>
-    <property name="act40" value="start_battle player,spyder_route5_cleo"/>
-    <property name="act41" value="set_bubble spyder_route5_cleo"/>
-    <property name="act50" value="char_talk spyder_route5_cleo,post_battle_lose"/>
-    <property name="act60" value="set_variable testcleo:yes"/>
+    <property name="act1" value="set_bubble spyder_route5_cleo,exclamation"/>
+    <property name="act2" value="char_talk spyder_route5_cleo,pre_battle"/>
+    <property name="act3" value="add_monster memnomnom,5,spyder_route5_cleo,99,99"/>
+    <property name="act4" value="add_monster memnomnom,5,spyder_route5_cleo,99,99"/>
+    <property name="act5" value="translated_dialog gram_hub_modal_rule"/>
+    <property name="act6" value="translated_dialog gram_hub_modal_example"/>
+    <property name="act7" value="translated_dialog gram_hub_modal_prompt"/>
+    <property name="act8" value="set_variable gram_npc_spyder_route5_cleo_answer:pending"/>
+    <property name="act9" value="translated_dialog_choice müssen geprüft:müssen geprüft werden:Weiter,gram_npc_spyder_route5_cleo_answer"/>
+    <property name="act10" value="practice_feedback gram_hub_modal,gram_npc_spyder_route5_cleo_answer,müssen geprüft werden,gram_npc_spyder_route5_cleo_claimed,2,1"/>
+    <property name="act11" value="start_battle player,spyder_route5_cleo"/>
+    <property name="act12" value="set_bubble spyder_route5_cleo"/>
+    <property name="act13" value="char_talk spyder_route5_cleo,post_battle_lose"/>
+    <property name="act14" value="set_variable testcleo:yes"/>
     <property name="behav1" value="talk spyder_route5_cleo"/>
     <property name="cond1" value="not variable_set testcleo:yes"/>
    </properties>
@@ -124,6 +130,12 @@
   <object id="604" name="Post Talk Cleo" type="event" x="240" y="48" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_route5_cleo,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_modal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_modal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_modal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_route5_cleo_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice müssen geprüft:müssen geprüft werden:Weiter,gram_npc_spyder_route5_cleo_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_modal,gram_npc_spyder_route5_cleo_answer,müssen geprüft werden,gram_npc_spyder_route5_cleo_claimed,2,1"/>
     <property name="behav1" value="talk spyder_route5_cleo"/>
     <property name="cond1" value="is variable_set testcleo:yes"/>
    </properties>

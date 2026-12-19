@@ -153,6 +153,12 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_mieke1"/>
     <property name="act2" value="translated_dialog spyder_flower_mieke_nobudaye"/>
+    <property name="act3" value="translated_dialog gram_hub_jedesto_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_jedesto_example"/>
+    <property name="act5" value="translated_dialog gram_hub_jedesto_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_flower_mieke_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Je mehr ich übe:Desto mehr ich übe:Weiter,gram_npc_spyder_flower_mieke_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_jedesto,gram_npc_spyder_flower_mieke_answer,Je mehr ich übe,gram_npc_spyder_flower_mieke_claimed,2,1"/>
     <property name="behav1" value="talk spyder_flower_mieke"/>
     <property name="cond1" value="not has_monster player,budaye"/>
     <property name="cond2" value="not variable_set mieke_hastraded:yes"/>
@@ -161,7 +167,13 @@
   <object id="405" name="Talk Mieke - Has Budaye" type="event" x="320" y="464" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_mieke1"/>
-    <property name="act2" value="translated_dialog_choice yes:no,mieke_willtrade"/>
+    <property name="act2" value="translated_dialog gram_hub_jedesto_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_jedesto_example"/>
+    <property name="act4" value="translated_dialog gram_hub_jedesto_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_flower_mieke_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Je mehr ich übe:Desto mehr ich übe:Weiter,gram_npc_spyder_flower_mieke_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_jedesto,gram_npc_spyder_flower_mieke_answer,Je mehr ich übe,gram_npc_spyder_flower_mieke_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice yes:no,mieke_willtrade"/>
     <property name="behav1" value="talk spyder_flower_mieke"/>
     <property name="cond1" value="is has_monster player,budaye"/>
     <property name="cond2" value="not variable_set mieke_hastraded:yes"/>
@@ -271,6 +283,12 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_fez1"/>
     <property name="act2" value="translated_dialog spyder_flower_fez_noignibus"/>
+    <property name="act3" value="translated_dialog gram_hub_bevor_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_bevor_example"/>
+    <property name="act5" value="translated_dialog gram_hub_bevor_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_flower_fez_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Bevor wir losfahren:Bevor fahren wir los:Weiter,gram_npc_spyder_flower_fez_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_bevor,gram_npc_spyder_flower_fez_answer,Bevor wir losfahren,gram_npc_spyder_flower_fez_claimed,2,1"/>
     <property name="behav1" value="talk spyder_flower_fez"/>
     <property name="cond1" value="not has_monster player,ignibus"/>
     <property name="cond2" value="not variable_set fez_hastraded:yes"/>
@@ -279,7 +297,13 @@
   <object id="429" name="Talk Fez - Has Ignibus" type="event" x="352" y="416" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_fez1"/>
-    <property name="act2" value="translated_dialog_choice yes:no,fez_willtrade"/>
+    <property name="act2" value="translated_dialog gram_hub_bevor_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_bevor_example"/>
+    <property name="act4" value="translated_dialog gram_hub_bevor_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_flower_fez_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Bevor wir losfahren:Bevor fahren wir los:Weiter,gram_npc_spyder_flower_fez_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_bevor,gram_npc_spyder_flower_fez_answer,Bevor wir losfahren,gram_npc_spyder_flower_fez_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice yes:no,fez_willtrade"/>
     <property name="behav1" value="talk spyder_flower_fez"/>
     <property name="cond1" value="is has_monster player,ignibus"/>
     <property name="cond2" value="not variable_set fez_hastraded:yes"/>
@@ -307,6 +331,12 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_cady1"/>
     <property name="act2" value="translated_dialog spyder_flower_cady_nogrintot"/>
+    <property name="act3" value="translated_dialog gram_hub_als_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_als_example"/>
+    <property name="act5" value="translated_dialog gram_hub_als_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_flower_cady_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Als:Wenn:Weiter,gram_npc_spyder_flower_cady_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_als,gram_npc_spyder_flower_cady_answer,Als,gram_npc_spyder_flower_cady_claimed,2,1"/>
     <property name="behav1" value="talk spyder_flower_cady"/>
     <property name="cond1" value="not has_monster player,grintot"/>
     <property name="cond2" value="not variable_set cady_hastraded:yes"/>
@@ -315,7 +345,13 @@
   <object id="433" name="Talk Cady - Has Grintot" type="event" x="448" y="512" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_cady1"/>
-    <property name="act2" value="translated_dialog_choice yes:no,cady_willtrade"/>
+    <property name="act2" value="translated_dialog gram_hub_als_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_als_example"/>
+    <property name="act4" value="translated_dialog gram_hub_als_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_flower_cady_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Als:Wenn:Weiter,gram_npc_spyder_flower_cady_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_als,gram_npc_spyder_flower_cady_answer,Als,gram_npc_spyder_flower_cady_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice yes:no,cady_willtrade"/>
     <property name="behav1" value="talk spyder_flower_cady"/>
     <property name="cond1" value="is has_monster player,grintot"/>
     <property name="cond2" value="not variable_set cady_hastraded:yes"/>
@@ -343,6 +379,12 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_sandy1"/>
     <property name="act2" value="translated_dialog spyder_flower_sandy_notweesher"/>
+    <property name="act3" value="translated_dialog gram_hub_paired_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_paired_example"/>
+    <property name="act5" value="translated_dialog gram_hub_paired_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_flower_sandy_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_flower_sandy_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_paired,gram_npc_spyder_flower_sandy_answer,Satz A,gram_npc_spyder_flower_sandy_claimed,2,1"/>
     <property name="behav1" value="talk spyder_flower_sandy"/>
     <property name="cond1" value="not has_monster player,tweesher"/>
     <property name="cond2" value="not variable_set sandy_hastraded:yes"/>
@@ -351,7 +393,13 @@
   <object id="437" name="Talk Sandy - Has Tweesher" type="event" x="432" y="352" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_sandy1"/>
-    <property name="act2" value="translated_dialog_choice yes:no,sandy_willtrade"/>
+    <property name="act2" value="translated_dialog gram_hub_paired_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_paired_example"/>
+    <property name="act4" value="translated_dialog gram_hub_paired_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_flower_sandy_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_flower_sandy_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_paired,gram_npc_spyder_flower_sandy_answer,Satz A,gram_npc_spyder_flower_sandy_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice yes:no,sandy_willtrade"/>
     <property name="behav1" value="talk spyder_flower_sandy"/>
     <property name="cond1" value="is has_monster player,tweesher"/>
     <property name="cond2" value="not variable_set sandy_hastraded:yes"/>
@@ -394,7 +442,13 @@
   <object id="441" name="Talk Captain - Flower" type="event" x="192" y="464" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_river_captain2"/>
-    <property name="act2" value="translated_dialog_choice paper_town:leather_town:flower_city,rivergoto"/>
+    <property name="act2" value="translated_dialog gram_hub_mixed_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_mixed_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_mixed_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_captain_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_captain_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_mixed_adj,gram_npc_spyder_captain_answer,Satz B,gram_npc_spyder_captain_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice paper_town:leather_town:flower_city,rivergoto"/>
     <property name="behav1" value="talk spyder_captain"/>
     <property name="cond1" value="not variable_set seentimber:yes"/>
    </properties>
@@ -402,7 +456,13 @@
   <object id="445" name="Talk Captain - Timber" type="event" x="208" y="464" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_river_captain2"/>
-    <property name="act2" value="translated_dialog_choice paper_town:leather_town:flower_city:timber_town,rivergoto"/>
+    <property name="act2" value="translated_dialog gram_hub_mixed_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_mixed_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_mixed_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_captain_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_captain_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_mixed_adj,gram_npc_spyder_captain_answer,Satz B,gram_npc_spyder_captain_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice paper_town:leather_town:flower_city:timber_town,rivergoto"/>
     <property name="behav1" value="talk spyder_captain"/>
     <property name="cond1" value="not variable_set seencandy:yes"/>
     <property name="cond2" value="is variable_set seentimber:yes"/>
@@ -411,7 +471,13 @@
   <object id="448" name="Talk Captain - Candy" type="event" x="224" y="464" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_river_captain2"/>
-    <property name="act2" value="translated_dialog_choice paper_town:leather_town:flower_city:timber_town:candy_port,rivergoto"/>
+    <property name="act2" value="translated_dialog gram_hub_mixed_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_mixed_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_mixed_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_captain_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_captain_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_mixed_adj,gram_npc_spyder_captain_answer,Satz B,gram_npc_spyder_captain_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice paper_town:leather_town:flower_city:timber_town:candy_port,rivergoto"/>
     <property name="behav1" value="talk spyder_captain"/>
     <property name="cond1" value="is variable_set seencandy:yes"/>
    </properties>
@@ -551,6 +617,12 @@
   <object id="482" name="Talk Monk no pass" type="event" x="496" y="288" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_monk1"/>
+    <property name="act2" value="translated_dialog gram_hub_alsob_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_alsob_example"/>
+    <property name="act4" value="translated_dialog gram_hub_alsob_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_flower_monk_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice als ob er weiß alles:als ob er alles wüsste:Weiter,gram_npc_spyder_flower_monk_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_alsob,gram_npc_spyder_flower_monk_answer,als ob er alles wüsste,gram_npc_spyder_flower_monk_claimed,2,1"/>
     <property name="behav1" value="talk spyder_flower_monk"/>
     <property name="cond1" value="not has_item player,dojo_pass"/>
    </properties>
@@ -565,6 +637,12 @@
   <object id="484" name="Talk Monk pass" type="event" x="480" y="288" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_monk2"/>
+    <property name="act2" value="translated_dialog gram_hub_alsob_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_alsob_example"/>
+    <property name="act4" value="translated_dialog gram_hub_alsob_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_flower_monk_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice als ob er weiß alles:als ob er alles wüsste:Weiter,gram_npc_spyder_flower_monk_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_alsob,gram_npc_spyder_flower_monk_answer,als ob er alles wüsste,gram_npc_spyder_flower_monk_claimed,2,1"/>
     <property name="behav1" value="talk spyder_flower_monk"/>
     <property name="cond1" value="is has_item player,dojo_pass"/>
    </properties>
@@ -646,12 +724,24 @@
   <object id="506" name="Talk Rockitten" type="event" x="64" y="384" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog rockitten"/>
+    <property name="act2" value="translated_dialog gram_hub_nested_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nested_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nested_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_flower_rockitten_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_flower_rockitten_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nested,gram_npc_spyder_flower_rockitten_answer,Satz B,gram_npc_spyder_flower_rockitten_claimed,2,1"/>
     <property name="behav1" value="talk spyder_flower_rockitten"/>
    </properties>
   </object>
   <object id="507" name="Talk Conileaf" type="event" x="96" y="368" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog conileaf"/>
+    <property name="act2" value="translated_dialog gram_hub_wenn_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_wenn_example"/>
+    <property name="act4" value="translated_dialog gram_hub_wenn_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_flower_conileaf_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice als:wenn:Weiter,gram_npc_spyder_flower_conileaf_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_wenn,gram_npc_spyder_flower_conileaf_answer,wenn,gram_npc_spyder_flower_conileaf_claimed,2,1"/>
     <property name="behav1" value="talk spyder_flower_conileaf"/>
    </properties>
   </object>
@@ -664,6 +754,12 @@
   <object id="509" name="Talk Fisher" type="event" x="64" y="496" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_fisher2"/>
+    <property name="act2" value="translated_dialog gram_hub_umzu_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_umzu_example"/>
+    <property name="act4" value="translated_dialog gram_hub_umzu_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_flower_fisher_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice damit stärker zu werden:um stärker zu werden:Weiter,gram_npc_spyder_flower_fisher_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_umzu,gram_npc_spyder_flower_fisher_answer,um stärker zu werden,gram_npc_spyder_flower_fisher_claimed,2,1"/>
     <property name="behav1" value="talk spyder_flower_fisher"/>
     <property name="cond2" value="not has_item player,fishing_rod"/>
    </properties>
@@ -671,6 +767,12 @@
   <object id="510" name="Talk Fisher (No Rod)" type="event" x="80" y="496" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_fisher1"/>
+    <property name="act2" value="translated_dialog gram_hub_umzu_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_umzu_example"/>
+    <property name="act4" value="translated_dialog gram_hub_umzu_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_flower_fisher_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice damit stärker zu werden:um stärker zu werden:Weiter,gram_npc_spyder_flower_fisher_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_umzu,gram_npc_spyder_flower_fisher_answer,um stärker zu werden,gram_npc_spyder_flower_fisher_claimed,2,1"/>
     <property name="behav1" value="talk spyder_flower_fisher"/>
     <property name="cond2" value="is has_item player,fishing_rod"/>
    </properties>

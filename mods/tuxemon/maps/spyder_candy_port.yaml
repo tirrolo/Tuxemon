@@ -80,6 +80,12 @@ events:
   Talk Captain - Candy:
     actions:
     - translated_dialog spyder_river_captain2
+    - translated_dialog gram_hub_mixed_adj_rule
+    - translated_dialog gram_hub_mixed_adj_example
+    - translated_dialog gram_hub_mixed_adj_prompt
+    - set_variable gram_npc_spyder_captain_answer:pending
+    - translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_captain_answer
+    - practice_feedback gram_hub_mixed_adj,gram_npc_spyder_captain_answer,Satz B,gram_npc_spyder_captain_claimed,2,1
     - translated_dialog_choice paper_town:leather_town:flower_city:timber_town:candy_port,rivergoto
     behav:
     - talk spyder_captain
@@ -90,6 +96,12 @@ events:
   Talk Captain - No Monsters:
     actions:
     - translated_dialog spyder_river_captain_nomonsters
+    - translated_dialog gram_hub_mixed_adj_rule
+    - translated_dialog gram_hub_mixed_adj_example
+    - translated_dialog gram_hub_mixed_adj_prompt
+    - set_variable gram_npc_spyder_captain_answer:pending
+    - translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_captain_answer
+    - practice_feedback gram_hub_mixed_adj,gram_npc_spyder_captain_answer,Satz B,gram_npc_spyder_captain_claimed,2,1
     behav:
     - talk spyder_captain
     conditions:
@@ -99,6 +111,12 @@ events:
   Talk Monk:
     actions:
     - translated_dialog spyder_candyport_monk2
+    - translated_dialog gram_hub_rel_prep_rule
+    - translated_dialog gram_hub_rel_prep_example
+    - translated_dialog gram_hub_rel_prep_prompt
+    - set_variable gram_npc_spyder_candyport_monk_answer:pending
+    - translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_candyport_monk_answer
+    - practice_feedback gram_hub_rel_prep,gram_npc_spyder_candyport_monk_answer,Satz B,gram_npc_spyder_candyport_monk_claimed,2,1
     behav:
     - talk spyder_candyport_monk
     conditions:
@@ -107,6 +125,12 @@ events:
   Talk Monk Question:
     actions:
     - translated_dialog spyder_candyport_monk1
+    - translated_dialog gram_hub_rel_prep_rule
+    - translated_dialog gram_hub_rel_prep_example
+    - translated_dialog gram_hub_rel_prep_prompt
+    - set_variable gram_npc_spyder_candyport_monk_answer:pending
+    - translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_candyport_monk_answer
+    - practice_feedback gram_hub_rel_prep,gram_npc_spyder_candyport_monk_answer,Satz B,gram_npc_spyder_candyport_monk_claimed,2,1
     - translated_dialog_choice thats_crazy:thats_wild,seizedtimber
     - translated_dialog spyder_candyport_monk2
     behav:

@@ -265,36 +265,72 @@ events:
   Talk Historian:
     actions:
     - translated_dialog spyder_museum_historian1
+    - translated_dialog gram_hub_plusquam_rule
+    - translated_dialog gram_hub_plusquam_example
+    - translated_dialog gram_hub_plusquam_prompt
+    - set_variable gram_npc_spyder_leathermuseum_historian_answer:pending
+    - translated_dialog_choice gelernt hatte:gelernt war:Weiter,gram_npc_spyder_leathermuseum_historian_answer
+    - practice_feedback gram_hub_plusquam,gram_npc_spyder_leathermuseum_historian_answer,gelernt hatte,gram_npc_spyder_leathermuseum_historian_claimed,2,1
     behav:
     - talk spyder_leathermuseum_historian
     type: event
   Talk Miner:
     actions:
     - translated_dialog spyder_museum_miner1
+    - translated_dialog gram_hub_brachte_rule
+    - translated_dialog gram_hub_brachte_example
+    - translated_dialog gram_hub_brachte_prompt
+    - set_variable gram_npc_spyder_leathermuseum_davie_answer:pending
+    - translated_dialog_choice brachte:bringte:Weiter,gram_npc_spyder_leathermuseum_davie_answer
+    - practice_feedback gram_hub_brachte,gram_npc_spyder_leathermuseum_davie_answer,brachte,gram_npc_spyder_leathermuseum_davie_claimed,2,1
     behav:
     - talk spyder_leathermuseum_davie
     type: event
   Talk PostBoy:
     actions:
     - translated_dialog spyder_museum_postboy1
+    - translated_dialog gram_hub_ersatz_rule
+    - translated_dialog gram_hub_ersatz_example
+    - translated_dialog gram_hub_ersatz_prompt
+    - set_variable gram_npc_spyder_leathermuseum_kasey_answer:pending
+    - translated_dialog_choice hat trainiert müssen:hat trainieren müssen:Weiter,gram_npc_spyder_leathermuseum_kasey_answer
+    - practice_feedback gram_hub_ersatz,gram_npc_spyder_leathermuseum_kasey_answer,hat trainieren müssen,gram_npc_spyder_leathermuseum_kasey_claimed,2,1
     behav:
     - talk spyder_leathermuseum_kasey
     type: event
   Talk Security:
     actions:
     - translated_dialog spyder_museum_security1
+    - translated_dialog gram_hub_verbmix_rule
+    - translated_dialog gram_hub_verbmix_example
+    - translated_dialog gram_hub_verbmix_prompt
+    - set_variable gram_npc_spyder_leathermuseum_security_answer:pending
+    - translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_leathermuseum_security_answer
+    - practice_feedback gram_hub_verbmix,gram_npc_spyder_leathermuseum_security_answer,Satz A,gram_npc_spyder_leathermuseum_security_claimed,2,1
     behav:
     - talk spyder_leathermuseum_security
     type: event
   Talk Shopkeeper:
     actions:
     - translated_dialog spyder_museum_shopkeeper_chat
+    - translated_dialog gram_hub_kaeme_rule
+    - translated_dialog gram_hub_kaeme_example
+    - translated_dialog gram_hub_kaeme_prompt
+    - set_variable gram_npc_spyder_leathermuseum_giles_answer:pending
+    - translated_dialog_choice kam:käme:Weiter,gram_npc_spyder_leathermuseum_giles_answer
+    - practice_feedback gram_hub_kaeme,gram_npc_spyder_leathermuseum_giles_answer,käme,gram_npc_spyder_leathermuseum_giles_claimed,2,1
     behav:
     - talk spyder_leathermuseum_giles
     type: event
   Talk Visitor:
     actions:
     - translated_dialog spyder_museum_visitor1
+    - translated_dialog gram_hub_irreal_past_rule
+    - translated_dialog gram_hub_irreal_past_example
+    - translated_dialog gram_hub_irreal_past_prompt
+    - set_variable gram_npc_spyder_leathermuseum_visitor_answer:pending
+    - translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_leathermuseum_visitor_answer
+    - practice_feedback gram_hub_irreal_past,gram_npc_spyder_leathermuseum_visitor_answer,Satz A,gram_npc_spyder_leathermuseum_visitor_claimed,2,1
     behav:
     - talk spyder_leathermuseum_visitor
     type: event

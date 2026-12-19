@@ -78,6 +78,12 @@ events:
     actions:
     - translated_dialog spyder_flower_mantleseller
     - open_shop spyder_flowerscoop_orla,buy_item
+    - translated_dialog gram_hub_gelaufen_rule
+    - translated_dialog gram_hub_gelaufen_example
+    - translated_dialog gram_hub_gelaufen_prompt
+    - set_variable gram_npc_spyder_flowerscoop_orla_answer:pending
+    - translated_dialog_choice sind gelaufen:haben gelaufen:Weiter,gram_npc_spyder_flowerscoop_orla_answer
+    - practice_feedback gram_hub_gelaufen,gram_npc_spyder_flowerscoop_orla_answer,sind gelaufen,gram_npc_spyder_flowerscoop_orla_claimed,2,1
     behav:
     - talk spyder_flowerscoop_orla
     type: event

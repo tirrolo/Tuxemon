@@ -107,8 +107,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_dragonscave_tomas,pre_battle"/>
     <property name="act2" value="add_monster allagon,40,spyder_dragonscave_tomas,5,10"/>
-    <property name="act3" value="start_battle player,spyder_dragonscave_tomas"/>
-    <property name="act4" value="char_talk spyder_dragonscave_tomas,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_zustand_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_zustand_example"/>
+    <property name="act5" value="translated_dialog gram_hub_zustand_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_dragonscave_tomas_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice ist geschlossen:wurde geschlossen:Weiter,gram_npc_spyder_dragonscave_tomas_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_zustand,gram_npc_spyder_dragonscave_tomas_answer,ist geschlossen,gram_npc_spyder_dragonscave_tomas_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_dragonscave_tomas"/>
+    <property name="act10" value="char_talk spyder_dragonscave_tomas,post_battle_lose"/>
     <property name="behav1" value="talk spyder_dragonscave_tomas"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_tomas"/>
    </properties>
@@ -123,8 +129,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_dragonscave_lessa,pre_battle"/>
     <property name="act2" value="add_monster allagon,42,spyder_dragonscave_lessa,5,10"/>
-    <property name="act3" value="start_battle player,spyder_dragonscave_lessa"/>
-    <property name="act4" value="char_talk spyder_dragonscave_lessa,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_modal_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_modal_example"/>
+    <property name="act5" value="translated_dialog gram_hub_modal_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_dragonscave_lessa_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice müssen geprüft:müssen geprüft werden:Weiter,gram_npc_spyder_dragonscave_lessa_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_modal,gram_npc_spyder_dragonscave_lessa_answer,müssen geprüft werden,gram_npc_spyder_dragonscave_lessa_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_dragonscave_lessa"/>
+    <property name="act10" value="char_talk spyder_dragonscave_lessa,post_battle_lose"/>
     <property name="behav1" value="talk spyder_dragonscave_lessa"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_lessa"/>
    </properties>
@@ -140,8 +152,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_dragonscave_cailin,pre_battle"/>
     <property name="act2" value="add_monster dragarbor,41,spyder_dragonscave_cailin,5,10"/>
-    <property name="act3" value="start_battle player,spyder_dragonscave_cailin"/>
-    <property name="act4" value="char_talk spyder_dragonscave_cailin,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_rel_prep_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_rel_prep_example"/>
+    <property name="act5" value="translated_dialog gram_hub_rel_prep_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_dragonscave_cailin_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_dragonscave_cailin_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_rel_prep,gram_npc_spyder_dragonscave_cailin_answer,Satz B,gram_npc_spyder_dragonscave_cailin_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_dragonscave_cailin"/>
+    <property name="act10" value="char_talk spyder_dragonscave_cailin,post_battle_lose"/>
     <property name="behav1" value="talk spyder_dragonscave_cailin"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_cailin"/>
    </properties>
@@ -157,8 +175,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_dragonscave_griffin,pre_battle"/>
     <property name="act2" value="add_monster bigfin,40,spyder_dragonscave_griffin,5,10"/>
-    <property name="act3" value="start_battle player,spyder_dragonscave_griffin"/>
-    <property name="act4" value="char_talk spyder_dragonscave_griffin,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_perfekt_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_perfekt_example"/>
+    <property name="act5" value="translated_dialog gram_hub_perfekt_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_dragonscave_griffin_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice ist repariert worden:ist repariert:Weiter,gram_npc_spyder_dragonscave_griffin_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_perfekt,gram_npc_spyder_dragonscave_griffin_answer,ist repariert worden,gram_npc_spyder_dragonscave_griffin_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_dragonscave_griffin"/>
+    <property name="act10" value="char_talk spyder_dragonscave_griffin,post_battle_lose"/>
     <property name="behav1" value="talk spyder_dragonscave_griffin"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_griffin"/>
    </properties>
@@ -174,8 +198,14 @@
    <properties>
     <property name="act1" value="char_talk spyder_dragonscave_daenny,pre_battle"/>
     <property name="act2" value="add_monster eaglace,42,spyder_dragonscave_daenny,5,10"/>
-    <property name="act3" value="start_battle player,spyder_dragonscave_daenny"/>
-    <property name="act4" value="char_talk spyder_dragonscave_daenny,post_battle_lose"/>
+    <property name="act3" value="translated_dialog gram_hub_praeteritum_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_praeteritum_example"/>
+    <property name="act5" value="translated_dialog gram_hub_praeteritum_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_dragonscave_daenny_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice wird gesperrt:wurde gesperrt:Weiter,gram_npc_spyder_dragonscave_daenny_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_praeteritum,gram_npc_spyder_dragonscave_daenny_answer,wurde gesperrt,gram_npc_spyder_dragonscave_daenny_claimed,2,1"/>
+    <property name="act9" value="start_battle player,spyder_dragonscave_daenny"/>
+    <property name="act10" value="char_talk spyder_dragonscave_daenny,post_battle_lose"/>
     <property name="behav1" value="talk spyder_dragonscave_daenny"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_daenny"/>
    </properties>
@@ -191,10 +221,16 @@
     <property name="act1" value="char_talk spyder_dragonscave_benden,pre_battle"/>
     <property name="act2" value="add_monster dragarbor,41,spyder_dragonscave_benden,5,10"/>
     <property name="act3" value="add_monster sapragon,43,spyder_dragonscave_benden,5,10"/>
-    <property name="act4" value="start_battle player,spyder_dragonscave_benden"/>
-    <property name="act5" value="char_talk spyder_dragonscave_benden,post_battle_lose"/>
-    <property name="act6" value="set_monster_health"/>
-    <property name="act7" value="set_monster_status"/>
+    <property name="act4" value="translated_dialog gram_hub_worauf_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_worauf_example"/>
+    <property name="act6" value="translated_dialog gram_hub_worauf_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_dragonscave_benden_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice Woran:Worauf:Weiter,gram_npc_spyder_dragonscave_benden_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_worauf,gram_npc_spyder_dragonscave_benden_answer,Worauf,gram_npc_spyder_dragonscave_benden_claimed,2,1"/>
+    <property name="act10" value="start_battle player,spyder_dragonscave_benden"/>
+    <property name="act11" value="char_talk spyder_dragonscave_benden,post_battle_lose"/>
+    <property name="act12" value="set_monster_health"/>
+    <property name="act13" value="set_monster_status"/>
     <property name="behav1" value="talk spyder_dragonscave_benden"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_benden"/>
    </properties>
@@ -434,6 +470,12 @@
   <object id="106" name="Post Talk Cailin" type="event" x="176" y="528" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dragonscave_cailin,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_rel_prep_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_rel_prep_example"/>
+    <property name="act4" value="translated_dialog gram_hub_rel_prep_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dragonscave_cailin_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_dragonscave_cailin_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_rel_prep,gram_npc_spyder_dragonscave_cailin_answer,Satz B,gram_npc_spyder_dragonscave_cailin_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dragonscave_cailin"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dragonscave_cailin"/>
    </properties>
@@ -441,6 +483,12 @@
   <object id="107" name="Post Talk Daenny" type="event" x="192" y="528" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dragonscave_daenny,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_praeteritum_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_praeteritum_example"/>
+    <property name="act4" value="translated_dialog gram_hub_praeteritum_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dragonscave_daenny_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird gesperrt:wurde gesperrt:Weiter,gram_npc_spyder_dragonscave_daenny_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_praeteritum,gram_npc_spyder_dragonscave_daenny_answer,wurde gesperrt,gram_npc_spyder_dragonscave_daenny_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dragonscave_daenny"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dragonscave_daenny"/>
    </properties>
@@ -448,6 +496,12 @@
   <object id="108" name="Post Talk Tomas" type="event" x="176" y="544" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dragonscave_tomas,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_zustand_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_zustand_example"/>
+    <property name="act4" value="translated_dialog gram_hub_zustand_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dragonscave_tomas_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice ist geschlossen:wurde geschlossen:Weiter,gram_npc_spyder_dragonscave_tomas_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_zustand,gram_npc_spyder_dragonscave_tomas_answer,ist geschlossen,gram_npc_spyder_dragonscave_tomas_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dragonscave_tomas"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dragonscave_tomas"/>
    </properties>
@@ -455,6 +509,12 @@
   <object id="109" name="Post Talk Griffin" type="event" x="192" y="544" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dragonscave_griffin,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_perfekt_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_perfekt_example"/>
+    <property name="act4" value="translated_dialog gram_hub_perfekt_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dragonscave_griffin_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice ist repariert worden:ist repariert:Weiter,gram_npc_spyder_dragonscave_griffin_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_perfekt,gram_npc_spyder_dragonscave_griffin_answer,ist repariert worden,gram_npc_spyder_dragonscave_griffin_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dragonscave_griffin"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dragonscave_griffin"/>
    </properties>
@@ -462,6 +522,12 @@
   <object id="110" name="Post Talk Lessa" type="event" x="208" y="528" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dragonscave_lessa,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_modal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_modal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_modal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dragonscave_lessa_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice müssen geprüft:müssen geprüft werden:Weiter,gram_npc_spyder_dragonscave_lessa_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_modal,gram_npc_spyder_dragonscave_lessa_answer,müssen geprüft werden,gram_npc_spyder_dragonscave_lessa_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dragonscave_lessa"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dragonscave_lessa"/>
    </properties>

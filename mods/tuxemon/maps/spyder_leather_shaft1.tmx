@@ -79,24 +79,48 @@
   <object id="20" name="Guy1" type="event" x="64" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_leathershaft1_miner1"/>
+    <property name="act2" value="translated_dialog gram_hub_dat_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_dat_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_dat_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_leathershaft1_cole_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice netten:nette:Weiter,gram_npc_spyder_leathershaft1_cole_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_dat_adj,gram_npc_spyder_leathershaft1_cole_answer,netten,gram_npc_spyder_leathershaft1_cole_claimed,2,1"/>
     <property name="behav1" value="talk spyder_leathershaft1_cole"/>
    </properties>
   </object>
   <object id="21" name="Guy3" type="event" x="128" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_leathershaft1_beryll1"/>
+    <property name="act2" value="translated_dialog gram_hub_ohne_artikel_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_ohne_artikel_example"/>
+    <property name="act4" value="translated_dialog gram_hub_ohne_artikel_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_leathershaft1_beryll_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Frischen:Frischer:Weiter,gram_npc_spyder_leathershaft1_beryll_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_ohne_artikel,gram_npc_spyder_leathershaft1_beryll_answer,Frischer,gram_npc_spyder_leathershaft1_beryll_claimed,2,1"/>
     <property name="behav1" value="talk spyder_leathershaft1_beryll"/>
    </properties>
   </object>
   <object id="22" name="Guy2" type="event" x="128" y="64" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_leathershaft1_rutherford1"/>
+    <property name="act2" value="translated_dialog gram_hub_dessen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_dessen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_dessen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_leathershaft1_rutherford_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice deren:dessen:Weiter,gram_npc_spyder_leathershaft1_rutherford_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_dessen,gram_npc_spyder_leathershaft1_rutherford_answer,dessen,gram_npc_spyder_leathershaft1_rutherford_claimed,2,1"/>
     <property name="behav1" value="talk spyder_leathershaft1_rutherford"/>
    </properties>
   </object>
   <object id="23" name="Guy4" type="event" x="192" y="96" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_leathershaft1_surat1"/>
+    <property name="act2" value="translated_dialog gram_hub_rel_dat_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_rel_dat_example"/>
+    <property name="act4" value="translated_dialog gram_hub_rel_dat_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_leathershaft1_surat_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice der:die:Weiter,gram_npc_spyder_leathershaft1_surat_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_rel_dat,gram_npc_spyder_leathershaft1_surat_answer,der,gram_npc_spyder_leathershaft1_surat_claimed,2,1"/>
     <property name="behav1" value="talk spyder_leathershaft1_surat"/>
    </properties>
   </object>

@@ -138,114 +138,144 @@
   </object>
   <object id="28" name="Talk Iroh" type="event" x="128" y="0" width="16" height="16">
    <properties>
-    <property name="act11" value="char_talk spyder_dojo_iroh,pre_battle"/>
-    <property name="act12" value="add_monster cardiwing,25,spyder_dojo_iroh,5,10"/>
-    <property name="act13" value="add_monster djinnbo,25,spyder_dojo_iroh,5,10"/>
-    <property name="act14" value="add_monster flounce,25,spyder_dojo_iroh,5,10"/>
-    <property name="act15" value="add_monster volconey,25,spyder_dojo_iroh,5,10"/>
-    <property name="act16" value="add_monster prophetoise,25,spyder_dojo_iroh,5,10"/>
-    <property name="act20" value="get_party_monster spyder_dojo_iroh"/>
-    <property name="act21" value="add_tech iid_slot_0,peregrine"/>
-    <property name="act22" value="add_tech iid_slot_1,shapechange"/>
-    <property name="act23" value="add_tech iid_slot_2,lightning_spheres"/>
-    <property name="act24" value="add_tech iid_slot_3,radiance"/>
-    <property name="act25" value="add_tech iid_slot_4,demiurge"/>
-    <property name="act30" value="start_battle player,spyder_dojo_iroh"/>
-    <property name="act31" value="char_talk spyder_dojo_iroh,post_battle_lose"/>
-    <property name="act35" value="char_stop player"/>
-    <property name="act36" value="lock_controls"/>
-    <property name="act37" value="screen_transition 1"/>
-    <property name="act38" value="wait 0.5"/>
-    <property name="act39" value="unlock_controls"/>
-    <property name="act40" value="set_monster_health"/>
-    <property name="act50" value="set_monster_status"/>
+    <property name="act1" value="char_talk spyder_dojo_iroh,pre_battle"/>
+    <property name="act2" value="add_monster cardiwing,25,spyder_dojo_iroh,5,10"/>
+    <property name="act3" value="add_monster djinnbo,25,spyder_dojo_iroh,5,10"/>
+    <property name="act4" value="add_monster flounce,25,spyder_dojo_iroh,5,10"/>
+    <property name="act5" value="add_monster volconey,25,spyder_dojo_iroh,5,10"/>
+    <property name="act6" value="add_monster prophetoise,25,spyder_dojo_iroh,5,10"/>
+    <property name="act7" value="get_party_monster spyder_dojo_iroh"/>
+    <property name="act8" value="add_tech iid_slot_0,peregrine"/>
+    <property name="act9" value="add_tech iid_slot_1,shapechange"/>
+    <property name="act10" value="add_tech iid_slot_2,lightning_spheres"/>
+    <property name="act11" value="add_tech iid_slot_3,radiance"/>
+    <property name="act12" value="add_tech iid_slot_4,demiurge"/>
+    <property name="act13" value="translated_dialog gram_hub_angefangen_rule"/>
+    <property name="act14" value="translated_dialog gram_hub_angefangen_example"/>
+    <property name="act15" value="translated_dialog gram_hub_angefangen_prompt"/>
+    <property name="act16" value="set_variable gram_npc_spyder_dojo_iroh_answer:pending"/>
+    <property name="act17" value="translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_dojo_iroh_answer"/>
+    <property name="act18" value="practice_feedback gram_hub_angefangen,gram_npc_spyder_dojo_iroh_answer,hat angefangen,gram_npc_spyder_dojo_iroh_claimed,2,1"/>
+    <property name="act19" value="start_battle player,spyder_dojo_iroh"/>
+    <property name="act20" value="char_talk spyder_dojo_iroh,post_battle_lose"/>
+    <property name="act21" value="char_stop player"/>
+    <property name="act22" value="lock_controls"/>
+    <property name="act23" value="screen_transition 1"/>
+    <property name="act24" value="wait 0.5"/>
+    <property name="act25" value="unlock_controls"/>
+    <property name="act26" value="set_monster_health"/>
+    <property name="act27" value="set_monster_status"/>
     <property name="behav1" value="talk spyder_dojo_iroh"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dojo_iroh"/>
    </properties>
   </object>
   <object id="29" name="Talk Yangchen" type="event" x="144" y="0" width="16" height="16">
    <properties>
-    <property name="act11" value="char_talk spyder_dojo_yangchen,pre_battle"/>
-    <property name="act12" value="add_monster duggot,25,spyder_dojo_yangchen,5,10"/>
-    <property name="act13" value="add_tech iid_slot_0,salamander"/>
-    <property name="act14" value="add_monster drashimi,25,spyder_dojo_yangchen,5,10"/>
-    <property name="act15" value="add_tech iid_slot_1,sunburst"/>
-    <property name="act16" value="add_monster coppi,25,spyder_dojo_yangchen,5,10"/>
-    <property name="act17" value="add_tech iid_slot_2,oven"/>
-    <property name="act18" value="add_monster vigueur,25,spyder_dojo_yangchen,5,10"/>
-    <property name="act19" value="add_tech iid_slot_3,magma"/>
-    <property name="act20" value="start_battle player,spyder_dojo_yangchen"/>
-    <property name="act21" value="char_talk spyder_dojo_yangchen,post_battle_lose"/>
-    <property name="act35" value="char_stop player"/>
-    <property name="act36" value="lock_controls"/>
-    <property name="act37" value="screen_transition 1"/>
-    <property name="act38" value="wait 0.5"/>
-    <property name="act39" value="unlock_controls"/>
-    <property name="act40" value="set_monster_health"/>
-    <property name="act50" value="set_monster_status"/>
+    <property name="act1" value="char_talk spyder_dojo_yangchen,pre_battle"/>
+    <property name="act2" value="add_monster duggot,25,spyder_dojo_yangchen,5,10"/>
+    <property name="act3" value="add_tech iid_slot_0,salamander"/>
+    <property name="act4" value="add_monster drashimi,25,spyder_dojo_yangchen,5,10"/>
+    <property name="act5" value="add_tech iid_slot_1,sunburst"/>
+    <property name="act6" value="add_monster coppi,25,spyder_dojo_yangchen,5,10"/>
+    <property name="act7" value="add_tech iid_slot_2,oven"/>
+    <property name="act8" value="add_monster vigueur,25,spyder_dojo_yangchen,5,10"/>
+    <property name="act9" value="add_tech iid_slot_3,magma"/>
+    <property name="act10" value="translated_dialog gram_hub_dat_adj_rule"/>
+    <property name="act11" value="translated_dialog gram_hub_dat_adj_example"/>
+    <property name="act12" value="translated_dialog gram_hub_dat_adj_prompt"/>
+    <property name="act13" value="set_variable gram_npc_spyder_dojo_yangchen_answer:pending"/>
+    <property name="act14" value="translated_dialog_choice netten:nette:Weiter,gram_npc_spyder_dojo_yangchen_answer"/>
+    <property name="act15" value="practice_feedback gram_hub_dat_adj,gram_npc_spyder_dojo_yangchen_answer,netten,gram_npc_spyder_dojo_yangchen_claimed,2,1"/>
+    <property name="act16" value="start_battle player,spyder_dojo_yangchen"/>
+    <property name="act17" value="char_talk spyder_dojo_yangchen,post_battle_lose"/>
+    <property name="act18" value="char_stop player"/>
+    <property name="act19" value="lock_controls"/>
+    <property name="act20" value="screen_transition 1"/>
+    <property name="act21" value="wait 0.5"/>
+    <property name="act22" value="unlock_controls"/>
+    <property name="act23" value="set_monster_health"/>
+    <property name="act24" value="set_monster_status"/>
     <property name="behav1" value="talk spyder_dojo_yangchen"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dojo_yangchen"/>
    </properties>
   </object>
   <object id="30" name="Talk Kataro" type="event" x="160" y="0" width="16" height="16">
    <properties>
-    <property name="act11" value="char_talk spyder_dojo_kataro,pre_battle"/>
-    <property name="act12" value="add_monster hydrone,25,spyder_dojo_kataro,5,10"/>
-    <property name="act13" value="add_monster nudikill,25,spyder_dojo_kataro,5,10"/>
-    <property name="act14" value="get_party_monster spyder_dojo_kataro"/>
-    <property name="act15" value="add_tech iid_slot_0,panjandrum"/>
-    <property name="act16" value="add_item wood_berry,1,spyder_dojo_kataro"/>
-    <property name="act17" value="start_battle player,spyder_dojo_kataro"/>
-    <property name="act18" value="char_talk spyder_dojo_kataro,post_battle_lose"/>
-    <property name="act35" value="char_stop player"/>
-    <property name="act36" value="lock_controls"/>
-    <property name="act37" value="screen_transition 1"/>
-    <property name="act38" value="wait 0.5"/>
-    <property name="act39" value="unlock_controls"/>
-    <property name="act40" value="set_monster_health"/>
-    <property name="act50" value="set_monster_status"/>
+    <property name="act1" value="char_talk spyder_dojo_kataro,pre_battle"/>
+    <property name="act2" value="add_monster hydrone,25,spyder_dojo_kataro,5,10"/>
+    <property name="act3" value="add_monster nudikill,25,spyder_dojo_kataro,5,10"/>
+    <property name="act4" value="get_party_monster spyder_dojo_kataro"/>
+    <property name="act5" value="add_tech iid_slot_0,panjandrum"/>
+    <property name="act6" value="add_item wood_berry,1,spyder_dojo_kataro"/>
+    <property name="act7" value="translated_dialog gram_hub_brachte_rule"/>
+    <property name="act8" value="translated_dialog gram_hub_brachte_example"/>
+    <property name="act9" value="translated_dialog gram_hub_brachte_prompt"/>
+    <property name="act10" value="set_variable gram_npc_spyder_dojo_kataro_answer:pending"/>
+    <property name="act11" value="translated_dialog_choice brachte:bringte:Weiter,gram_npc_spyder_dojo_kataro_answer"/>
+    <property name="act12" value="practice_feedback gram_hub_brachte,gram_npc_spyder_dojo_kataro_answer,brachte,gram_npc_spyder_dojo_kataro_claimed,2,1"/>
+    <property name="act13" value="start_battle player,spyder_dojo_kataro"/>
+    <property name="act14" value="char_talk spyder_dojo_kataro,post_battle_lose"/>
+    <property name="act15" value="char_stop player"/>
+    <property name="act16" value="lock_controls"/>
+    <property name="act17" value="screen_transition 1"/>
+    <property name="act18" value="wait 0.5"/>
+    <property name="act19" value="unlock_controls"/>
+    <property name="act20" value="set_monster_health"/>
+    <property name="act21" value="set_monster_status"/>
     <property name="behav1" value="talk spyder_dojo_kataro"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dojo_kataro"/>
    </properties>
   </object>
   <object id="19" name="Talk Sokka" type="event" x="176" y="0" width="16" height="16">
    <properties>
-    <property name="act11" value="char_talk spyder_dojo_sokka,pre_battle"/>
-    <property name="act12" value="add_monster hydrone,25,spyder_dojo_sokka,5,10"/>
-    <property name="act13" value="add_monster pythwire,25,spyder_dojo_sokka,5,10"/>
-    <property name="act14" value="add_monster embazook,25,spyder_dojo_sokka,5,10"/>
-    <property name="act15" value="add_monster pigabyte,25,spyder_dojo_sokka,5,10"/>
-    <property name="act16" value="start_battle player,spyder_dojo_sokka"/>
-    <property name="act17" value="char_talk spyder_dojo_sokka,post_battle_lose"/>
-    <property name="act35" value="char_stop player"/>
-    <property name="act36" value="lock_controls"/>
-    <property name="act37" value="screen_transition 1"/>
-    <property name="act38" value="wait 0.5"/>
-    <property name="act39" value="unlock_controls"/>
-    <property name="act40" value="set_monster_health"/>
-    <property name="act50" value="set_monster_status"/>
+    <property name="act1" value="char_talk spyder_dojo_sokka,pre_battle"/>
+    <property name="act2" value="add_monster hydrone,25,spyder_dojo_sokka,5,10"/>
+    <property name="act3" value="add_monster pythwire,25,spyder_dojo_sokka,5,10"/>
+    <property name="act4" value="add_monster embazook,25,spyder_dojo_sokka,5,10"/>
+    <property name="act5" value="add_monster pigabyte,25,spyder_dojo_sokka,5,10"/>
+    <property name="act6" value="translated_dialog gram_hub_ersatz_rule"/>
+    <property name="act7" value="translated_dialog gram_hub_ersatz_example"/>
+    <property name="act8" value="translated_dialog gram_hub_ersatz_prompt"/>
+    <property name="act9" value="set_variable gram_npc_spyder_dojo_sokka_answer:pending"/>
+    <property name="act10" value="translated_dialog_choice hat trainiert müssen:hat trainieren müssen:Weiter,gram_npc_spyder_dojo_sokka_answer"/>
+    <property name="act11" value="practice_feedback gram_hub_ersatz,gram_npc_spyder_dojo_sokka_answer,hat trainieren müssen,gram_npc_spyder_dojo_sokka_claimed,2,1"/>
+    <property name="act12" value="start_battle player,spyder_dojo_sokka"/>
+    <property name="act13" value="char_talk spyder_dojo_sokka,post_battle_lose"/>
+    <property name="act14" value="char_stop player"/>
+    <property name="act15" value="lock_controls"/>
+    <property name="act16" value="screen_transition 1"/>
+    <property name="act17" value="wait 0.5"/>
+    <property name="act18" value="unlock_controls"/>
+    <property name="act19" value="set_monster_health"/>
+    <property name="act20" value="set_monster_status"/>
     <property name="behav1" value="talk spyder_dojo_sokka"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dojo_sokka"/>
    </properties>
   </object>
   <object id="32" name="Talk Toph" type="event" x="192" y="0" width="16" height="16">
    <properties>
-    <property name="act01" value="char_talk spyder_dojo_toph,pre_battle"/>
-    <property name="act02" value="add_monster rockat,25,spyder_dojo_toph,5,10"/>
-    <property name="act03" value="add_monster rhincus,25,spyder_dojo_toph,5,10"/>
-    <property name="act04" value="add_monster galnec,25,spyder_dojo_toph,5,10"/>
-    <property name="act05" value="add_monster sludgehog,25,spyder_dojo_toph,5,10"/>
-    <property name="act06" value="add_monster eruptibus,25,spyder_dojo_toph,5,10"/>
-    <property name="act07" value="add_monster vividactil,25,spyder_dojo_toph,5,10"/>
-    <property name="act08" value="start_battle player,spyder_dojo_toph"/>
-    <property name="act09" value="char_talk spyder_dojo_toph,post_battle_lose"/>
-    <property name="act35" value="char_stop player"/>
-    <property name="act36" value="lock_controls"/>
-    <property name="act37" value="screen_transition 1"/>
-    <property name="act38" value="wait 0.5"/>
-    <property name="act39" value="unlock_controls"/>
-    <property name="act40" value="set_monster_health"/>
-    <property name="act50" value="set_monster_status"/>
+    <property name="act1" value="char_talk spyder_dojo_toph,pre_battle"/>
+    <property name="act2" value="add_monster rockat,25,spyder_dojo_toph,5,10"/>
+    <property name="act3" value="add_monster rhincus,25,spyder_dojo_toph,5,10"/>
+    <property name="act4" value="add_monster galnec,25,spyder_dojo_toph,5,10"/>
+    <property name="act5" value="add_monster sludgehog,25,spyder_dojo_toph,5,10"/>
+    <property name="act6" value="add_monster eruptibus,25,spyder_dojo_toph,5,10"/>
+    <property name="act7" value="add_monster vividactil,25,spyder_dojo_toph,5,10"/>
+    <property name="act8" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act9" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act10" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act11" value="set_variable gram_npc_spyder_dojo_toph_answer:pending"/>
+    <property name="act12" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_dojo_toph_answer"/>
+    <property name="act13" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_dojo_toph_answer,Satz A,gram_npc_spyder_dojo_toph_claimed,2,1"/>
+    <property name="act14" value="start_battle player,spyder_dojo_toph"/>
+    <property name="act15" value="char_talk spyder_dojo_toph,post_battle_lose"/>
+    <property name="act16" value="char_stop player"/>
+    <property name="act17" value="lock_controls"/>
+    <property name="act18" value="screen_transition 1"/>
+    <property name="act19" value="wait 0.5"/>
+    <property name="act20" value="unlock_controls"/>
+    <property name="act21" value="set_monster_health"/>
+    <property name="act22" value="set_monster_status"/>
     <property name="behav1" value="talk spyder_dojo_toph"/>
     <property name="cond1" value="not battle_outcome player,won,spyder_dojo_toph"/>
    </properties>
@@ -303,6 +333,12 @@
   <object id="33" name="Post Talk Iroh" type="event" x="128" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dojo_iroh,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_angefangen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_angefangen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_angefangen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dojo_iroh_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_dojo_iroh_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_angefangen,gram_npc_spyder_dojo_iroh_answer,hat angefangen,gram_npc_spyder_dojo_iroh_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dojo_iroh"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dojo_iroh"/>
    </properties>
@@ -310,6 +346,12 @@
   <object id="34" name="Post Talk Yangchen" type="event" x="144" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dojo_yangchen,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_dat_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_dat_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_dat_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dojo_yangchen_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice netten:nette:Weiter,gram_npc_spyder_dojo_yangchen_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_dat_adj,gram_npc_spyder_dojo_yangchen_answer,netten,gram_npc_spyder_dojo_yangchen_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dojo_yangchen"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dojo_yangchen"/>
    </properties>
@@ -317,6 +359,12 @@
   <object id="35" name="Post Talk Kataro" type="event" x="160" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dojo_kataro,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_brachte_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_brachte_example"/>
+    <property name="act4" value="translated_dialog gram_hub_brachte_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dojo_kataro_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice brachte:bringte:Weiter,gram_npc_spyder_dojo_kataro_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_brachte,gram_npc_spyder_dojo_kataro_answer,brachte,gram_npc_spyder_dojo_kataro_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dojo_kataro"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dojo_kataro"/>
    </properties>
@@ -324,6 +372,12 @@
   <object id="36" name="Post Talk Sokka" type="event" x="176" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dojo_sokka,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_ersatz_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_ersatz_example"/>
+    <property name="act4" value="translated_dialog gram_hub_ersatz_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dojo_sokka_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat trainiert müssen:hat trainieren müssen:Weiter,gram_npc_spyder_dojo_sokka_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_ersatz,gram_npc_spyder_dojo_sokka_answer,hat trainieren müssen,gram_npc_spyder_dojo_sokka_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dojo_sokka"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dojo_sokka"/>
    </properties>
@@ -331,6 +385,12 @@
   <object id="37" name="Post Talk Toph" type="event" x="192" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_dojo_toph,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act4" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_dojo_toph_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_dojo_toph_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_dojo_toph_answer,Satz A,gram_npc_spyder_dojo_toph_claimed,2,1"/>
     <property name="behav1" value="talk spyder_dojo_toph"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_dojo_toph"/>
    </properties>

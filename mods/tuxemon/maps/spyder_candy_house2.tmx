@@ -73,6 +73,12 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_candy_prof1"/>
     <property name="act2" value="translated_dialog spyder_candy_prof_nocateye"/>
+    <property name="act3" value="translated_dialog gram_hub_ohne_artikel_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_ohne_artikel_example"/>
+    <property name="act5" value="translated_dialog gram_hub_ohne_artikel_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_candyhouse2_indiana_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Frischen:Frischer:Weiter,gram_npc_spyder_candyhouse2_indiana_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_ohne_artikel,gram_npc_spyder_candyhouse2_indiana_answer,Frischer,gram_npc_spyder_candyhouse2_indiana_claimed,2,1"/>
     <property name="behav1" value="talk spyder_candyhouse2_indiana"/>
     <property name="cond1" value="not has_monster player,cateye"/>
     <property name="cond2" value="not variable_set prof_candy_hastraded:yes"/>
@@ -81,7 +87,13 @@
   <object id="74" name="Talk Prof - Has Cateye" type="event" x="64" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_candy_prof1"/>
-    <property name="act2" value="translated_dialog_choice yes:no,prof_willtrade"/>
+    <property name="act2" value="translated_dialog gram_hub_ohne_artikel_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_ohne_artikel_example"/>
+    <property name="act4" value="translated_dialog gram_hub_ohne_artikel_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_candyhouse2_indiana_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Frischen:Frischer:Weiter,gram_npc_spyder_candyhouse2_indiana_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_ohne_artikel,gram_npc_spyder_candyhouse2_indiana_answer,Frischer,gram_npc_spyder_candyhouse2_indiana_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice yes:no,prof_willtrade"/>
     <property name="behav1" value="talk spyder_candyhouse2_indiana"/>
     <property name="cond1" value="is has_monster player,cateye"/>
     <property name="cond2" value="not variable_set prof_candy_hastraded:yes"/>

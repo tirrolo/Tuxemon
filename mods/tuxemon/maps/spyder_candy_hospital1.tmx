@@ -241,6 +241,12 @@
   <object id="93" name="Talk Pem" type="event" x="192" y="272" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_hospital1_pem1"/>
+    <property name="act2" value="translated_dialog gram_hub_wenn_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_wenn_example"/>
+    <property name="act4" value="translated_dialog gram_hub_wenn_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_hospital1_pem_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice als:wenn:Weiter,gram_npc_spyder_hospital1_pem_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_wenn,gram_npc_spyder_hospital1_pem_answer,wenn,gram_npc_spyder_hospital1_pem_claimed,2,1"/>
     <property name="behav1" value="talk spyder_hospital1_pem"/>
    </properties>
   </object>
@@ -292,8 +298,14 @@
   <object id="98" name="Talk Garvan" type="event" x="48" y="176" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_hospital1_scientist1"/>
-    <property name="act3" value="set_variable quarantine_garvan:yes"/>
-    <property name="act4" value="quarantine player,spyderbite,out,1"/>
+    <property name="act2" value="set_variable quarantine_garvan:yes"/>
+    <property name="act3" value="quarantine player,spyderbite,out,1"/>
+    <property name="act4" value="translated_dialog gram_hub_jedesto_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_jedesto_example"/>
+    <property name="act6" value="translated_dialog gram_hub_jedesto_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_hospital1_smith_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice Je mehr ich übe:Desto mehr ich übe:Weiter,gram_npc_spyder_hospital1_smith_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_jedesto,gram_npc_spyder_hospital1_smith_answer,Je mehr ich übe,gram_npc_spyder_hospital1_smith_claimed,2,1"/>
     <property name="behav1" value="talk spyder_hospital1_smith"/>
     <property name="cond1" value="not variable_set quarantine_garvan:yes"/>
    </properties>
@@ -301,6 +313,12 @@
   <object id="99" name="Talk Felu" type="event" x="0" y="256" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_hospital1_felu,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_hospital1_felu_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Wegen der Reparatur:Wegen die Reparatur:Weiter,gram_npc_spyder_hospital1_felu_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nominal,gram_npc_spyder_hospital1_felu_answer,Wegen der Reparatur,gram_npc_spyder_hospital1_felu_claimed,2,1"/>
     <property name="behav1" value="talk spyder_hospital1_felu"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_hospital1_felu"/>
    </properties>
@@ -308,6 +326,12 @@
   <object id="100" name="Post Talk Fring" type="event" x="144" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_hospital1_fring,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_partizip_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_partizip_example"/>
+    <property name="act4" value="translated_dialog gram_hub_partizip_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_hospital1_fring_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice gewartete:wartende:Weiter,gram_npc_spyder_hospital1_fring_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_partizip,gram_npc_spyder_hospital1_fring_answer,wartende,gram_npc_spyder_hospital1_fring_claimed,2,1"/>
     <property name="behav1" value="talk spyder_hospital1_fring"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_hospital1_fring"/>
    </properties>
@@ -315,6 +339,12 @@
   <object id="101" name="Post Talk Aurora" type="event" x="48" y="160" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_hospital1_aurora,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_modal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_modal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_modal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_hospital1_aurora_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice müssen geprüft:müssen geprüft werden:Weiter,gram_npc_spyder_hospital1_aurora_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_modal,gram_npc_spyder_hospital1_aurora_answer,müssen geprüft werden,gram_npc_spyder_hospital1_aurora_claimed,2,1"/>
     <property name="behav1" value="talk spyder_hospital1_aurora"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_hospital1_aurora"/>
    </properties>
@@ -322,6 +352,12 @@
   <object id="102" name="Post Talk Eleni" type="event" x="224" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_hospital1_eleni,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_nebensatz_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nebensatz_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nebensatz_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_hospital1_eleni_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird repariert:repariert wird:Weiter,gram_npc_spyder_hospital1_eleni_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nebensatz,gram_npc_spyder_hospital1_eleni_answer,repariert wird,gram_npc_spyder_hospital1_eleni_claimed,2,1"/>
     <property name="behav1" value="talk spyder_hospital1_eleni"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_hospital1_eleni"/>
    </properties>
@@ -329,6 +365,12 @@
   <object id="103" name="Post Talk Liane" type="event" x="256" y="224" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_hospital1_liane,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_trotz_nominal_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_trotz_nominal_example"/>
+    <property name="act4" value="translated_dialog gram_hub_trotz_nominal_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_hospital1_liane_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_hospital1_liane_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_trotz_nominal,gram_npc_spyder_hospital1_liane_answer,Satz A,gram_npc_spyder_hospital1_liane_claimed,2,1"/>
     <property name="behav1" value="talk spyder_hospital1_liane"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_hospital1_liane"/>
    </properties>
@@ -336,6 +378,12 @@
   <object id="104" name="Post Talk Walt" type="event" x="272" y="96" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_hospital1_walt,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_nested_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_nested_example"/>
+    <property name="act4" value="translated_dialog gram_hub_nested_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_hospital1_walt_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_hospital1_walt_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_nested,gram_npc_spyder_hospital1_walt_answer,Satz B,gram_npc_spyder_hospital1_walt_claimed,2,1"/>
     <property name="behav1" value="talk spyder_hospital1_walt"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_hospital1_walt"/>
    </properties>
@@ -410,9 +458,15 @@
   </object>
   <object id="117" name="Talk Darling" type="event" x="304" y="48" width="16" height="16">
    <properties>
-    <property name="act2" value="translated_dialog spyder_hospital1_scientist2"/>
-    <property name="act3" value="set_variable quarantine_darling:yes"/>
-    <property name="act4" value="quarantine player,spyderbite,out,1"/>
+    <property name="act1" value="translated_dialog spyder_hospital1_scientist2"/>
+    <property name="act2" value="set_variable quarantine_darling:yes"/>
+    <property name="act3" value="quarantine player,spyderbite,out,1"/>
+    <property name="act4" value="translated_dialog gram_hub_zustand_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_zustand_example"/>
+    <property name="act6" value="translated_dialog gram_hub_zustand_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_hospital1_darling_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice ist geschlossen:wurde geschlossen:Weiter,gram_npc_spyder_hospital1_darling_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_zustand,gram_npc_spyder_hospital1_darling_answer,ist geschlossen,gram_npc_spyder_hospital1_darling_claimed,2,1"/>
     <property name="behav1" value="talk spyder_hospital1_darling"/>
     <property name="cond1" value="not variable_set quarantine_darling:yes"/>
    </properties>
@@ -420,6 +474,12 @@
   <object id="118" name="Talk After Garvan" type="event" x="48" y="176" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_hospital_good_luck"/>
+    <property name="act2" value="translated_dialog gram_hub_jedesto_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_jedesto_example"/>
+    <property name="act4" value="translated_dialog gram_hub_jedesto_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_hospital1_smith_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Je mehr ich übe:Desto mehr ich übe:Weiter,gram_npc_spyder_hospital1_smith_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_jedesto,gram_npc_spyder_hospital1_smith_answer,Je mehr ich übe,gram_npc_spyder_hospital1_smith_claimed,2,1"/>
     <property name="behav1" value="talk spyder_hospital1_smith"/>
     <property name="cond1" value="is variable_set quarantine_garvan:yes"/>
    </properties>
@@ -427,6 +487,12 @@
   <object id="119" name="Talk After Darling" type="event" x="304" y="48" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_hospital_good_luck"/>
+    <property name="act2" value="translated_dialog gram_hub_zustand_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_zustand_example"/>
+    <property name="act4" value="translated_dialog gram_hub_zustand_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_hospital1_darling_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice ist geschlossen:wurde geschlossen:Weiter,gram_npc_spyder_hospital1_darling_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_zustand,gram_npc_spyder_hospital1_darling_answer,ist geschlossen,gram_npc_spyder_hospital1_darling_claimed,2,1"/>
     <property name="behav1" value="talk spyder_hospital1_darling"/>
     <property name="cond1" value="is variable_set quarantine_darling:yes"/>
    </properties>

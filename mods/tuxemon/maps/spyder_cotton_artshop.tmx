@@ -115,6 +115,12 @@
   <object id="26" name="Barmaid Sold Bundle" type="event" x="176" y="64" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cottonart_barmaid_bundle_sold"/>
+    <property name="act2" value="translated_dialog gram_hub_waehrend_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_waehrend_example"/>
+    <property name="act4" value="translated_dialog gram_hub_waehrend_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_cottontown_barmaid_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Während ich lernen:Während ich lerne:Weiter,gram_npc_spyder_cottontown_barmaid_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_waehrend,gram_npc_spyder_cottontown_barmaid_answer,Während ich lerne,gram_npc_spyder_cottontown_barmaid_claimed,2,1"/>
     <property name="behav1" value="talk spyder_cottontown_barmaid"/>
     <property name="cond2" value="is has_item player,p_starry_night"/>
     <property name="cond3" value="is has_item player,p_monsters_eyes"/>
@@ -183,7 +189,13 @@
     <property name="act1" value="translated_dialog spyder_cottonart_barmaid"/>
     <property name="act2" value="translated_dialog spyder_cottonart_barmaid_bundle"/>
     <property name="act3" value="translated_dialog player_wallet"/>
-    <property name="act4" value="translated_dialog_choice yes:no,barmaid_sell_bundle"/>
+    <property name="act4" value="translated_dialog gram_hub_waehrend_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_waehrend_example"/>
+    <property name="act6" value="translated_dialog gram_hub_waehrend_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_cottontown_barmaid_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice Während ich lernen:Während ich lerne:Weiter,gram_npc_spyder_cottontown_barmaid_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_waehrend,gram_npc_spyder_cottontown_barmaid_answer,Während ich lerne,gram_npc_spyder_cottontown_barmaid_claimed,2,1"/>
+    <property name="act10" value="translated_dialog_choice yes:no,barmaid_sell_bundle"/>
     <property name="behav1" value="talk spyder_cottontown_barmaid"/>
     <property name="cond1" value="is money_is player,greater_or_equal,3000"/>
     <property name="cond2" value="not has_item player,p_starry_night"/>
@@ -285,6 +297,12 @@
   <object id="43" name="Barmaid Sold Nothing" type="event" x="96" y="0" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cottonart_barmaid"/>
+    <property name="act2" value="translated_dialog gram_hub_waehrend_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_waehrend_example"/>
+    <property name="act4" value="translated_dialog gram_hub_waehrend_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_cottontown_barmaid_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Während ich lernen:Während ich lerne:Weiter,gram_npc_spyder_cottontown_barmaid_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_waehrend,gram_npc_spyder_cottontown_barmaid_answer,Während ich lerne,gram_npc_spyder_cottontown_barmaid_claimed,2,1"/>
     <property name="behav1" value="talk spyder_cottontown_barmaid"/>
     <property name="cond1" value="is money_is player,less_than,3000"/>
     <property name="cond2" value="not has_item player,p_starry_night"/>

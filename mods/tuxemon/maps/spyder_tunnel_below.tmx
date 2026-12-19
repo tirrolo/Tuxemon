@@ -228,13 +228,25 @@
   <object id="75" name="Talk Beryll" type="event" x="160" y="496" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_tunnelb_beryll,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_genitiv_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_genitiv_example"/>
+    <property name="act4" value="translated_dialog gram_hub_genitiv_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_tunnelb_beryll_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice starkem:starken:Weiter,gram_npc_spyder_tunnelb_beryll_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_genitiv,gram_npc_spyder_tunnelb_beryll_answer,starken,gram_npc_spyder_tunnelb_beryll_claimed,2,1"/>
     <property name="behav1" value="talk spyder_tunnelb_beryll"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_tunnelb_beryll"/>
    </properties>
   </object>
   <object id="76" name="Talk Lute" type="event" x="48" y="576" width="16" height="16">
    <properties>
-    <property name="act01" value="char_talk spyder_tunnelb_lute,post_battle_lose"/>
+    <property name="act1" value="char_talk spyder_tunnelb_lute,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_rel_prep_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_rel_prep_example"/>
+    <property name="act4" value="translated_dialog gram_hub_rel_prep_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_tunnelb_lute_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_tunnelb_lute_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_rel_prep,gram_npc_spyder_tunnelb_lute_answer,Satz B,gram_npc_spyder_tunnelb_lute_claimed,2,1"/>
     <property name="behav1" value="talk spyder_tunnelb_lute"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_tunnelb_lute"/>
    </properties>
@@ -242,6 +254,12 @@
   <object id="77" name="Talk Meitner" type="event" x="256" y="304" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_tunnelb_meitner,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_mixed_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_mixed_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_mixed_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_tunnelb_meitner_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_tunnelb_meitner_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_mixed_adj,gram_npc_spyder_tunnelb_meitner_answer,Satz B,gram_npc_spyder_tunnelb_meitner_claimed,2,1"/>
     <property name="behav1" value="talk spyder_tunnelb_meitner"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_tunnelb_meitner"/>
    </properties>

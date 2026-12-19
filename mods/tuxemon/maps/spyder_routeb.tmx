@@ -230,6 +230,12 @@
   <object id="185" name="Post Talk Electra" type="event" x="240" y="560" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routeb_electra,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_dat_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_dat_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_dat_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routeb_electra_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice netten:nette:Weiter,gram_npc_spyder_routeb_electra_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_dat_adj,gram_npc_spyder_routeb_electra_answer,netten,gram_npc_spyder_routeb_electra_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routeb_electra"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routeb_electra"/>
    </properties>
@@ -237,6 +243,12 @@
   <object id="186" name="Post Talk Cytherea" type="event" x="240" y="416" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routeb_cytherea,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_ohne_artikel_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_ohne_artikel_example"/>
+    <property name="act4" value="translated_dialog gram_hub_ohne_artikel_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routeb_cytherea_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Frischen:Frischer:Weiter,gram_npc_spyder_routeb_cytherea_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_ohne_artikel,gram_npc_spyder_routeb_cytherea_answer,Frischer,gram_npc_spyder_routeb_cytherea_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routeb_cytherea"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routeb_cytherea"/>
    </properties>
@@ -244,6 +256,12 @@
   <object id="187" name="Post Talk Nephthys" type="event" x="96" y="368" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routeb_nephthys,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_dessen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_dessen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_dessen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routeb_nephthys_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice deren:dessen:Weiter,gram_npc_spyder_routeb_nephthys_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_dessen,gram_npc_spyder_routeb_nephthys_answer,dessen,gram_npc_spyder_routeb_nephthys_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routeb_nephthys"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routeb_nephthys"/>
    </properties>
@@ -251,6 +269,12 @@
   <object id="188" name="Post Talk Sedna" type="event" x="240" y="272" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routeb_sedna,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_rel_dat_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_rel_dat_example"/>
+    <property name="act4" value="translated_dialog gram_hub_rel_dat_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routeb_sedna_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice der:die:Weiter,gram_npc_spyder_routeb_sedna_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_rel_dat,gram_npc_spyder_routeb_sedna_answer,der,gram_npc_spyder_routeb_sedna_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routeb_sedna"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routeb_sedna"/>
    </properties>
@@ -258,6 +282,12 @@
   <object id="189" name="Post Talk Calypso" type="event" x="48" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_routeb_calypso,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act4" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_routeb_calypso_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_routeb_calypso_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_routeb_calypso_answer,Satz A,gram_npc_spyder_routeb_calypso_claimed,2,1"/>
     <property name="behav1" value="talk spyder_routeb_calypso"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_routeb_calypso"/>
    </properties>

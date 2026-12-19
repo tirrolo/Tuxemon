@@ -83,6 +83,12 @@
   <object id="71" name="Talk Picnicker" type="event" x="112" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_muse1"/>
+    <property name="act2" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act4" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_candyhouse1_tillie_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_candyhouse1_tillie_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_candyhouse1_tillie_answer,Satz A,gram_npc_spyder_candyhouse1_tillie_claimed,2,1"/>
     <property name="behav1" value="talk spyder_candyhouse1_tillie"/>
     <property name="cond1" value="not has_item player,p_starry_night"/>
     <property name="cond2" value="not has_item player,p_trepidation"/>
@@ -94,7 +100,13 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_muse1"/>
     <property name="act2" value="translated_dialog spyder_flower_muse2"/>
-    <property name="act3" value="translated_dialog_choice yes:no,muse_starry"/>
+    <property name="act3" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act5" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_candyhouse1_tillie_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_candyhouse1_tillie_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_candyhouse1_tillie_answer,Satz A,gram_npc_spyder_candyhouse1_tillie_claimed,2,1"/>
+    <property name="act9" value="translated_dialog_choice yes:no,muse_starry"/>
     <property name="behav1" value="talk spyder_candyhouse1_tillie"/>
     <property name="cond1" value="is has_item player,p_starry_night"/>
     <property name="cond2" value="not has_item player,p_trepidation"/>
@@ -106,7 +118,13 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_muse1"/>
     <property name="act2" value="translated_dialog spyder_flower_muse2"/>
-    <property name="act3" value="translated_dialog_choice yes:no,muse_trepidation"/>
+    <property name="act3" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act5" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_candyhouse1_tillie_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_candyhouse1_tillie_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_candyhouse1_tillie_answer,Satz A,gram_npc_spyder_candyhouse1_tillie_claimed,2,1"/>
+    <property name="act9" value="translated_dialog_choice yes:no,muse_trepidation"/>
     <property name="behav1" value="talk spyder_candyhouse1_tillie"/>
     <property name="cond1" value="is has_item player,p_trepidation"/>
     <property name="cond2" value="not has_item player,p_starry_night"/>
@@ -118,7 +136,13 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_muse1"/>
     <property name="act2" value="translated_dialog spyder_flower_muse2"/>
-    <property name="act3" value="translated_dialog_choice yes:no,muse_monsters"/>
+    <property name="act3" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act5" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_candyhouse1_tillie_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_candyhouse1_tillie_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_candyhouse1_tillie_answer,Satz A,gram_npc_spyder_candyhouse1_tillie_claimed,2,1"/>
+    <property name="act9" value="translated_dialog_choice yes:no,muse_monsters"/>
     <property name="behav1" value="talk spyder_candyhouse1_tillie"/>
     <property name="cond1" value="is has_item player,p_monsters_eyes"/>
     <property name="cond2" value="not has_item player,p_starry_night"/>
@@ -166,7 +190,13 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_muse1"/>
     <property name="act2" value="translated_dialog spyder_flower_muse4"/>
-    <property name="act3" value="translated_dialog_choice yes:no,muse_bundle"/>
+    <property name="act3" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act5" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_candyhouse1_tillie_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_candyhouse1_tillie_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_candyhouse1_tillie_answer,Satz A,gram_npc_spyder_candyhouse1_tillie_claimed,2,1"/>
+    <property name="act9" value="translated_dialog_choice yes:no,muse_bundle"/>
     <property name="behav1" value="talk spyder_candyhouse1_tillie"/>
     <property name="cond1" value="is has_item player,p_starry_night"/>
     <property name="cond2" value="is has_item player,p_trepidation"/>
@@ -191,6 +221,12 @@
   <object id="81" name="Talk Picnicker Sold" type="event" x="96" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_muse3"/>
+    <property name="act2" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act4" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_candyhouse1_tillie_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_candyhouse1_tillie_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_candyhouse1_tillie_answer,Satz A,gram_npc_spyder_candyhouse1_tillie_claimed,2,1"/>
     <property name="behav1" value="talk spyder_candyhouse1_tillie"/>
     <property name="cond1" value="not has_item player,p_starry_night"/>
     <property name="cond2" value="not has_item player,p_trepidation"/>

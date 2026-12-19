@@ -224,13 +224,25 @@
     <property name="act1" value="translated_dialog spyder_greenwash_fossilisator1"/>
     <property name="act2" value="set_variable trigger_fossilisator:yes"/>
     <property name="act3" value="set_variable intro_fossilisator:yes"/>
+    <property name="act4" value="translated_dialog gram_hub_perfekt_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_perfekt_example"/>
+    <property name="act6" value="translated_dialog gram_hub_perfekt_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_greenwash_selby_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice ist repariert worden:ist repariert:Weiter,gram_npc_spyder_greenwash_selby_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_perfekt,gram_npc_spyder_greenwash_selby_answer,ist repariert worden,gram_npc_spyder_greenwash_selby_claimed,2,1"/>
     <property name="behav1" value="talk spyder_greenwash_selby"/>
     <property name="cond1" value="not variable_set intro_fossilisator:yes"/>
    </properties>
   </object>
   <object id="1130" name="Talk Fossilisator Second" type="event" x="112" y="240" width="16" height="16">
    <properties>
-    <property name="act2" value="set_variable trigger_fossilisator:yes"/>
+    <property name="act1" value="set_variable trigger_fossilisator:yes"/>
+    <property name="act2" value="translated_dialog gram_hub_perfekt_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_perfekt_example"/>
+    <property name="act4" value="translated_dialog gram_hub_perfekt_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_greenwash_selby_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice ist repariert worden:ist repariert:Weiter,gram_npc_spyder_greenwash_selby_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_perfekt,gram_npc_spyder_greenwash_selby_answer,ist repariert worden,gram_npc_spyder_greenwash_selby_claimed,2,1"/>
     <property name="behav1" value="talk spyder_greenwash_selby"/>
     <property name="cond1" value="is variable_set intro_fossilisator:yes"/>
    </properties>
@@ -436,6 +448,12 @@
   <object id="122" name="Post Talk Moreau" type="event" x="192" y="400" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_greenwash_moreau,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_mixed_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_mixed_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_mixed_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_greenwash_moreau_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_greenwash_moreau_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_mixed_adj,gram_npc_spyder_greenwash_moreau_answer,Satz B,gram_npc_spyder_greenwash_moreau_claimed,2,1"/>
     <property name="behav1" value="talk spyder_greenwash_moreau"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_greenwash_moreau"/>
    </properties>
@@ -443,6 +461,12 @@
   <object id="123" name="Post Talk Heidenstam" type="event" x="80" y="336" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_greenwash_heidenstam,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_rel_dat_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_rel_dat_example"/>
+    <property name="act4" value="translated_dialog gram_hub_rel_dat_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_greenwash_heidenstam_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice der:die:Weiter,gram_npc_spyder_greenwash_heidenstam_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_rel_dat,gram_npc_spyder_greenwash_heidenstam_answer,der,gram_npc_spyder_greenwash_heidenstam_claimed,2,1"/>
     <property name="behav1" value="talk spyder_greenwash_heidenstam"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_greenwash_heidenstam"/>
    </properties>
@@ -450,6 +474,12 @@
   <object id="124" name="Post Talk Dempsey" type="event" x="48" y="224" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_greenwash_dempsey,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_irreal_past_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_irreal_past_example"/>
+    <property name="act4" value="translated_dialog gram_hub_irreal_past_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_greenwash_dempsey_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_greenwash_dempsey_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_irreal_past,gram_npc_spyder_greenwash_dempsey_answer,Satz A,gram_npc_spyder_greenwash_dempsey_claimed,2,1"/>
     <property name="behav1" value="talk spyder_greenwash_dempsey"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_greenwash_dempsey"/>
    </properties>
@@ -457,6 +487,12 @@
   <object id="125" name="Post Talk Dippel" type="event" x="96" y="96" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_greenwash_dippel,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_ohne_artikel_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_ohne_artikel_example"/>
+    <property name="act4" value="translated_dialog gram_hub_ohne_artikel_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_greenwash_dippel_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Frischen:Frischer:Weiter,gram_npc_spyder_greenwash_dippel_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_ohne_artikel,gram_npc_spyder_greenwash_dippel_answer,Frischer,gram_npc_spyder_greenwash_dippel_claimed,2,1"/>
     <property name="behav1" value="talk spyder_greenwash_dippel"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_greenwash_dippel"/>
    </properties>
@@ -464,6 +500,12 @@
   <object id="126" name="Post Talk Aissa" type="event" x="96" y="32" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_greenwash_aissa,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_brachte_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_brachte_example"/>
+    <property name="act4" value="translated_dialog gram_hub_brachte_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_greenwash_aissa_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice brachte:bringte:Weiter,gram_npc_spyder_greenwash_aissa_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_brachte,gram_npc_spyder_greenwash_aissa_answer,brachte,gram_npc_spyder_greenwash_aissa_claimed,2,1"/>
     <property name="behav1" value="talk spyder_greenwash_aissa"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_greenwash_aissa"/>
    </properties>

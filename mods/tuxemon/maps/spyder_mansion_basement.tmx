@@ -104,6 +104,12 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_mansion_captain1"/>
     <property name="act2" value="set_variable foundcaptain:yes"/>
+    <property name="act3" value="translated_dialog gram_hub_gelaufen_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_gelaufen_example"/>
+    <property name="act5" value="translated_dialog gram_hub_gelaufen_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_basement_flick_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice sind gelaufen:haben gelaufen:Weiter,gram_npc_spyder_basement_flick_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_gelaufen,gram_npc_spyder_basement_flick_answer,sind gelaufen,gram_npc_spyder_basement_flick_claimed,2,1"/>
     <property name="behav1" value="talk spyder_basement_flick"/>
    </properties>
   </object>
@@ -227,6 +233,12 @@
   <object id="60" name="Talk Rogue" type="event" x="240" y="144" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_basement_rogue"/>
+    <property name="act2" value="translated_dialog gram_hub_angefangen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_angefangen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_angefangen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_basement_garret_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_basement_garret_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_angefangen,gram_npc_spyder_basement_garret_answer,hat angefangen,gram_npc_spyder_basement_garret_claimed,2,1"/>
     <property name="behav1" value="talk spyder_basement_garret"/>
    </properties>
   </object>
@@ -239,7 +251,13 @@
   <object id="62" name="Talk Josephine before" type="event" x="240" y="304" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_basement_josephine1"/>
-    <property name="act2" value="translated_dialog_choice yes:no,offer_josephine"/>
+    <property name="act2" value="translated_dialog gram_hub_brachte_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_brachte_example"/>
+    <property name="act4" value="translated_dialog gram_hub_brachte_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_basement_josephine_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice brachte:bringte:Weiter,gram_npc_spyder_basement_josephine_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_brachte,gram_npc_spyder_basement_josephine_answer,brachte,gram_npc_spyder_basement_josephine_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice yes:no,offer_josephine"/>
     <property name="behav1" value="talk spyder_basement_josephine"/>
     <property name="cond1" value="not variable_set offer_josephine:yes"/>
    </properties>
@@ -261,6 +279,12 @@
   <object id="64" name="Talk Josephine after" type="event" x="240" y="272" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_basement_josephine2"/>
+    <property name="act2" value="translated_dialog gram_hub_brachte_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_brachte_example"/>
+    <property name="act4" value="translated_dialog gram_hub_brachte_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_basement_josephine_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice brachte:bringte:Weiter,gram_npc_spyder_basement_josephine_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_brachte,gram_npc_spyder_basement_josephine_answer,brachte,gram_npc_spyder_basement_josephine_claimed,2,1"/>
     <property name="behav1" value="talk spyder_basement_josephine"/>
     <property name="cond1" value="is variable_set healed_josephine:yes"/>
    </properties>
@@ -268,6 +292,12 @@
   <object id="65" name="Post Talk Bobby" type="event" x="128" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_basement_bobby,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_vorgang_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_vorgang_example"/>
+    <property name="act4" value="translated_dialog gram_hub_vorgang_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_basement_bobby_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice wird repariert:ist repariert:Weiter,gram_npc_spyder_basement_bobby_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_vorgang,gram_npc_spyder_basement_bobby_answer,wird repariert,gram_npc_spyder_basement_bobby_claimed,2,1"/>
     <property name="behav1" value="talk spyder_basement_bobby"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_basement_bobby"/>
    </properties>
@@ -275,6 +305,12 @@
   <object id="67" name="Post Talk Coralli" type="event" x="320" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_basement_coralli,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_gegessen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_gegessen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_gegessen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_basement_coralli_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat gesessen:hat gegessen:Weiter,gram_npc_spyder_basement_coralli_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_gegessen,gram_npc_spyder_basement_coralli_answer,hat gegessen,gram_npc_spyder_basement_coralli_claimed,2,1"/>
     <property name="behav1" value="talk spyder_basement_coralli"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_basement_coralli"/>
    </properties>
@@ -282,6 +318,12 @@
   <object id="68" name="Post Talk Catholi" type="event" x="176" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_basement_catholi,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_obwohl_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_obwohl_example"/>
+    <property name="act4" value="translated_dialog gram_hub_obwohl_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_basement_catholi_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Obwohl ich müde bin:Obwohl ich bin müde:Weiter,gram_npc_spyder_basement_catholi_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_obwohl,gram_npc_spyder_basement_catholi_answer,Obwohl ich müde bin,gram_npc_spyder_basement_catholi_claimed,2,1"/>
     <property name="behav1" value="talk spyder_basement_catholi"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_basement_catholi"/>
    </properties>
@@ -289,6 +331,12 @@
   <object id="69" name="Post Talk Roger" type="event" x="240" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="char_talk spyder_basement_roger,post_battle_lose"/>
+    <property name="act2" value="translated_dialog gram_hub_kaeme_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_kaeme_example"/>
+    <property name="act4" value="translated_dialog gram_hub_kaeme_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_basement_roger_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice kam:käme:Weiter,gram_npc_spyder_basement_roger_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_kaeme,gram_npc_spyder_basement_roger_answer,käme,gram_npc_spyder_basement_roger_claimed,2,1"/>
     <property name="behav1" value="talk spyder_basement_roger"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_basement_roger"/>
    </properties>

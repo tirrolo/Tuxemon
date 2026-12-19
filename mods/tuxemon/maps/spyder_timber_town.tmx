@@ -188,7 +188,13 @@
   <object id="334" name="Talk Captain - Flower" type="event" x="160" y="320" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_river_captain2"/>
-    <property name="act2" value="translated_dialog_choice paper_town:leather_town:flower_city,rivergoto"/>
+    <property name="act2" value="translated_dialog gram_hub_mixed_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_mixed_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_mixed_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_captain_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_captain_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_mixed_adj,gram_npc_spyder_captain_answer,Satz B,gram_npc_spyder_captain_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice paper_town:leather_town:flower_city,rivergoto"/>
     <property name="behav1" value="talk spyder_captain"/>
     <property name="cond1" value="not variable_set seentimber:yes"/>
    </properties>
@@ -196,7 +202,13 @@
   <object id="338" name="Talk Captain - Timber" type="event" x="176" y="320" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_river_captain2"/>
-    <property name="act2" value="translated_dialog_choice paper_town:leather_town:flower_city:timber_town,rivergoto"/>
+    <property name="act2" value="translated_dialog gram_hub_mixed_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_mixed_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_mixed_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_captain_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_captain_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_mixed_adj,gram_npc_spyder_captain_answer,Satz B,gram_npc_spyder_captain_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice paper_town:leather_town:flower_city:timber_town,rivergoto"/>
     <property name="behav1" value="talk spyder_captain"/>
     <property name="cond1" value="not variable_set seencandy:yes"/>
    </properties>
@@ -204,7 +216,13 @@
   <object id="341" name="Talk Captain - Candy" type="event" x="192" y="320" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_river_captain2"/>
-    <property name="act2" value="translated_dialog_choice paper_town:leather_town:flower_city:timber_town:candy_port,rivergoto"/>
+    <property name="act2" value="translated_dialog gram_hub_mixed_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_mixed_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_mixed_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_captain_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice Satz A:Satz B:Weiter,gram_npc_spyder_captain_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_mixed_adj,gram_npc_spyder_captain_answer,Satz B,gram_npc_spyder_captain_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice paper_town:leather_town:flower_city:timber_town:candy_port,rivergoto"/>
     <property name="behav1" value="talk spyder_captain"/>
     <property name="cond1" value="is variable_set seencandy:yes"/>
    </properties>
@@ -383,6 +401,12 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_outsidewalled_rogue1"/>
     <property name="act2" value="translated_dialog spyder_outsidewalled_rogue2"/>
+    <property name="act3" value="translated_dialog gram_hub_vorgang_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_vorgang_example"/>
+    <property name="act5" value="translated_dialog gram_hub_vorgang_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_outsidewalled_rogue_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice wird repariert:ist repariert:Weiter,gram_npc_spyder_outsidewalled_rogue_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_vorgang,gram_npc_spyder_outsidewalled_rogue_answer,wird repariert,gram_npc_spyder_outsidewalled_rogue_claimed,2,1"/>
     <property name="behav1" value="talk spyder_outsidewalled_rogue"/>
     <property name="cond1" value="not has_item player,gold_pass"/>
    </properties>
@@ -399,6 +423,12 @@
    <properties>
     <property name="act1" value="translated_dialog spyder_outsidewalled_rogue1"/>
     <property name="act2" value="translated_dialog spyder_outsidewalled_rogue3"/>
+    <property name="act3" value="translated_dialog gram_hub_vorgang_rule"/>
+    <property name="act4" value="translated_dialog gram_hub_vorgang_example"/>
+    <property name="act5" value="translated_dialog gram_hub_vorgang_prompt"/>
+    <property name="act6" value="set_variable gram_npc_spyder_outsidewalled_rogue_answer:pending"/>
+    <property name="act7" value="translated_dialog_choice wird repariert:ist repariert:Weiter,gram_npc_spyder_outsidewalled_rogue_answer"/>
+    <property name="act8" value="practice_feedback gram_hub_vorgang,gram_npc_spyder_outsidewalled_rogue_answer,wird repariert,gram_npc_spyder_outsidewalled_rogue_claimed,2,1"/>
     <property name="behav1" value="talk spyder_outsidewalled_rogue"/>
     <property name="cond1" value="is has_item player,gold_pass"/>
     <property name="cond2" value="not variable_set walledmidas:yes"/>
@@ -409,6 +439,12 @@
     <property name="act1" value="translated_dialog spyder_outsidewalled_rogue1"/>
     <property name="act2" value="translated_dialog spyder_outsidewalled_rogue3"/>
     <property name="act3" value="translated_dialog spyder_outsidewalled_rogue4"/>
+    <property name="act4" value="translated_dialog gram_hub_vorgang_rule"/>
+    <property name="act5" value="translated_dialog gram_hub_vorgang_example"/>
+    <property name="act6" value="translated_dialog gram_hub_vorgang_prompt"/>
+    <property name="act7" value="set_variable gram_npc_spyder_outsidewalled_rogue_answer:pending"/>
+    <property name="act8" value="translated_dialog_choice wird repariert:ist repariert:Weiter,gram_npc_spyder_outsidewalled_rogue_answer"/>
+    <property name="act9" value="practice_feedback gram_hub_vorgang,gram_npc_spyder_outsidewalled_rogue_answer,wird repariert,gram_npc_spyder_outsidewalled_rogue_claimed,2,1"/>
     <property name="behav1" value="talk spyder_outsidewalled_rogue"/>
     <property name="cond1" value="is has_item player,gold_pass"/>
     <property name="cond2" value="is variable_set walledmidas:yes"/>
@@ -425,6 +461,12 @@
   <object id="385" name="Talk Midas" type="event" x="544" y="208" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_outsidewalled_midas1"/>
+    <property name="act2" value="translated_dialog gram_hub_akk_adj_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_akk_adj_example"/>
+    <property name="act4" value="translated_dialog gram_hub_akk_adj_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_outsidewalled_midas_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice alten:alte:Weiter,gram_npc_spyder_outsidewalled_midas_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_akk_adj,gram_npc_spyder_outsidewalled_midas_answer,alten,gram_npc_spyder_outsidewalled_midas_claimed,2,1"/>
     <property name="behav1" value="talk spyder_outsidewalled_midas"/>
     <property name="cond1" value="is has_item player,gold_pass"/>
     <property name="cond2" value="is variable_set walledmidas:yes"/>

@@ -83,8 +83,14 @@
   <object id="29" name="Talk Tennis Player" type="event" x="144" y="32" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_leatherhouse1_tennisplayer1"/>
-    <property name="act2" value="translated_dialog_choice earth:fire,grinflaretype"/>
-    <property name="act3" value="translated_dialog spyder_leatherhouse1_tennisplayer2"/>
+    <property name="act2" value="translated_dialog gram_hub_angefangen_rule"/>
+    <property name="act3" value="translated_dialog gram_hub_angefangen_example"/>
+    <property name="act4" value="translated_dialog gram_hub_angefangen_prompt"/>
+    <property name="act5" value="set_variable gram_npc_spyder_leatherhouse1_roger_answer:pending"/>
+    <property name="act6" value="translated_dialog_choice hat angefangt:hat angefangen:Weiter,gram_npc_spyder_leatherhouse1_roger_answer"/>
+    <property name="act7" value="practice_feedback gram_hub_angefangen,gram_npc_spyder_leatherhouse1_roger_answer,hat angefangen,gram_npc_spyder_leatherhouse1_roger_claimed,2,1"/>
+    <property name="act8" value="translated_dialog_choice earth:fire,grinflaretype"/>
+    <property name="act9" value="translated_dialog spyder_leatherhouse1_tennisplayer2"/>
     <property name="behav1" value="talk spyder_leatherhouse1_roger"/>
    </properties>
   </object>
