@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="18" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="54">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="18" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="56">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -73,6 +73,11 @@
   <object id="15" name="Talk Berke" type="event" x="128" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_nimrod_berke1"/>
+    <property name="act2" value="set_variable gram_nimrod_top_15:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_umzu_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_umzu_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_umzu_prompt"/>
+    <property name="act6" value="translated_dialog_choice um stärker zu werden:um zu stärker werden:Weiter,gram_nimrod_top_15"/>
     <property name="behav1" value="talk spyder_nimrod_jervis"/>
    </properties>
   </object>
@@ -264,5 +269,19 @@
     <property name="cond2" value="is button_pressed INTERACT"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="54" name="Grammar umzu correct" type="event" x="128" y="240" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_umzu_correct"/>
+    <property name="act2" value="set_variable gram_nimrod_top_15:done"/>
+    <property name="cond1" value="is variable_set gram_nimrod_top_15:um stärker zu werden"/>
+   </properties>
+  </object>
+  <object id="55" name="Grammar umzu wrong" type="event" x="128" y="240" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_umzu_wrong"/>
+    <property name="act2" value="set_variable gram_nimrod_top_15:done"/>
+    <property name="cond1" value="is variable_set gram_nimrod_top_15:um zu stärker werden"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

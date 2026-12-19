@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="513">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="519">
  <properties>
   <property name="east" value="route4"/>
   <property name="edges" value="clamped"/>
@@ -188,6 +188,11 @@
   <object id="408" name="Talk Teach" type="event" x="400" y="480" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_teach1"/>
+    <property name="act2" value="set_variable gram_flower_city_408:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_relativ_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_relativ_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_relativ_prompt"/>
+    <property name="act6" value="translated_dialog_choice den:der:Weiter,gram_flower_city_408"/>
     <property name="behav1" value="talk spyder_flower_teach"/>
    </properties>
   </object>
@@ -247,6 +252,11 @@
   <object id="426" name="Talk Florist" type="event" x="256" y="464" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_florist"/>
+    <property name="act2" value="set_variable gram_more_flower_florist_relativ:pending"/>
+    <property name="act3" value="translated_dialog gram_more_flower_florist_relativ_rule"/>
+    <property name="act4" value="translated_dialog gram_more_flower_florist_relativ_example"/>
+    <property name="act5" value="translated_dialog gram_more_flower_florist_relativ_prompt"/>
+    <property name="act6" value="translated_dialog_choice der:den:Weiter,gram_more_flower_florist_relativ"/>
     <property name="behav1" value="talk spyder_flower_lissa"/>
    </properties>
   </object>
@@ -611,6 +621,11 @@
   <object id="503" name="Talk Enforcer" type="event" x="336" y="144" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_guard"/>
+    <property name="act2" value="set_variable gram_more_flower_guard_passiv:pending"/>
+    <property name="act3" value="translated_dialog gram_more_flower_guard_passiv_rule"/>
+    <property name="act4" value="translated_dialog gram_more_flower_guard_passiv_example"/>
+    <property name="act5" value="translated_dialog gram_more_flower_guard_passiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice wird kontrolliert:wird kontrollieren:Weiter,gram_more_flower_guard_passiv"/>
     <property name="behav1" value="talk spyder_nimrod_bowie"/>
    </properties>
   </object>
@@ -678,5 +693,47 @@
     <property name="cond4" value="is environment_is night_ocean"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="513" name="Grammar relativ correct" type="event" x="400" y="480" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_relativ_correct"/>
+    <property name="act2" value="set_variable gram_flower_city_408:done"/>
+    <property name="cond1" value="is variable_set gram_flower_city_408:den"/>
+   </properties>
+  </object>
+  <object id="514" name="Grammar relativ wrong" type="event" x="400" y="480" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_relativ_wrong"/>
+    <property name="act2" value="set_variable gram_flower_city_408:done"/>
+    <property name="cond1" value="is variable_set gram_flower_city_408:der"/>
+   </properties>
+  </object>
+  <object id="515" name="Grammar flower_florist_relativ correct" type="event" x="256" y="464" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_flower_florist_relativ_correct"/>
+    <property name="act2" value="set_variable gram_more_flower_florist_relativ:done"/>
+    <property name="cond1" value="is variable_set gram_more_flower_florist_relativ:der"/>
+   </properties>
+  </object>
+  <object id="516" name="Grammar flower_florist_relativ wrong" type="event" x="256" y="464" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_flower_florist_relativ_wrong"/>
+    <property name="act2" value="set_variable gram_more_flower_florist_relativ:done"/>
+    <property name="cond1" value="is variable_set gram_more_flower_florist_relativ:den"/>
+   </properties>
+  </object>
+  <object id="517" name="Grammar flower_guard_passiv correct" type="event" x="336" y="144" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_flower_guard_passiv_correct"/>
+    <property name="act2" value="set_variable gram_more_flower_guard_passiv:done"/>
+    <property name="cond1" value="is variable_set gram_more_flower_guard_passiv:wird kontrolliert"/>
+   </properties>
+  </object>
+  <object id="518" name="Grammar flower_guard_passiv wrong" type="event" x="336" y="144" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_flower_guard_passiv_wrong"/>
+    <property name="act2" value="set_variable gram_more_flower_guard_passiv:done"/>
+    <property name="cond1" value="is variable_set gram_more_flower_guard_passiv:wird kontrollieren"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

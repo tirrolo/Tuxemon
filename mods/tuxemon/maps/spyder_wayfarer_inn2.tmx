@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="15" height="16" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="53">
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="15" height="16" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="57">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -97,6 +97,11 @@
   <object id="36" name="Talk Granny" type="event" x="64" y="224" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_wayfarer_granny"/>
+    <property name="act2" value="set_variable gram_wayfarer_inn2_36:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_nominal_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_nominal_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_nominal_prompt"/>
+    <property name="act6" value="translated_dialog_choice die Suche nach dem Schatz:die Suche für den Schatz:Weiter,gram_wayfarer_inn2_36"/>
     <property name="behav1" value="talk spyder_wayfarer2_gae"/>
    </properties>
   </object>
@@ -109,6 +114,11 @@
   <object id="38" name="Talk Maniac" type="event" x="80" y="80" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_wayfarer_maniac"/>
+    <property name="act2" value="set_variable gram_more_inn_maniac_als:pending"/>
+    <property name="act3" value="translated_dialog gram_more_inn_maniac_als_rule"/>
+    <property name="act4" value="translated_dialog gram_more_inn_maniac_als_example"/>
+    <property name="act5" value="translated_dialog gram_more_inn_maniac_als_prompt"/>
+    <property name="act6" value="translated_dialog_choice Als ich jung war:Wenn ich jung war:Weiter,gram_more_inn_maniac_als"/>
     <property name="behav1" value="talk spyder_wayfarer2_kim"/>
    </properties>
   </object>
@@ -192,5 +202,33 @@
     <property name="cond1" value="is battle_outcome player,won,spyder_wayfarer1_bravo"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="53" name="Grammar nominal correct" type="event" x="64" y="224" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_nominal_correct"/>
+    <property name="act2" value="set_variable gram_wayfarer_inn2_36:done"/>
+    <property name="cond1" value="is variable_set gram_wayfarer_inn2_36:die Suche nach dem Schatz"/>
+   </properties>
+  </object>
+  <object id="54" name="Grammar nominal wrong" type="event" x="64" y="224" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_nominal_wrong"/>
+    <property name="act2" value="set_variable gram_wayfarer_inn2_36:done"/>
+    <property name="cond1" value="is variable_set gram_wayfarer_inn2_36:die Suche für den Schatz"/>
+   </properties>
+  </object>
+  <object id="55" name="Grammar inn_maniac_als correct" type="event" x="80" y="80" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_inn_maniac_als_correct"/>
+    <property name="act2" value="set_variable gram_more_inn_maniac_als:done"/>
+    <property name="cond1" value="is variable_set gram_more_inn_maniac_als:Als ich jung war"/>
+   </properties>
+  </object>
+  <object id="56" name="Grammar inn_maniac_als wrong" type="event" x="80" y="80" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_inn_maniac_als_wrong"/>
+    <property name="act2" value="set_variable gram_more_inn_maniac_als:done"/>
+    <property name="cond1" value="is variable_set gram_more_inn_maniac_als:Wenn ich jung war"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

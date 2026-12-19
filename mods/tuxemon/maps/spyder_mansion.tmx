@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="18" height="18" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="76">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="18" height="18" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="12064">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -143,6 +143,11 @@
   <object id="38" name="Talk Buddy A" type="event" x="64" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_mansion_drinkingbuddya1"/>
+    <property name="act2" value="set_variable gram_mansion_38:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_adjektiv_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_adjektiv_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_adjektiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice guten:guter:Weiter,gram_mansion_38"/>
     <property name="behav1" value="talk spyder_mansion_drinkingbuddya"/>
    </properties>
   </object>
@@ -282,6 +287,11 @@
   <object id="64" name="Talk Magician1" type="event" x="128" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_mansion_magician1"/>
+    <property name="act2" value="set_variable gram_more_mansion_magician_obwohl:pending"/>
+    <property name="act3" value="translated_dialog gram_more_mansion_magician_obwohl_rule"/>
+    <property name="act4" value="translated_dialog gram_more_mansion_magician_obwohl_example"/>
+    <property name="act5" value="translated_dialog gram_more_mansion_magician_obwohl_prompt"/>
+    <property name="act6" value="translated_dialog_choice Obwohl die Treppen knarren:Obwohl knarren die Treppen:Weiter,gram_more_mansion_magician_obwohl"/>
     <property name="behav1" value="talk spyder_mansion_reed"/>
    </properties>
   </object>
@@ -295,12 +305,22 @@
   <object id="66" name="Talk Picnicker" type="event" x="80" y="176" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_mansion_picnicker"/>
+    <property name="act2" value="set_variable gram_more_mansion_picnicker_damit:pending"/>
+    <property name="act3" value="translated_dialog gram_more_mansion_picnicker_damit_rule"/>
+    <property name="act4" value="translated_dialog gram_more_mansion_picnicker_damit_example"/>
+    <property name="act5" value="translated_dialog gram_more_mansion_picnicker_damit_prompt"/>
+    <property name="act6" value="translated_dialog_choice damit uns niemand findet:um uns niemand zu finden:Weiter,gram_more_mansion_picnicker_damit"/>
     <property name="behav1" value="talk spyder_mansion_tamara"/>
    </properties>
   </object>
   <object id="67" name="Talk Barmaid" type="event" x="240" y="176" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_mansion_barmaid"/>
+    <property name="act2" value="set_variable gram_more_mansion_barmaid_wuerden:pending"/>
+    <property name="act3" value="translated_dialog gram_more_mansion_barmaid_wuerden_rule"/>
+    <property name="act4" value="translated_dialog gram_more_mansion_barmaid_wuerden_example"/>
+    <property name="act5" value="translated_dialog gram_more_mansion_barmaid_wuerden_prompt"/>
+    <property name="act6" value="translated_dialog_choice würden wir bleiben:würden wir bleibt:Weiter,gram_more_mansion_barmaid_wuerden"/>
     <property name="behav1" value="talk spyder_mansion_lainey"/>
    </properties>
   </object>
@@ -370,5 +390,61 @@
     <property name="cond2" value="not tracker player,mansion"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="12056" name="Grammar adjektiv correct" type="event" x="64" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_adjektiv_correct"/>
+    <property name="act2" value="set_variable gram_mansion_38:done"/>
+    <property name="cond1" value="is variable_set gram_mansion_38:guten"/>
+   </properties>
+  </object>
+  <object id="12057" name="Grammar adjektiv wrong" type="event" x="64" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_adjektiv_wrong"/>
+    <property name="act2" value="set_variable gram_mansion_38:done"/>
+    <property name="cond1" value="is variable_set gram_mansion_38:guter"/>
+   </properties>
+  </object>
+  <object id="12058" name="Grammar mansion_magician_obwohl correct" type="event" x="128" y="240" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_mansion_magician_obwohl_correct"/>
+    <property name="act2" value="set_variable gram_more_mansion_magician_obwohl:done"/>
+    <property name="cond1" value="is variable_set gram_more_mansion_magician_obwohl:Obwohl die Treppen knarren"/>
+   </properties>
+  </object>
+  <object id="12059" name="Grammar mansion_magician_obwohl wrong" type="event" x="128" y="240" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_mansion_magician_obwohl_wrong"/>
+    <property name="act2" value="set_variable gram_more_mansion_magician_obwohl:done"/>
+    <property name="cond1" value="is variable_set gram_more_mansion_magician_obwohl:Obwohl knarren die Treppen"/>
+   </properties>
+  </object>
+  <object id="12060" name="Grammar mansion_picnicker_damit correct" type="event" x="80" y="176" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_mansion_picnicker_damit_correct"/>
+    <property name="act2" value="set_variable gram_more_mansion_picnicker_damit:done"/>
+    <property name="cond1" value="is variable_set gram_more_mansion_picnicker_damit:damit uns niemand findet"/>
+   </properties>
+  </object>
+  <object id="12061" name="Grammar mansion_picnicker_damit wrong" type="event" x="80" y="176" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_mansion_picnicker_damit_wrong"/>
+    <property name="act2" value="set_variable gram_more_mansion_picnicker_damit:done"/>
+    <property name="cond1" value="is variable_set gram_more_mansion_picnicker_damit:um uns niemand zu finden"/>
+   </properties>
+  </object>
+  <object id="12062" name="Grammar mansion_barmaid_wuerden correct" type="event" x="240" y="176" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_mansion_barmaid_wuerden_correct"/>
+    <property name="act2" value="set_variable gram_more_mansion_barmaid_wuerden:done"/>
+    <property name="cond1" value="is variable_set gram_more_mansion_barmaid_wuerden:würden wir bleiben"/>
+   </properties>
+  </object>
+  <object id="12063" name="Grammar mansion_barmaid_wuerden wrong" type="event" x="240" y="176" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_mansion_barmaid_wuerden_wrong"/>
+    <property name="act2" value="set_variable gram_more_mansion_barmaid_wuerden:done"/>
+    <property name="cond1" value="is variable_set gram_more_mansion_barmaid_wuerden:würden wir bleibt"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

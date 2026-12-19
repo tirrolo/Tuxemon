@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="288">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="13322">
  <properties>
   <property name="east" value="cotton_town"/>
   <property name="edges" value="clamped"/>
@@ -815,6 +815,11 @@
   <object id="273" name="Talk Dad" type="event" x="528" y="448" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_dryadsgrove_dad1"/>
+    <property name="act2" value="set_variable gram_dryadsgrove_273:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_adjektiv_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_adjektiv_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_adjektiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice guten:guter:Weiter,gram_dryadsgrove_273"/>
     <property name="behav1" value="talk spyder_dryadsgrove_dad"/>
    </properties>
   </object>
@@ -943,5 +948,19 @@
     <property name="cond4" value="is environment_is night_ocean"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="13320" name="Grammar adjektiv correct" type="event" x="528" y="448" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_adjektiv_correct"/>
+    <property name="act2" value="set_variable gram_dryadsgrove_273:done"/>
+    <property name="cond1" value="is variable_set gram_dryadsgrove_273:guten"/>
+   </properties>
+  </object>
+  <object id="13321" name="Grammar adjektiv wrong" type="event" x="528" y="448" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_adjektiv_wrong"/>
+    <property name="act2" value="set_variable gram_dryadsgrove_273:done"/>
+    <property name="cond1" value="is variable_set gram_dryadsgrove_273:guter"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

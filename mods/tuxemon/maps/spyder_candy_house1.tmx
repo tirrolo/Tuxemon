@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="git" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="10" height="8" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="83">
+<map version="1.10" tiledversion="git" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="10" height="8" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="85">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -65,6 +65,11 @@
   <object id="69" name="Talk Maniac Before" type="event" x="48" y="80" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_flower_artist1"/>
+    <property name="act2" value="set_variable gram_candy_house1_69:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_waehrend_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_waehrend_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_waehrend_prompt"/>
+    <property name="act6" value="translated_dialog_choice Während ich trainiere:Während trainiere ich:Weiter,gram_candy_house1_69"/>
     <property name="behav1" value="talk spyder_candyhouse1_sawyer"/>
     <property name="cond1" value="not variable_set muse_bought:yes"/>
    </properties>
@@ -200,5 +205,19 @@
     <property name="cond1" value="is variable_set muse_bought:yes"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="83" name="Grammar waehrend correct" type="event" x="48" y="80" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_waehrend_correct"/>
+    <property name="act2" value="set_variable gram_candy_house1_69:done"/>
+    <property name="cond1" value="is variable_set gram_candy_house1_69:Während ich trainiere"/>
+   </properties>
+  </object>
+  <object id="84" name="Grammar waehrend wrong" type="event" x="48" y="80" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_waehrend_wrong"/>
+    <property name="act2" value="set_variable gram_candy_house1_69:done"/>
+    <property name="cond1" value="is variable_set gram_candy_house1_69:Während trainiere ich"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

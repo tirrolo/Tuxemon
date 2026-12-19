@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="21" height="15" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="76">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="21" height="15" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="78">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -264,6 +264,11 @@
   <object id="71" name="Post Talk Turner" type="event" x="32" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_scoop_turner2"/>
+    <property name="act2" value="set_variable gram_scoop1_71:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_adjektiv_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_adjektiv_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_adjektiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice guten:guter:Weiter,gram_scoop1_71"/>
     <property name="behav1" value="talk spyder_scoop_turner"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_scoop_turner"/>
    </properties>
@@ -296,5 +301,19 @@
     <property name="cond1" value="is battle_outcome player,won,spyder_scoop_berys"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="76" name="Grammar adjektiv correct" type="event" x="32" y="128" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_adjektiv_correct"/>
+    <property name="act2" value="set_variable gram_scoop1_71:done"/>
+    <property name="cond1" value="is variable_set gram_scoop1_71:guten"/>
+   </properties>
+  </object>
+  <object id="77" name="Grammar adjektiv wrong" type="event" x="32" y="128" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_adjektiv_wrong"/>
+    <property name="act2" value="set_variable gram_scoop1_71:done"/>
+    <property name="cond1" value="is variable_set gram_scoop1_71:guter"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

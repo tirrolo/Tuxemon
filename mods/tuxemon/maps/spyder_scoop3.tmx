@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="12" height="12" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="35">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="12" height="12" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="55">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -78,6 +78,11 @@
   <object id="19" name="Post Talk Alyssa" type="event" x="80" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_scoop_alyssa2"/>
+    <property name="act2" value="set_variable gram_scoop3_19:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_obwohl_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_obwohl_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_obwohl_prompt"/>
+    <property name="act6" value="translated_dialog_choice Obwohl ich müde bin:Obwohl ich bin müde:Weiter,gram_scoop3_19"/>
     <property name="behav1" value="talk spyder_scoop_alyssa"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_scoop_alyssa"/>
    </properties>
@@ -215,5 +220,19 @@
     <property name="cond1" value="is variable_set cctv_scoop:yes"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="35" name="Grammar obwohl correct" type="event" x="80" y="128" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_obwohl_correct"/>
+    <property name="act2" value="set_variable gram_scoop3_19:done"/>
+    <property name="cond1" value="is variable_set gram_scoop3_19:Obwohl ich müde bin"/>
+   </properties>
+  </object>
+  <object id="36" name="Grammar obwohl wrong" type="event" x="80" y="128" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_obwohl_wrong"/>
+    <property name="act2" value="set_variable gram_scoop3_19:done"/>
+    <property name="cond1" value="is variable_set gram_scoop3_19:Obwohl ich bin müde"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

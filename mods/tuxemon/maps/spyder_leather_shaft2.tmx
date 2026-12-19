@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="git" orientation="orthogonal" renderorder="right-down" width="10" height="10" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="74">
+<map version="1.10" tiledversion="git" orientation="orthogonal" renderorder="right-down" width="10" height="10" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="76">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -89,8 +89,27 @@
   <object id="73" name="Skeptic" type="event" x="112" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_leathershaft2_skeptic"/>
+    <property name="act2" value="set_variable gram_leather_shaft2_73:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_nominal_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_nominal_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_nominal_prompt"/>
+    <property name="act6" value="translated_dialog_choice die Suche nach dem Schatz:die Suche für den Schatz:Weiter,gram_leather_shaft2_73"/>
     <property name="behav1" value="talk spyder_leathershaft2_colin"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="74" name="Grammar nominal correct" type="event" x="112" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_nominal_correct"/>
+    <property name="act2" value="set_variable gram_leather_shaft2_73:done"/>
+    <property name="cond1" value="is variable_set gram_leather_shaft2_73:die Suche nach dem Schatz"/>
+   </properties>
+  </object>
+  <object id="75" name="Grammar nominal wrong" type="event" x="112" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_nominal_wrong"/>
+    <property name="act2" value="set_variable gram_leather_shaft2_73:done"/>
+    <property name="cond1" value="is variable_set gram_leather_shaft2_73:die Suche für den Schatz"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

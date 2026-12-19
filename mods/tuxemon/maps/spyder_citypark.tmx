@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="298">
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="8286">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="map_type" value="route"/>
@@ -193,18 +193,33 @@
   <object id="47" name="Talk Granny" type="event" x="144" y="560" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_citypark_granny"/>
+    <property name="act2" value="set_variable gram_citypark_47:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_nominal_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_nominal_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_nominal_prompt"/>
+    <property name="act6" value="translated_dialog_choice die Suche nach dem Schatz:die Suche für den Schatz:Weiter,gram_citypark_47"/>
     <property name="behav1" value="talk spyder_citypark_magdalene"/>
    </properties>
   </object>
   <object id="48" name="Talk Maniac" type="event" x="128" y="560" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_citypark_maniac"/>
+    <property name="act2" value="set_variable gram_maniac_obwohl:pending"/>
+    <property name="act3" value="translated_dialog gram_maniac_rule"/>
+    <property name="act4" value="translated_dialog gram_maniac_example"/>
+    <property name="act5" value="translated_dialog gram_maniac_prompt"/>
+    <property name="act6" value="translated_dialog_choice Obwohl ich müde bin:Obwohl ich bin müde:Weiter,gram_maniac_obwohl"/>
     <property name="behav1" value="talk spyder_citypark_mack"/>
    </properties>
   </object>
   <object id="49" name="Talk Florist" type="event" x="464" y="160" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_citypark_florist"/>
+    <property name="act2" value="set_variable gram_more_city_florist_relativ:pending"/>
+    <property name="act3" value="translated_dialog gram_more_city_florist_relativ_rule"/>
+    <property name="act4" value="translated_dialog gram_more_city_florist_relativ_example"/>
+    <property name="act5" value="translated_dialog gram_more_city_florist_relativ_prompt"/>
+    <property name="act6" value="translated_dialog_choice die:den:Weiter,gram_more_city_florist_relativ"/>
     <property name="behav1" value="talk spyder_citypark_prue"/>
    </properties>
   </object>
@@ -218,7 +233,40 @@
   <object id="51" name="Talk Florist2" type="event" x="144" y="336" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_citypark2_florist"/>
+    <property name="act2" value="set_variable gram_florist_passiv:pending"/>
+    <property name="act3" value="translated_dialog gram_florist_rule"/>
+    <property name="act4" value="translated_dialog gram_florist_example"/>
+    <property name="act5" value="translated_dialog gram_florist_prompt"/>
+    <property name="act6" value="translated_dialog_choice müssen gegossen werden:müssen gegossen:Weiter,gram_florist_passiv"/>
     <property name="behav1" value="talk spyder_citypark_florist"/>
+   </properties>
+  </object>
+  <object id="8278" name="Grammar maniac correct" type="event" x="128" y="560" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_maniac_correct"/>
+    <property name="act2" value="set_variable gram_maniac_obwohl:done"/>
+    <property name="cond1" value="is variable_set gram_maniac_obwohl:Obwohl ich müde bin"/>
+   </properties>
+  </object>
+  <object id="8279" name="Grammar maniac retry" type="event" x="128" y="560" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_maniac_wrong"/>
+    <property name="act2" value="set_variable gram_maniac_obwohl:done"/>
+    <property name="cond1" value="is variable_set gram_maniac_obwohl:Obwohl ich bin müde"/>
+   </properties>
+  </object>
+  <object id="8280" name="Grammar florist correct" type="event" x="144" y="336" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_florist_correct"/>
+    <property name="act2" value="set_variable gram_florist_passiv:done"/>
+    <property name="cond1" value="is variable_set gram_florist_passiv:müssen gegossen werden"/>
+   </properties>
+  </object>
+  <object id="8281" name="Grammar florist retry" type="event" x="144" y="336" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_florist_wrong"/>
+    <property name="act2" value="set_variable gram_florist_passiv:done"/>
+    <property name="cond1" value="is variable_set gram_florist_passiv:müssen gegossen"/>
    </properties>
   </object>
   <object id="52" name="Create Frances" type="event" x="448" y="384" width="16" height="16">
@@ -639,5 +687,33 @@
     <property name="cond2" value="not tracker player,citypark"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="8282" name="Grammar nominal correct" type="event" x="144" y="560" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_nominal_correct"/>
+    <property name="act2" value="set_variable gram_citypark_47:done"/>
+    <property name="cond1" value="is variable_set gram_citypark_47:die Suche nach dem Schatz"/>
+   </properties>
+  </object>
+  <object id="8283" name="Grammar nominal wrong" type="event" x="144" y="560" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_nominal_wrong"/>
+    <property name="act2" value="set_variable gram_citypark_47:done"/>
+    <property name="cond1" value="is variable_set gram_citypark_47:die Suche für den Schatz"/>
+   </properties>
+  </object>
+  <object id="8284" name="Grammar city_florist_relativ correct" type="event" x="464" y="160" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_city_florist_relativ_correct"/>
+    <property name="act2" value="set_variable gram_more_city_florist_relativ:done"/>
+    <property name="cond1" value="is variable_set gram_more_city_florist_relativ:die"/>
+   </properties>
+  </object>
+  <object id="8285" name="Grammar city_florist_relativ wrong" type="event" x="464" y="160" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_city_florist_relativ_wrong"/>
+    <property name="act2" value="set_variable gram_more_city_florist_relativ:done"/>
+    <property name="cond1" value="is variable_set gram_more_city_florist_relativ:den"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="9" nextobjectid="81">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="9" nextobjectid="4220">
  <properties>
   <property name="east" value="flower_city"/>
   <property name="edges" value="clamped"/>
@@ -226,6 +226,11 @@
   <object id="46" name="Talk Granny" type="event" x="416" y="64" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_route5_granny"/>
+    <property name="act2" value="set_variable gram_route5_46:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_relativ_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_relativ_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_relativ_prompt"/>
+    <property name="act6" value="translated_dialog_choice den:der:Weiter,gram_route5_46"/>
     <property name="behav1" value="talk spyder_route5_lexia"/>
    </properties>
   </object>
@@ -522,5 +527,19 @@
     <property name="cond2" value="not tracker player,route5"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="4218" name="Grammar relativ correct" type="event" x="416" y="64" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_relativ_correct"/>
+    <property name="act2" value="set_variable gram_route5_46:done"/>
+    <property name="cond1" value="is variable_set gram_route5_46:den"/>
+   </properties>
+  </object>
+  <object id="4219" name="Grammar relativ wrong" type="event" x="416" y="64" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_relativ_wrong"/>
+    <property name="act2" value="set_variable gram_route5_46:done"/>
+    <property name="cond1" value="is variable_set gram_route5_46:der"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

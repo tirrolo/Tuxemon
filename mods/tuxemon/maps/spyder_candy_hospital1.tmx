@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="20" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="11" nextobjectid="120">
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="20" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="11" nextobjectid="122">
  <properties>
   <property name="inside" type="bool" value="true"/>
   <property name="map_type" value="dungeon"/>
@@ -223,6 +223,11 @@
   <object id="89" name="Talk Nurse" type="event" x="192" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_hospital1_nurse1"/>
+    <property name="act2" value="set_variable gram_candy_hospital1_89:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_adjektiv_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_adjektiv_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_adjektiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice guten:guter:Weiter,gram_candy_hospital1_89"/>
     <property name="behav1" value="talk spyder_hospital1_marylyn"/>
    </properties>
   </object>
@@ -426,5 +431,19 @@
     <property name="cond1" value="is variable_set quarantine_darling:yes"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="120" name="Grammar adjektiv correct" type="event" x="192" y="240" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_adjektiv_correct"/>
+    <property name="act2" value="set_variable gram_candy_hospital1_89:done"/>
+    <property name="cond1" value="is variable_set gram_candy_hospital1_89:guten"/>
+   </properties>
+  </object>
+  <object id="121" name="Grammar adjektiv wrong" type="event" x="192" y="240" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_adjektiv_wrong"/>
+    <property name="act2" value="set_variable gram_candy_hospital1_89:done"/>
+    <property name="cond1" value="is variable_set gram_candy_hospital1_89:guter"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

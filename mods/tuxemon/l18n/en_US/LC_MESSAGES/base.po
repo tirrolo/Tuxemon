@@ -19374,3 +19374,500 @@ msgstr "Town Hall"
 
 msgid "flower_lady"
 msgstr "Flower Lady"
+
+# Optional grammar practice in early Spyder conversations.
+msgid "gram_homemaker_rule"
+msgstr "After „einen“ (masculine accusative), an adjective before the noun takes -en."
+
+msgid "gram_homemaker_example"
+msgstr "Du bist ein ruhiger Trainer. Ich sehe einen ruhigen Trainer. Hear the difference?"
+
+msgid "gram_homemaker_prompt"
+msgstr "Practice: Ich sehe einen ... Trainer. Choose the form, or „Weiter“ to skip."
+
+msgid "gram_homemaker_correct"
+msgstr "Correct: „Ich sehe einen ruhigen Trainer.“ After „einen“, the adjective ends in -en."
+
+msgid "gram_homemaker_wrong"
+msgstr "„Ruhiger“ fits „ein ruhiger Trainer“ in the nominative. Here it is: „Ich sehe einen ruhigen Trainer.“"
+
+msgid "gram_maniac_rule"
+msgstr "„Obwohl“ introduces a contrast clause. Its conjugated verb goes at the end."
+
+msgid "gram_maniac_example"
+msgstr "Obwohl ich müde bin, gehe ich weiter. The main clause then begins with „gehe“."
+
+msgid "gram_maniac_prompt"
+msgstr "Practice: ..., gehe ich weiter. Which beginning fits? „Weiter“ skips."
+
+msgid "gram_maniac_correct"
+msgstr "Correct: „Obwohl ich müde bin, gehe ich weiter.“ „Bin“ ends the subordinate clause."
+
+msgid "gram_maniac_wrong"
+msgstr "„Obwohl ich bin müde“ has the wrong word order. Correct: „Obwohl ich müde bin, gehe ich weiter.“"
+
+msgid "gram_florist_rule"
+msgstr "Use the process passive when the action matters. With a modal: müssen + past participle + werden."
+
+msgid "gram_florist_example"
+msgstr "Die Blumen müssen geschützt werden. Who protects them remains unstated."
+
+msgid "gram_florist_prompt"
+msgstr "Practice: Die Pflanzen ... . Which is modal passive? „Weiter“ skips."
+
+msgid "gram_florist_correct"
+msgstr "Correct: „Die Pflanzen müssen gegossen werden.“ The participle and „werden“ follow „müssen“."
+
+msgid "gram_florist_wrong"
+msgstr "„Müssen gegossen“ is missing „werden“. Correct: „Die Pflanzen müssen gegossen werden.“"
+
+# Grammar practice across the Spyder scenario.
+msgid "gram_spyder_adjektiv_rule"
+msgstr "Nach „einen“ endet ein Adjektiv vor einem maskulinen Nomen im Akkusativ auf -en."
+
+msgid "gram_spyder_adjektiv_example"
+msgstr "Ich sehe einen guten Trainer. „Trainer“ ist hier das Akkusativobjekt."
+
+msgid "gram_spyder_adjektiv_prompt"
+msgstr "Übung: Ich sehe einen ... Trainer. Wähle die Form oder „Weiter“."
+
+msgid "gram_spyder_adjektiv_correct"
+msgstr "Richtig: „einen guten Trainer“. Nach „einen“ steht hier die Endung -en."
+
+msgid "gram_spyder_adjektiv_wrong"
+msgstr "„Guter“ passt zu „ein guter Trainer“ im Nominativ. Hier heißt es „einen guten Trainer“."
+
+msgid "gram_spyder_relativ_rule"
+msgstr "Das Relativpronomen richtet sich nach seiner Rolle im Relativsatz. Für ein maskulines Akkusativobjekt nimmst du „den“."
+
+msgid "gram_spyder_relativ_example"
+msgstr "Das ist der Trainer, den ich kenne. „Den“ ist das Objekt von „kennen“."
+
+msgid "gram_spyder_relativ_prompt"
+msgstr "Übung: Das ist der Trainer, ... ich kenne. Wähle oder „Weiter“."
+
+msgid "gram_spyder_relativ_correct"
+msgstr "Richtig: „der Trainer, den ich kenne“. „Den“ ist das Akkusativobjekt."
+
+msgid "gram_spyder_relativ_wrong"
+msgstr "„Der“ wäre hier Nominativ. Das Objekt von „ich kenne“ heißt „den“."
+
+msgid "gram_spyder_obwohl_rule"
+msgstr "„Obwohl“ zeigt einen Gegensatz. Im Nebensatz steht das konjugierte Verb am Ende."
+
+msgid "gram_spyder_obwohl_example"
+msgstr "Obwohl ich müde bin, gehe ich weiter. Der Hauptsatz beginnt danach mit „gehe“."
+
+msgid "gram_spyder_obwohl_prompt"
+msgstr "Übung: „..., gehe ich weiter.“ Welcher Anfang passt? Oder „Weiter“."
+
+msgid "gram_spyder_obwohl_correct"
+msgstr "Richtig: „Obwohl ich müde bin, gehe ich weiter.“ „Bin“ steht am Ende des Nebensatzes."
+
+msgid "gram_spyder_obwohl_wrong"
+msgstr "„Obwohl ich bin müde“ hat die falsche Wortfolge. Richtig ist „Obwohl ich müde bin“."
+
+msgid "gram_spyder_waehrend_rule"
+msgstr "„Während“ verbindet gleichzeitige Handlungen. Im Nebensatz steht das konjugierte Verb am Ende."
+
+msgid "gram_spyder_waehrend_example"
+msgstr "Während ich trainiere, wartet meine Freundin. Beides geschieht gleichzeitig."
+
+msgid "gram_spyder_waehrend_prompt"
+msgstr "Übung: „..., wartet meine Freundin.“ Welcher Anfang passt? Oder „Weiter“."
+
+msgid "gram_spyder_waehrend_correct"
+msgstr "Richtig: „Während ich trainiere, wartet meine Freundin.“ „Trainiere“ steht am Ende."
+
+msgid "gram_spyder_waehrend_wrong"
+msgstr "Nach „während“ steht das Verb am Ende: „Während ich trainiere“."
+
+msgid "gram_spyder_umzu_rule"
+msgstr "„Um ... zu“ nennt ein Ziel, wenn beide Satzteile denselben Handelnden haben. „Zu“ steht vor dem Infinitiv."
+
+msgid "gram_spyder_umzu_example"
+msgstr "Ich trainiere, um stärker zu werden. Ich selbst möchte stärker werden."
+
+msgid "gram_spyder_umzu_prompt"
+msgstr "Übung: „Ich trainiere, ... .“ Was passt? Oder „Weiter“."
+
+msgid "gram_spyder_umzu_correct"
+msgstr "Richtig: „Ich trainiere, um stärker zu werden.“ „Zu“ steht vor „werden“."
+
+msgid "gram_spyder_umzu_wrong"
+msgstr "„Zu“ steht direkt vor dem Infinitiv: „um stärker zu werden“."
+
+msgid "gram_spyder_konjunktiv_rule"
+msgstr "Für einen irrealen Wunsch in der Gegenwart kannst du „würde“ + Infinitiv benutzen."
+
+msgid "gram_spyder_konjunktiv_example"
+msgstr "Ich würde gern hierbleiben. Das ist ein Wunsch, keine sichere Zukunft."
+
+msgid "gram_spyder_konjunktiv_prompt"
+msgstr "Übung: Welcher Satz drückt einen Wunsch aus? Oder „Weiter“."
+
+msgid "gram_spyder_konjunktiv_correct"
+msgstr "Richtig: „Ich würde gern bleiben.“ „Würde“ + Infinitiv drückt hier einen Wunsch aus."
+
+msgid "gram_spyder_konjunktiv_wrong"
+msgstr "„Ich werde gern bleiben“ ist eine Aussage über die Zukunft. Für den Wunsch: „Ich würde gern bleiben“."
+
+msgid "gram_spyder_passiv_rule"
+msgstr "Beim Vorgangspassiv mit Modalverb steht: Modalverb + Partizip II + werden."
+
+msgid "gram_spyder_passiv_example"
+msgstr "Die Blumen müssen geschützt werden. Wer sie schützt, bleibt offen."
+
+msgid "gram_spyder_passiv_prompt"
+msgstr "Übung: „Die Pflanzen ... .“ Was passt? Oder „Weiter“."
+
+msgid "gram_spyder_passiv_correct"
+msgstr "Richtig: „Die Pflanzen müssen gegossen werden.“ Das Passiv braucht „werden“."
+
+msgid "gram_spyder_passiv_wrong"
+msgstr "Bei „müssen gegossen“ fehlt „werden“. Richtig: „müssen gegossen werden“."
+
+msgid "gram_spyder_nominal_rule"
+msgstr "Aus „suchen nach“ wird „die Suche nach“. Bei dieser Nominalisierung bleibt die Präposition."
+
+msgid "gram_spyder_nominal_example"
+msgstr "Wir suchen nach dem Schatz. Die Suche nach dem Schatz dauert."
+
+msgid "gram_spyder_nominal_prompt"
+msgstr "Übung: Wie heißt die passende Nominalgruppe? Oder „Weiter“."
+
+msgid "gram_spyder_nominal_correct"
+msgstr "Richtig: „die Suche nach dem Schatz“. „Suche“ behält die Präposition „nach“."
+
+msgid "gram_spyder_nominal_wrong"
+msgstr "„Für“ passt hier nicht. Aus „suchen nach“ wird „die Suche nach“."
+
+msgid "gram_spyder_praeposition_rule"
+msgstr "„Warten auf“ verlangt den Akkusativ. Nach einer Sache fragst du mit „worauf“."
+
+msgid "gram_spyder_praeposition_example"
+msgstr "Ich warte auf den Zug. Worauf wartest du? Auf den Zug."
+
+msgid "gram_spyder_praeposition_prompt"
+msgstr "Übung: Du wartest auf den Zug. Wie fragst du nach der Sache? Oder „Weiter“."
+
+msgid "gram_spyder_praeposition_correct"
+msgstr "Richtig: „Worauf wartest du?“ „Worauf“ fragt nach einer Sache."
+
+msgid "gram_spyder_praeposition_wrong"
+msgstr "„Auf wen?“ fragt nach einer Person. Beim Zug fragst du „Worauf?“."
+
+msgid "gram_more_city_florist_relativ_rule"
+msgstr "Ein Relativpronomen bezieht sich auf ein Nomen. Seine Form richtet sich auch nach seiner Aufgabe im Relativsatz."
+
+msgid "gram_more_city_florist_relativ_example"
+msgstr "Die Blumen, die hier wachsen, sind selten. „Die“ ist Subjekt von „wachsen“."
+
+msgid "gram_more_city_florist_relativ_prompt"
+msgstr "Übung: „Die Blumen, ... hier wachsen, sind selten.“ Wähle das Pronomen oder „Weiter“."
+
+msgid "gram_more_city_florist_relativ_correct"
+msgstr "Richtig: „die“. Die Blumen sind das Subjekt von „wachsen“; im Relativsatz steht der Nominativ Plural."
+
+msgid "gram_more_city_florist_relativ_wrong"
+msgstr "„Den“ ist hier falsch. Das Subjekt „die Blumen“ braucht im Relativsatz den Nominativ: „die“."
+
+msgid "gram_more_firefighter_obwohl_rule"
+msgstr "Nach „obwohl“ steht das konjugierte Verb am Ende des Nebensatzes. Der Hauptsatz folgt mit Verb an zweiter Stelle."
+
+msgid "gram_more_firefighter_obwohl_example"
+msgstr "Obwohl der Rauch dicht ist, finde ich den Ausgang."
+
+msgid "gram_more_firefighter_obwohl_prompt"
+msgstr "Übung: Welcher Anfang passt vor „finde ich den Ausgang“? Oder „Weiter“."
+
+msgid "gram_more_firefighter_obwohl_correct"
+msgstr "Richtig: „Obwohl der Rauch dicht ist, finde ich den Ausgang.“ „Ist“ steht am Ende des Nebensatzes."
+
+msgid "gram_more_firefighter_obwohl_wrong"
+msgstr "Nach „obwohl“ gehört „ist“ ans Ende: „Obwohl der Rauch dicht ist“."
+
+msgid "gram_more_art_granny_wunsch_rule"
+msgstr "Mit Konjunktiv II drückst du einen unerfüllten Wunsch aus. „Sein“ wird dabei zu „wäre“."
+
+msgid "gram_more_art_granny_wunsch_example"
+msgstr "Ach, ich wäre gern wieder jung! Das ist ein Wunsch, keine Tatsache."
+
+msgid "gram_more_art_granny_wunsch_prompt"
+msgstr "Übung: Welcher Satz ist ein Wunsch? Oder „Weiter“."
+
+msgid "gram_more_art_granny_wunsch_correct"
+msgstr "Richtig: „Ich wäre gern wieder jung“ benutzt Konjunktiv II für einen unerfüllten Wunsch."
+
+msgid "gram_more_art_granny_wunsch_wrong"
+msgstr "„Ich bin wieder jung“ behauptet eine Tatsache. Für den Wunsch sagst du: „Ich wäre gern wieder jung“."
+
+msgid "gram_more_art_goth_umzu_rule"
+msgstr "Bei gleichem Subjekt nennt „um ... zu“ ein Ziel; das Verb steht als Infinitiv mit „zu“ am Ende."
+
+msgid "gram_more_art_goth_umzu_example"
+msgstr "Ich komme in den Kunstladen, um die Bilder zu sehen. Ich komme und ich sehe sie."
+
+msgid "gram_more_art_goth_umzu_prompt"
+msgstr "Übung: „Ich komme her, ...“ Was passt? Oder „Weiter“."
+
+msgid "gram_more_art_goth_umzu_correct"
+msgstr "Richtig: „um die Bilder zu sehen“. Das Ziel hat dasselbe Subjekt wie „ich komme“."
+
+msgid "gram_more_art_goth_umzu_wrong"
+msgstr "Nach „damit“ braucht man einen Nebensatz mit konjugiertem Verb. Hier passt „um die Bilder zu sehen“."
+
+msgid "gram_more_art_shop_stattzu_rule"
+msgstr "„Statt ... zu“ beschreibt eine nicht gewählte Alternative bei gleichem Subjekt. Der Infinitiv trägt „zu“."
+
+msgid "gram_more_art_shop_stattzu_example"
+msgstr "Wir verkaufen die Bilder, statt sie auszustellen."
+
+msgid "gram_more_art_shop_stattzu_prompt"
+msgstr "Übung: „Wir verkaufen die Bilder, ...“ Was passt? Oder „Weiter“."
+
+msgid "gram_more_art_shop_stattzu_correct"
+msgstr "Richtig: „statt sie auszustellen“. Bei „statt ... zu“ steht „zu“ vor dem Infinitiv."
+
+msgid "gram_more_art_shop_stattzu_wrong"
+msgstr "Bei „statt sie ausstellen“ fehlt „zu“. Richtig heißt es: „statt sie auszustellen“."
+
+msgid "gram_more_catgirl_auf_rule"
+msgstr "Das Adjektiv „versessen“ steht mit „auf“ und Akkusativ: versessen auf etwas sein."
+
+msgid "gram_more_catgirl_auf_example"
+msgstr "Der Mann ist auf neue Rekorde versessen."
+
+msgid "gram_more_catgirl_auf_prompt"
+msgstr "Übung: „Er ist ... versessen.“ Was passt? Oder „Weiter“."
+
+msgid "gram_more_catgirl_auf_correct"
+msgstr "Richtig: „auf neue Rekorde“. „Versessen“ verbindet sich mit „auf“ und Akkusativ."
+
+msgid "gram_more_catgirl_auf_wrong"
+msgstr "„An“ passt hier nicht. Man ist „auf neue Rekorde“ versessen."
+
+msgid "gram_more_house_shop_relativ_rule"
+msgstr "Im Relativsatz richtet sich der Kasus nach dem Verb im Relativsatz. „Arbeiten“ braucht hier ein Subjekt."
+
+msgid "gram_more_house_shop_relativ_example"
+msgstr "Die Leute, die hier arbeiten, kennen jeden Laden. „Die“ ist Subjekt von „arbeiten“."
+
+msgid "gram_more_house_shop_relativ_prompt"
+msgstr "Übung: „Die Leute, ... hier arbeiten, kennen mich.“ Oder „Weiter“."
+
+msgid "gram_more_house_shop_relativ_correct"
+msgstr "Richtig: „die“. Im Relativsatz ist „die Leute“ Subjekt, also Nominativ Plural."
+
+msgid "gram_more_house_shop_relativ_wrong"
+msgstr "„Denen“ ist Dativ Plural. Hier brauchst du das Subjekt im Nominativ: „die“."
+
+msgid "gram_more_brute_passiv_rule"
+msgstr "Im Vorgangspassiv steht „werden“ plus Partizip II. Der Vorgang selbst steht im Mittelpunkt."
+
+msgid "gram_more_brute_passiv_example"
+msgstr "Der Tunnel wird noch gebaut. Wer ihn baut, ist für die Aussage unwichtig."
+
+msgid "gram_more_brute_passiv_prompt"
+msgstr "Übung: „Der Tunnel ... noch.“ Was passt? Oder „Weiter“."
+
+msgid "gram_more_brute_passiv_correct"
+msgstr "Richtig: „Der Tunnel wird gebaut“. Das Partizip II von „bauen“ heißt „gebaut“."
+
+msgid "gram_more_brute_passiv_wrong"
+msgstr "„Wird bauen“ ist kein Passiv. Richtig ist „wird gebaut“: „werden“ plus Partizip II."
+
+msgid "gram_more_hillary_sodass_rule"
+msgstr "„Sodass“ leitet eine Folge ein. Im Nebensatz steht das konjugierte Verb am Ende."
+
+msgid "gram_more_hillary_sodass_example"
+msgstr "Wir bereiten das Fest vor, sodass alle kommen können."
+
+msgid "gram_more_hillary_sodass_prompt"
+msgstr "Übung: „Wir planen ein Fest, ...“ Was passt? Oder „Weiter“."
+
+msgid "gram_more_hillary_sodass_correct"
+msgstr "Richtig: „sodass alle kommen können“. Das konjugierte Verb „können“ steht am Ende."
+
+msgid "gram_more_hillary_sodass_wrong"
+msgstr "Nach „sodass“ steht „können“ am Ende: „sodass alle kommen können“."
+
+msgid "gram_more_flower_florist_relativ_rule"
+msgstr "Bei einem Relativsatz zum Subjekt eines maskulinen Nomens steht „der“ im Nominativ."
+
+msgid "gram_more_flower_florist_relativ_example"
+msgstr "Der Kapitän, der früher hier fuhr, ist verschwunden. „Der“ ist Subjekt von „fuhr“."
+
+msgid "gram_more_flower_florist_relativ_prompt"
+msgstr "Übung: „Der Kapitän, ... hier fuhr, fehlt.“ Oder „Weiter“."
+
+msgid "gram_more_flower_florist_relativ_correct"
+msgstr "Richtig: „der“. Der Kapitän ist das Subjekt von „fuhr“, also Nominativ maskulin."
+
+msgid "gram_more_flower_florist_relativ_wrong"
+msgstr "„Den“ wäre Akkusativ. Das Subjekt im Relativsatz verlangt „der“."
+
+msgid "gram_more_flower_guard_passiv_rule"
+msgstr "Im Vorgangspassiv steht „werden“ plus Partizip II. Der Handelnde kann ungenannt bleiben."
+
+msgid "gram_more_flower_guard_passiv_example"
+msgstr "Am Eingang wird die Kampfbewertung kontrolliert."
+
+msgid "gram_more_flower_guard_passiv_prompt"
+msgstr "Übung: „Die Bewertung ... am Eingang.“ Oder „Weiter“."
+
+msgid "gram_more_flower_guard_passiv_correct"
+msgstr "Richtig: „wird kontrolliert“. „Kontrolliert“ ist das Partizip II; „wird“ markiert das Passiv."
+
+msgid "gram_more_flower_guard_passiv_wrong"
+msgstr "„Wird kontrollieren“ ist kein Passiv. Hier heißt es „wird kontrolliert“."
+
+msgid "gram_more_mansion_magician_obwohl_rule"
+msgstr "Nach „obwohl“ folgt ein Nebensatz; sein konjugiertes Verb steht am Ende."
+
+msgid "gram_more_mansion_magician_obwohl_example"
+msgstr "Obwohl die Treppen knarren, bleiben wir hier."
+
+msgid "gram_more_mansion_magician_obwohl_prompt"
+msgstr "Übung: Welcher Anfang passt vor „bleiben wir hier“? Oder „Weiter“."
+
+msgid "gram_more_mansion_magician_obwohl_correct"
+msgstr "Richtig: „Obwohl die Treppen knarren, bleiben wir hier.“ „Knarren“ steht am Ende."
+
+msgid "gram_more_mansion_magician_obwohl_wrong"
+msgstr "„Obwohl knarren die Treppen“ hat Hauptsatzstellung. Richtig: „Obwohl die Treppen knarren“."
+
+msgid "gram_more_mansion_picnicker_damit_rule"
+msgstr "„Damit“ leitet einen Zwecksatz ein, auch wenn sein Subjekt anders ist als im Hauptsatz."
+
+msgid "gram_more_mansion_picnicker_damit_example"
+msgstr "Wir verstecken uns, damit Omnichannel uns nicht findet."
+
+msgid "gram_more_mansion_picnicker_damit_prompt"
+msgstr "Übung: „Wir bleiben hier, ...“ Was passt? Oder „Weiter“."
+
+msgid "gram_more_mansion_picnicker_damit_correct"
+msgstr "Richtig: „damit uns niemand findet“. „Niemand“ ist das Subjekt des Zwecksatzes."
+
+msgid "gram_more_mansion_picnicker_damit_wrong"
+msgstr "„Um ... zu“ teilt das Subjekt mit dem Hauptsatz. Hier findet „niemand“ uns: „damit uns niemand findet“."
+
+msgid "gram_more_mansion_barmaid_wuerden_rule"
+msgstr "Bei einer irrealen Bedingung kannst du im Hauptsatz „würden“ plus Infinitiv verwenden."
+
+msgid "gram_more_mansion_barmaid_wuerden_example"
+msgstr "Wenn uns die Villa gehörte, würden wir bleiben."
+
+msgid "gram_more_mansion_barmaid_wuerden_prompt"
+msgstr "Übung: „Wenn uns die Villa gehörte, ...“ Oder „Weiter“."
+
+msgid "gram_more_mansion_barmaid_wuerden_correct"
+msgstr "Richtig: „würden wir bleiben“. Nach „würden“ steht der Infinitiv „bleiben“."
+
+msgid "gram_more_mansion_barmaid_wuerden_wrong"
+msgstr "„Bleibt“ ist konjugiert. Nach „würden“ brauchst du den Infinitiv „bleiben“."
+
+msgid "gram_more_mansion_dancer_misstrauen_rule"
+msgstr "Das Nomen „Misstrauen“ kann mit „gegenüber“ plus Dativ stehen: Misstrauen gegenüber jemandem."
+
+msgid "gram_more_mansion_dancer_misstrauen_example"
+msgstr "Mein Misstrauen gegenüber Omnichannel wächst."
+
+msgid "gram_more_mansion_dancer_misstrauen_prompt"
+msgstr "Übung: „Mein ... wächst.“ Was passt? Oder „Weiter“."
+
+msgid "gram_more_mansion_dancer_misstrauen_correct"
+msgstr "Richtig: „Misstrauen gegenüber Omnichannel“. „Gegenüber“ verbindet das Nomen mit seinem Bezug."
+
+msgid "gram_more_mansion_dancer_misstrauen_wrong"
+msgstr "„Misstrauen auf“ passt nicht. Es heißt „Misstrauen gegenüber Omnichannel“."
+
+msgid "gram_more_route_miner2_adjektiv_rule"
+msgstr "Nach „eine“ bekommt das Adjektiv vor einem femininen Nomen im Akkusativ die Endung „-e“."
+
+msgid "gram_more_route_miner2_adjektiv_example"
+msgstr "Ich brauche eine starke Bohrmaschine. „Bohrmaschine“ ist feminin und hier Akkusativobjekt."
+
+msgid "gram_more_route_miner2_adjektiv_prompt"
+msgstr "Übung: „Ich brauche ...“ Oder „Weiter“."
+
+msgid "gram_more_route_miner2_adjektiv_correct"
+msgstr "Richtig: „eine starke Bohrmaschine“. Nach „eine“ steht hier die Endung „-e“."
+
+msgid "gram_more_route_miner2_adjektiv_wrong"
+msgstr "„Starken“ passt hier nicht. Im Akkusativ Feminin heißt es „eine starke Bohrmaschine“."
+
+msgid "gram_more_route_miner3_relativ_rule"
+msgstr "Ein Relativpronomen ist im Relativsatz Subjekt, wenn es die Handlung ausführt. Bei „Maschine“ heißt es dann „die“."
+
+msgid "gram_more_route_miner3_relativ_example"
+msgstr "Die Maschine, die dort arbeitet, ist riesig."
+
+msgid "gram_more_route_miner3_relativ_prompt"
+msgstr "Übung: „Die Maschine, ... dort arbeitet, ist groß.“ Oder „Weiter“."
+
+msgid "gram_more_route_miner3_relativ_correct"
+msgstr "Richtig: „die“. „Die Maschine“ ist Subjekt von „arbeitet“: Nominativ Feminin."
+
+msgid "gram_more_route_miner3_relativ_wrong"
+msgstr "„Der“ wäre hier Dativ oder Genitiv. Als Subjekt von „arbeitet“ brauchst du „die“."
+
+msgid "gram_more_route_boulder_wunsch_rule"
+msgstr "Konjunktiv II zeigt, dass eine Bedingung im Moment nicht erfüllt ist. „Haben“ wird zu „hätte“."
+
+msgid "gram_more_route_boulder_wunsch_example"
+msgstr "Wenn ich einen Hammer hätte, könnte ich den Fels zerschlagen. Ich habe keinen."
+
+msgid "gram_more_route_boulder_wunsch_prompt"
+msgstr "Übung: Welcher Anfang beschreibt eine unerfüllte Bedingung? Oder „Weiter“."
+
+msgid "gram_more_route_boulder_wunsch_correct"
+msgstr "Richtig: „Wenn ich einen Hammer hätte“ beschreibt eine unerfüllte Bedingung."
+
+msgid "gram_more_route_boulder_wunsch_wrong"
+msgstr "„Wenn ich einen Hammer habe“ ist eine reale Möglichkeit. Für die unerfüllte Bedingung: „hätte“."
+
+msgid "gram_more_leather_miner_perfekt_rule"
+msgstr "Im Perfekt stehen „haben“ oder „sein“ und das Partizip II. Bei „sehen“ heißt es „gesehen“."
+
+msgid "gram_more_leather_miner_perfekt_example"
+msgstr "Ich habe noch nie so ein großes Ei gesehen."
+
+msgid "gram_more_leather_miner_perfekt_prompt"
+msgstr "Übung: „Ich ...“ Was passt? Oder „Weiter“."
+
+msgid "gram_more_leather_miner_perfekt_correct"
+msgstr "Richtig: „habe noch nie so ein Ei gesehen“. „Gesehen“ ist das Partizip II."
+
+msgid "gram_more_leather_miner_perfekt_wrong"
+msgstr "„Sehen“ ist der Infinitiv. Im Perfekt brauchst du „gesehen“."
+
+msgid "gram_more_leather_snugglepot_werden_rule"
+msgstr "Mit „könnte“ und einem Infinitiv sprichst du über eine Möglichkeit, die noch nicht Wirklichkeit ist."
+
+msgid "gram_more_leather_snugglepot_werden_example"
+msgstr "Eines Tages könnte ich Trainer werden."
+
+msgid "gram_more_leather_snugglepot_werden_prompt"
+msgstr "Übung: Welcher Satz passt? Oder „Weiter“."
+
+msgid "gram_more_leather_snugglepot_werden_correct"
+msgstr "Richtig: „Ich könnte Trainer werden“. Nach „könnte“ steht der Infinitiv „werden“."
+
+msgid "gram_more_leather_snugglepot_werden_wrong"
+msgstr "„Werde“ ist hier falsch. Nach „könnte“ steht der Infinitiv „werden“."
+
+msgid "gram_more_inn_maniac_als_rule"
+msgstr "„Als“ bezieht sich auf eine einmalige Zeit oder Phase in der Vergangenheit. Das Verb steht am Ende."
+
+msgid "gram_more_inn_maniac_als_example"
+msgstr "Als ich jung war, schwamm ich im Gebirgsbach."
+
+msgid "gram_more_inn_maniac_als_prompt"
+msgstr "Übung: Welcher Anfang meint eine vergangene Lebensphase? Oder „Weiter“."
+
+msgid "gram_more_inn_maniac_als_correct"
+msgstr "Richtig: „Als ich jung war“ beschreibt diese abgeschlossene Phase in der Vergangenheit."
+
+msgid "gram_more_inn_maniac_als_wrong"
+msgstr "Für diese vergangene Lebensphase sagt man „Als ich jung war“. „Wenn“ kann wiederholte Fälle meinen."

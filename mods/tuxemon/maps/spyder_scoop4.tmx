@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="12" height="22" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="63">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="12" height="22" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="65">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -105,6 +105,11 @@
   <object id="33" name="Talk Haf" type="event" x="176" y="192" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_scoop_haf1"/>
+    <property name="act2" value="set_variable gram_scoop4_33:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_waehrend_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_waehrend_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_waehrend_prompt"/>
+    <property name="act6" value="translated_dialog_choice Während ich trainiere:Während trainiere ich:Weiter,gram_scoop4_33"/>
     <property name="behav1" value="talk spyder_scoop_nash"/>
    </properties>
   </object>
@@ -354,5 +359,19 @@
     <property name="cond4" value="not variable_set scooplandrace:yes"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="63" name="Grammar waehrend correct" type="event" x="176" y="192" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_waehrend_correct"/>
+    <property name="act2" value="set_variable gram_scoop4_33:done"/>
+    <property name="cond1" value="is variable_set gram_scoop4_33:Während ich trainiere"/>
+   </properties>
+  </object>
+  <object id="64" name="Grammar waehrend wrong" type="event" x="176" y="192" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_waehrend_wrong"/>
+    <property name="act2" value="set_variable gram_scoop4_33:done"/>
+    <property name="cond1" value="is variable_set gram_scoop4_33:Während trainiere ich"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

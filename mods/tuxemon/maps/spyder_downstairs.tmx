@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="9" height="7" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="61">
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="9" height="7" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="63">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -97,6 +97,11 @@
   <object id="44" name="Talk mom4" type="event" x="128" y="64" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_papertown_mom4"/>
+    <property name="act2" value="set_variable gram_downstairs_44:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_praeposition_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_praeposition_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_praeposition_prompt"/>
+    <property name="act6" value="translated_dialog_choice Worauf:Auf wen:Weiter,gram_downstairs_44"/>
     <property name="behav1" value="talk spyder_papertown_mom"/>
     <property name="cond1" value="is battle_outcome player,won,spyder_route3_zoolander"/>
     <property name="cond2" value="is variable_set spokenmom:yes"/>
@@ -163,5 +168,19 @@
     <property name="cond1" value="not music_playing music_home"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="61" name="Grammar praeposition correct" type="event" x="128" y="64" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_praeposition_correct"/>
+    <property name="act2" value="set_variable gram_downstairs_44:done"/>
+    <property name="cond1" value="is variable_set gram_downstairs_44:Worauf"/>
+   </properties>
+  </object>
+  <object id="62" name="Grammar praeposition wrong" type="event" x="128" y="64" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_praeposition_wrong"/>
+    <property name="act2" value="set_variable gram_downstairs_44:done"/>
+    <property name="cond1" value="is variable_set gram_downstairs_44:Auf wen"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.8" tiledversion="1.8.2" orientation="orthogonal" renderorder="right-down" width="13" height="11" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="40">
+<map version="1.8" tiledversion="1.8.2" orientation="orthogonal" renderorder="right-down" width="13" height="11" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="55">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -67,6 +67,11 @@
   <object id="22" name="Assistant Talk" type="event" x="112" y="96" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cottonscoop_shopassistant"/>
+    <property name="act2" value="set_variable gram_cotton_scoop_22:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_umzu_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_umzu_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_umzu_prompt"/>
+    <property name="act6" value="translated_dialog_choice um stärker zu werden:um zu stärker werden:Weiter,gram_cotton_scoop_22"/>
     <property name="behav1" value="talk spyder_shopassistant"/>
     <property name="cond1" value="is variable_set visitcottonmart:yes"/>
    </properties>
@@ -173,5 +178,19 @@
     <property name="cond1" value="is variable_set techchoice:menu_monster"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="40" name="Grammar umzu correct" type="event" x="112" y="96" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_umzu_correct"/>
+    <property name="act2" value="set_variable gram_cotton_scoop_22:done"/>
+    <property name="cond1" value="is variable_set gram_cotton_scoop_22:um stärker zu werden"/>
+   </properties>
+  </object>
+  <object id="41" name="Grammar umzu wrong" type="event" x="112" y="96" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_umzu_wrong"/>
+    <property name="act2" value="set_variable gram_cotton_scoop_22:done"/>
+    <property name="cond1" value="is variable_set gram_cotton_scoop_22:um zu stärker werden"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

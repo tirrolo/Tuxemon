@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.8" tiledversion="1.8.0" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="10" height="8" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="71">
+<map version="1.8" tiledversion="1.8.0" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="10" height="8" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="77">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -59,6 +59,11 @@
   <object id="65" name="Talk Scientist" type="event" x="96" y="80" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_leatherhouse2_scientist"/>
+    <property name="act2" value="set_variable gram_leather_house2_65:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_konjunktiv_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_konjunktiv_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_konjunktiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice Ich würde gern bleiben:Ich werde gern bleiben:Weiter,gram_leather_house2_65"/>
     <property name="behav1" value="talk spyder_leatherhouse2_gabe"/>
    </properties>
   </object>
@@ -71,6 +76,11 @@
   <object id="67" name="Talk Miner" type="event" x="0" y="48" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_leatherhouse2_miner"/>
+    <property name="act2" value="set_variable gram_more_leather_miner_perfekt:pending"/>
+    <property name="act3" value="translated_dialog gram_more_leather_miner_perfekt_rule"/>
+    <property name="act4" value="translated_dialog gram_more_leather_miner_perfekt_example"/>
+    <property name="act5" value="translated_dialog gram_more_leather_miner_perfekt_prompt"/>
+    <property name="act6" value="translated_dialog_choice habe noch nie so ein Ei gesehen:habe noch nie so ein Ei sehen:Weiter,gram_more_leather_miner_perfekt"/>
     <property name="behav1" value="talk spyder_leatherhouse2_memphis"/>
    </properties>
   </object>
@@ -83,8 +93,55 @@
   <object id="69" name="Talk Snugglepot" type="event" x="144" y="48" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_leatherhouse2_snugglepot"/>
+    <property name="act2" value="set_variable gram_more_leather_snugglepot_werden:pending"/>
+    <property name="act3" value="translated_dialog gram_more_leather_snugglepot_werden_rule"/>
+    <property name="act4" value="translated_dialog gram_more_leather_snugglepot_werden_example"/>
+    <property name="act5" value="translated_dialog gram_more_leather_snugglepot_werden_prompt"/>
+    <property name="act6" value="translated_dialog_choice Ich könnte Trainer werden:Ich könnte Trainer werde:Weiter,gram_more_leather_snugglepot_werden"/>
     <property name="behav1" value="talk spyder_leatherhouse2_elias"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="71" name="Grammar konjunktiv correct" type="event" x="96" y="80" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_konjunktiv_correct"/>
+    <property name="act2" value="set_variable gram_leather_house2_65:done"/>
+    <property name="cond1" value="is variable_set gram_leather_house2_65:Ich würde gern bleiben"/>
+   </properties>
+  </object>
+  <object id="72" name="Grammar konjunktiv wrong" type="event" x="96" y="80" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_konjunktiv_wrong"/>
+    <property name="act2" value="set_variable gram_leather_house2_65:done"/>
+    <property name="cond1" value="is variable_set gram_leather_house2_65:Ich werde gern bleiben"/>
+   </properties>
+  </object>
+  <object id="73" name="Grammar leather_miner_perfekt correct" type="event" x="0" y="48" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_leather_miner_perfekt_correct"/>
+    <property name="act2" value="set_variable gram_more_leather_miner_perfekt:done"/>
+    <property name="cond1" value="is variable_set gram_more_leather_miner_perfekt:habe noch nie so ein Ei gesehen"/>
+   </properties>
+  </object>
+  <object id="74" name="Grammar leather_miner_perfekt wrong" type="event" x="0" y="48" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_leather_miner_perfekt_wrong"/>
+    <property name="act2" value="set_variable gram_more_leather_miner_perfekt:done"/>
+    <property name="cond1" value="is variable_set gram_more_leather_miner_perfekt:habe noch nie so ein Ei sehen"/>
+   </properties>
+  </object>
+  <object id="75" name="Grammar leather_snugglepot_werden correct" type="event" x="144" y="48" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_leather_snugglepot_werden_correct"/>
+    <property name="act2" value="set_variable gram_more_leather_snugglepot_werden:done"/>
+    <property name="cond1" value="is variable_set gram_more_leather_snugglepot_werden:Ich könnte Trainer werden"/>
+   </properties>
+  </object>
+  <object id="76" name="Grammar leather_snugglepot_werden wrong" type="event" x="144" y="48" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_leather_snugglepot_werden_wrong"/>
+    <property name="act2" value="set_variable gram_more_leather_snugglepot_werden:done"/>
+    <property name="cond1" value="is variable_set gram_more_leather_snugglepot_werden:Ich könnte Trainer werde"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

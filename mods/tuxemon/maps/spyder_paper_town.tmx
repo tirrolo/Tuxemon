@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="9" nextobjectid="291">
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="9" nextobjectid="293">
  <properties>
   <property name="east" value="brideswood"/>
   <property name="edges" value="clamped"/>
@@ -201,7 +201,26 @@
   <object id="163" name="Talk homemaker" type="event" x="400" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_papertown_homemaker1"/>
+    <property name="act2" value="set_variable gram_homemaker_adj:pending"/>
+    <property name="act3" value="translated_dialog gram_homemaker_rule"/>
+    <property name="act4" value="translated_dialog gram_homemaker_example"/>
+    <property name="act5" value="translated_dialog gram_homemaker_prompt"/>
+    <property name="act6" value="translated_dialog_choice ruhigen:ruhiger:Weiter,gram_homemaker_adj"/>
     <property name="behav1" value="talk spyder_papertown_silver"/>
+   </properties>
+  </object>
+  <object id="291" name="Grammar homemaker correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_homemaker_correct"/>
+    <property name="act2" value="set_variable gram_homemaker_adj:done"/>
+    <property name="cond1" value="is variable_set gram_homemaker_adj:ruhigen"/>
+   </properties>
+  </object>
+  <object id="292" name="Grammar homemaker retry" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_homemaker_wrong"/>
+    <property name="act2" value="set_variable gram_homemaker_adj:done"/>
+    <property name="cond1" value="is variable_set gram_homemaker_adj:ruhiger"/>
    </properties>
   </object>
   <object id="217" name="Teleport to Sea Route" type="event" x="0" y="224" width="16" height="64">

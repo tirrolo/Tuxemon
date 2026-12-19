@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="40" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="607">
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="40" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="613">
  <properties>
   <property name="east" value="route2"/>
   <property name="edges" value="clamped"/>
@@ -209,6 +209,11 @@
   <object id="543" name="Talk monk" type="event" x="96" y="128" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cottontown_monk"/>
+    <property name="act2" value="set_variable gram_cotton_town_543:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_konjunktiv_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_konjunktiv_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_konjunktiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice Ich würde gern bleiben:Ich werde gern bleiben:Weiter,gram_cotton_town_543"/>
     <property name="behav1" value="talk spyder_cottontown_monk"/>
    </properties>
   </object>
@@ -411,6 +416,11 @@
   <object id="589" name="Talk Brute" type="event" x="32" y="576" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cotton_lazybrute"/>
+    <property name="act2" value="set_variable gram_more_brute_passiv:pending"/>
+    <property name="act3" value="translated_dialog gram_more_brute_passiv_rule"/>
+    <property name="act4" value="translated_dialog gram_more_brute_passiv_example"/>
+    <property name="act5" value="translated_dialog gram_more_brute_passiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice wird gebaut:wird bauen:Weiter,gram_more_brute_passiv"/>
     <property name="behav1" value="talk spyder_dragonscave_lazybrute"/>
    </properties>
   </object>
@@ -543,8 +553,55 @@
   <object id="606" name="Talk Hillary" type="event" x="496" y="256" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cottontown_hillary"/>
+    <property name="act2" value="set_variable gram_more_hillary_sodass:pending"/>
+    <property name="act3" value="translated_dialog gram_more_hillary_sodass_rule"/>
+    <property name="act4" value="translated_dialog gram_more_hillary_sodass_example"/>
+    <property name="act5" value="translated_dialog gram_more_hillary_sodass_prompt"/>
+    <property name="act6" value="translated_dialog_choice sodass alle kommen können:sodass können alle kommen:Weiter,gram_more_hillary_sodass"/>
     <property name="behav1" value="talk spyder_cottoncafe_hillary"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="607" name="Grammar konjunktiv correct" type="event" x="96" y="128" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_konjunktiv_correct"/>
+    <property name="act2" value="set_variable gram_cotton_town_543:done"/>
+    <property name="cond1" value="is variable_set gram_cotton_town_543:Ich würde gern bleiben"/>
+   </properties>
+  </object>
+  <object id="608" name="Grammar konjunktiv wrong" type="event" x="96" y="128" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_konjunktiv_wrong"/>
+    <property name="act2" value="set_variable gram_cotton_town_543:done"/>
+    <property name="cond1" value="is variable_set gram_cotton_town_543:Ich werde gern bleiben"/>
+   </properties>
+  </object>
+  <object id="609" name="Grammar brute_passiv correct" type="event" x="32" y="576" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_brute_passiv_correct"/>
+    <property name="act2" value="set_variable gram_more_brute_passiv:done"/>
+    <property name="cond1" value="is variable_set gram_more_brute_passiv:wird gebaut"/>
+   </properties>
+  </object>
+  <object id="610" name="Grammar brute_passiv wrong" type="event" x="32" y="576" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_brute_passiv_wrong"/>
+    <property name="act2" value="set_variable gram_more_brute_passiv:done"/>
+    <property name="cond1" value="is variable_set gram_more_brute_passiv:wird bauen"/>
+   </properties>
+  </object>
+  <object id="611" name="Grammar hillary_sodass correct" type="event" x="496" y="256" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_hillary_sodass_correct"/>
+    <property name="act2" value="set_variable gram_more_hillary_sodass:done"/>
+    <property name="cond1" value="is variable_set gram_more_hillary_sodass:sodass alle kommen können"/>
+   </properties>
+  </object>
+  <object id="612" name="Grammar hillary_sodass wrong" type="event" x="496" y="256" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_hillary_sodass_wrong"/>
+    <property name="act2" value="set_variable gram_more_hillary_sodass:done"/>
+    <property name="cond1" value="is variable_set gram_more_hillary_sodass:sodass können alle kommen"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

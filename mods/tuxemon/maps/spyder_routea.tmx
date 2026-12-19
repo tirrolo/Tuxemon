@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="20" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="130">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="20" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="1445">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="map_type" value="route"/>
@@ -386,6 +386,11 @@
   <object id="92" name="Talk Maniac" type="event" x="48" y="240" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_routea_maniac"/>
+    <property name="act2" value="set_variable gram_routea_92:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_obwohl_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_obwohl_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_obwohl_prompt"/>
+    <property name="act6" value="translated_dialog_choice Obwohl ich müde bin:Obwohl ich bin müde:Weiter,gram_routea_92"/>
     <property name="behav1" value="talk spyder_routea_john"/>
    </properties>
   </object>
@@ -572,6 +577,20 @@
     <property name="act1" value="add_tracker player,routea"/>
     <property name="cond1" value="is char_at player"/>
     <property name="cond2" value="not tracker player,routea"/>
+   </properties>
+  </object>
+  <object id="1443" name="Grammar obwohl correct" type="event" x="48" y="240" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_obwohl_correct"/>
+    <property name="act2" value="set_variable gram_routea_92:done"/>
+    <property name="cond1" value="is variable_set gram_routea_92:Obwohl ich müde bin"/>
+   </properties>
+  </object>
+  <object id="1444" name="Grammar obwohl wrong" type="event" x="48" y="240" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_obwohl_wrong"/>
+    <property name="act2" value="set_variable gram_routea_92:done"/>
+    <property name="cond1" value="is variable_set gram_routea_92:Obwohl ich bin müde"/>
    </properties>
   </object>
 </objectgroup>

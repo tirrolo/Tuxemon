@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="32" height="16" tilewidth="16" tileheight="16" infinite="0" nextlayerid="12" nextobjectid="116">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="32" height="16" tilewidth="16" tileheight="16" infinite="0" nextlayerid="12" nextobjectid="118">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -339,6 +339,11 @@
   <object id="105" name="Talk Firefighter" type="event" x="0" y="160" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_greenwash_firefighter"/>
+    <property name="act2" value="set_variable gram_greenwash_greenhouse_105:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_waehrend_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_waehrend_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_waehrend_prompt"/>
+    <property name="act6" value="translated_dialog_choice Während ich trainiere:Während trainiere ich:Weiter,gram_greenwash_greenhouse_105"/>
     <property name="behav1" value="talk spyder_greenwash_norton"/>
    </properties>
   </object>
@@ -405,5 +410,19 @@
     <property name="cond1" value="is battle_outcome player,won,spyder_greenwash_gregor"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="116" name="Grammar waehrend correct" type="event" x="0" y="160" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_waehrend_correct"/>
+    <property name="act2" value="set_variable gram_greenwash_greenhouse_105:done"/>
+    <property name="cond1" value="is variable_set gram_greenwash_greenhouse_105:Während ich trainiere"/>
+   </properties>
+  </object>
+  <object id="117" name="Grammar waehrend wrong" type="event" x="0" y="160" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_waehrend_wrong"/>
+    <property name="act2" value="set_variable gram_greenwash_greenhouse_105:done"/>
+    <property name="cond1" value="is variable_set gram_greenwash_greenhouse_105:Während trainiere ich"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

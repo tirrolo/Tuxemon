@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="14" height="21" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="51">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="14" height="21" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="55">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -172,6 +172,11 @@
   <object id="49" name="Talk Spyder Rookie" type="event" x="64" y="256" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_omnichannel3_spyderrookie"/>
+    <property name="act2" value="set_variable gram_omnichannel3_49:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_nominal_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_nominal_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_nominal_prompt"/>
+    <property name="act6" value="translated_dialog_choice die Suche nach dem Schatz:die Suche für den Schatz:Weiter,gram_omnichannel3_49"/>
     <property name="behav1" value="talk spyder_omnichannel_gore"/>
    </properties>
   </object>
@@ -183,5 +188,19 @@
     <property name="cond3" value="not battle_outcome player,won,spyder_omnichannel_beaverbrook"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="51" name="Grammar nominal correct" type="event" x="64" y="256" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_nominal_correct"/>
+    <property name="act2" value="set_variable gram_omnichannel3_49:done"/>
+    <property name="cond1" value="is variable_set gram_omnichannel3_49:die Suche nach dem Schatz"/>
+   </properties>
+  </object>
+  <object id="52" name="Grammar nominal wrong" type="event" x="64" y="256" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_nominal_wrong"/>
+    <property name="act2" value="set_variable gram_omnichannel3_49:done"/>
+    <property name="cond1" value="is variable_set gram_omnichannel3_49:die Suche für den Schatz"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="722">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="16368">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="map_type" value="route"/>
@@ -653,24 +653,44 @@
   <object id="704" name="Miner 1 Talk" type="event" x="448" y="576" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_route3_optional1"/>
+    <property name="act2" value="set_variable gram_route3_704:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_adjektiv_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_adjektiv_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_adjektiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice guten:guter:Weiter,gram_route3_704"/>
     <property name="behav1" value="talk spyder_route3_miner1"/>
    </properties>
   </object>
   <object id="705" name="Miner 2 Talk" type="event" x="592" y="208" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_route3_optional2"/>
+    <property name="act2" value="set_variable gram_more_route_miner2_adjektiv:pending"/>
+    <property name="act3" value="translated_dialog gram_more_route_miner2_adjektiv_rule"/>
+    <property name="act4" value="translated_dialog gram_more_route_miner2_adjektiv_example"/>
+    <property name="act5" value="translated_dialog gram_more_route_miner2_adjektiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice eine starke Bohrmaschine:eine starken Bohrmaschine:Weiter,gram_more_route_miner2_adjektiv"/>
     <property name="behav1" value="talk spyder_route3_miner2"/>
    </properties>
   </object>
   <object id="706" name="Miner 3 Talk" type="event" x="560" y="192" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_route3_optional3"/>
+    <property name="act2" value="set_variable gram_more_route_miner3_relativ:pending"/>
+    <property name="act3" value="translated_dialog gram_more_route_miner3_relativ_rule"/>
+    <property name="act4" value="translated_dialog gram_more_route_miner3_relativ_example"/>
+    <property name="act5" value="translated_dialog gram_more_route_miner3_relativ_prompt"/>
+    <property name="act6" value="translated_dialog_choice die:der:Weiter,gram_more_route_miner3_relativ"/>
     <property name="behav1" value="talk spyder_route3_miner3"/>
    </properties>
   </object>
   <object id="707" name="Talk Boulder" type="event" x="528" y="96" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_route3_boulder"/>
+    <property name="act2" value="set_variable gram_more_route_boulder_wunsch:pending"/>
+    <property name="act3" value="translated_dialog gram_more_route_boulder_wunsch_rule"/>
+    <property name="act4" value="translated_dialog gram_more_route_boulder_wunsch_example"/>
+    <property name="act5" value="translated_dialog gram_more_route_boulder_wunsch_prompt"/>
+    <property name="act6" value="translated_dialog_choice Wenn ich einen Hammer hätte:Wenn ich einen Hammer habe:Weiter,gram_more_route_boulder_wunsch"/>
     <property name="behav1" value="talk spyder_boulder"/>
    </properties>
   </object>
@@ -772,5 +792,61 @@
     <property name="cond2" value="not tracker player,route3"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="16360" name="Grammar adjektiv correct" type="event" x="448" y="576" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_adjektiv_correct"/>
+    <property name="act2" value="set_variable gram_route3_704:done"/>
+    <property name="cond1" value="is variable_set gram_route3_704:guten"/>
+   </properties>
+  </object>
+  <object id="16361" name="Grammar adjektiv wrong" type="event" x="448" y="576" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_adjektiv_wrong"/>
+    <property name="act2" value="set_variable gram_route3_704:done"/>
+    <property name="cond1" value="is variable_set gram_route3_704:guter"/>
+   </properties>
+  </object>
+  <object id="16362" name="Grammar route_miner2_adjektiv correct" type="event" x="592" y="208" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_route_miner2_adjektiv_correct"/>
+    <property name="act2" value="set_variable gram_more_route_miner2_adjektiv:done"/>
+    <property name="cond1" value="is variable_set gram_more_route_miner2_adjektiv:eine starke Bohrmaschine"/>
+   </properties>
+  </object>
+  <object id="16363" name="Grammar route_miner2_adjektiv wrong" type="event" x="592" y="208" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_route_miner2_adjektiv_wrong"/>
+    <property name="act2" value="set_variable gram_more_route_miner2_adjektiv:done"/>
+    <property name="cond1" value="is variable_set gram_more_route_miner2_adjektiv:eine starken Bohrmaschine"/>
+   </properties>
+  </object>
+  <object id="16364" name="Grammar route_miner3_relativ correct" type="event" x="560" y="192" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_route_miner3_relativ_correct"/>
+    <property name="act2" value="set_variable gram_more_route_miner3_relativ:done"/>
+    <property name="cond1" value="is variable_set gram_more_route_miner3_relativ:die"/>
+   </properties>
+  </object>
+  <object id="16365" name="Grammar route_miner3_relativ wrong" type="event" x="560" y="192" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_route_miner3_relativ_wrong"/>
+    <property name="act2" value="set_variable gram_more_route_miner3_relativ:done"/>
+    <property name="cond1" value="is variable_set gram_more_route_miner3_relativ:der"/>
+   </properties>
+  </object>
+  <object id="16366" name="Grammar route_boulder_wunsch correct" type="event" x="528" y="96" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_route_boulder_wunsch_correct"/>
+    <property name="act2" value="set_variable gram_more_route_boulder_wunsch:done"/>
+    <property name="cond1" value="is variable_set gram_more_route_boulder_wunsch:Wenn ich einen Hammer hätte"/>
+   </properties>
+  </object>
+  <object id="16367" name="Grammar route_boulder_wunsch wrong" type="event" x="528" y="96" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_route_boulder_wunsch_wrong"/>
+    <property name="act2" value="set_variable gram_more_route_boulder_wunsch:done"/>
+    <property name="cond1" value="is variable_set gram_more_route_boulder_wunsch:Wenn ich einen Hammer habe"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

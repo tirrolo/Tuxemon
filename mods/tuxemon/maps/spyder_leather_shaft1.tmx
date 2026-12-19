@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="git" orientation="orthogonal" renderorder="right-down" width="15" height="15" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="24">
+<map version="1.10" tiledversion="git" orientation="orthogonal" renderorder="right-down" width="15" height="15" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="55">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -68,6 +68,11 @@
   <object id="19" name="Guy5" type="event" x="64" y="208" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_leathershaft1_roxby1"/>
+    <property name="act2" value="set_variable gram_leather_shaft1_19:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_passiv_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_passiv_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_passiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice müssen gegossen werden:müssen gegossen:Weiter,gram_leather_shaft1_19"/>
     <property name="behav1" value="talk spyder_leathershaft1_roxby"/>
    </properties>
   </object>
@@ -95,7 +100,21 @@
     <property name="behav1" value="talk spyder_leathershaft1_surat"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="24" name="Grammar passiv correct" type="event" x="64" y="208" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_passiv_correct"/>
+    <property name="act2" value="set_variable gram_leather_shaft1_19:done"/>
+    <property name="cond1" value="is variable_set gram_leather_shaft1_19:müssen gegossen werden"/>
+   </properties>
+  </object>
+  <object id="25" name="Grammar passiv wrong" type="event" x="64" y="208" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_passiv_wrong"/>
+    <property name="act2" value="set_variable gram_leather_shaft1_19:done"/>
+    <property name="cond1" value="is variable_set gram_leather_shaft1_19:müssen gegossen"/>
+   </properties>
+  </object>
+</objectgroup>
  <objectgroup color="#ff0000" id="6" name="Collisions">
   <object id="5" type="collision" x="0" y="32" width="240" height="16"/>
   <object id="6" type="collision" x="160" y="48" width="16" height="144"/>

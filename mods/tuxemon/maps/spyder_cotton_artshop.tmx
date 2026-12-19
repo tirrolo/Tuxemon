@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="22" height="11" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="51">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="22" height="11" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="59">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -61,6 +61,11 @@
   <object id="18" name="Florist Talk" type="event" x="0" y="48" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cottonart_florist"/>
+    <property name="act2" value="set_variable gram_cotton_artshop_18:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_adjektiv_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_adjektiv_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_adjektiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice guten:guter:Weiter,gram_cotton_artshop_18"/>
     <property name="behav1" value="talk spyder_cottonartshop_luvinia"/>
    </properties>
   </object>
@@ -74,12 +79,22 @@
   <object id="22" name="Granny Talk" type="event" x="256" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cottonart_granny"/>
+    <property name="act2" value="set_variable gram_more_art_granny_wunsch:pending"/>
+    <property name="act3" value="translated_dialog gram_more_art_granny_wunsch_rule"/>
+    <property name="act4" value="translated_dialog gram_more_art_granny_wunsch_example"/>
+    <property name="act5" value="translated_dialog gram_more_art_granny_wunsch_prompt"/>
+    <property name="act6" value="translated_dialog_choice Ich wäre gern wieder jung:Ich bin wieder jung:Weiter,gram_more_art_granny_wunsch"/>
     <property name="behav1" value="talk spyder_cottonartshop_philis"/>
    </properties>
   </object>
   <object id="23" name="Goth Talk" type="event" x="288" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cottonart_goth"/>
+    <property name="act2" value="set_variable gram_more_art_goth_umzu:pending"/>
+    <property name="act3" value="translated_dialog gram_more_art_goth_umzu_rule"/>
+    <property name="act4" value="translated_dialog gram_more_art_goth_umzu_example"/>
+    <property name="act5" value="translated_dialog gram_more_art_goth_umzu_prompt"/>
+    <property name="act6" value="translated_dialog_choice um die Bilder zu sehen:damit die Bilder zu sehen:Weiter,gram_more_art_goth_umzu"/>
     <property name="behav1" value="talk spyder_cottonartshop_phoenix"/>
    </properties>
   </object>
@@ -116,6 +131,11 @@
   <object id="28" name="Shopkeeper Talk" type="event" x="64" y="112" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cottonart_shopkeeper"/>
+    <property name="act2" value="set_variable gram_more_art_shop_stattzu:pending"/>
+    <property name="act3" value="translated_dialog gram_more_art_shop_stattzu_rule"/>
+    <property name="act4" value="translated_dialog gram_more_art_shop_stattzu_example"/>
+    <property name="act5" value="translated_dialog gram_more_art_shop_stattzu_prompt"/>
+    <property name="act6" value="translated_dialog_choice statt sie auszustellen:statt sie ausstellen:Weiter,gram_more_art_shop_stattzu"/>
     <property name="behav1" value="talk spyder_cottonartshop_carter"/>
    </properties>
   </object>
@@ -330,5 +350,61 @@
     <property name="cond3" value="is has_item player,p_starry_night"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="51" name="Grammar adjektiv correct" type="event" x="0" y="48" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_adjektiv_correct"/>
+    <property name="act2" value="set_variable gram_cotton_artshop_18:done"/>
+    <property name="cond1" value="is variable_set gram_cotton_artshop_18:guten"/>
+   </properties>
+  </object>
+  <object id="52" name="Grammar adjektiv wrong" type="event" x="0" y="48" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_adjektiv_wrong"/>
+    <property name="act2" value="set_variable gram_cotton_artshop_18:done"/>
+    <property name="cond1" value="is variable_set gram_cotton_artshop_18:guter"/>
+   </properties>
+  </object>
+  <object id="53" name="Grammar art_granny_wunsch correct" type="event" x="256" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_art_granny_wunsch_correct"/>
+    <property name="act2" value="set_variable gram_more_art_granny_wunsch:done"/>
+    <property name="cond1" value="is variable_set gram_more_art_granny_wunsch:Ich wäre gern wieder jung"/>
+   </properties>
+  </object>
+  <object id="54" name="Grammar art_granny_wunsch wrong" type="event" x="256" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_art_granny_wunsch_wrong"/>
+    <property name="act2" value="set_variable gram_more_art_granny_wunsch:done"/>
+    <property name="cond1" value="is variable_set gram_more_art_granny_wunsch:Ich bin wieder jung"/>
+   </properties>
+  </object>
+  <object id="55" name="Grammar art_goth_umzu correct" type="event" x="288" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_art_goth_umzu_correct"/>
+    <property name="act2" value="set_variable gram_more_art_goth_umzu:done"/>
+    <property name="cond1" value="is variable_set gram_more_art_goth_umzu:um die Bilder zu sehen"/>
+   </properties>
+  </object>
+  <object id="56" name="Grammar art_goth_umzu wrong" type="event" x="288" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_art_goth_umzu_wrong"/>
+    <property name="act2" value="set_variable gram_more_art_goth_umzu:done"/>
+    <property name="cond1" value="is variable_set gram_more_art_goth_umzu:damit die Bilder zu sehen"/>
+   </properties>
+  </object>
+  <object id="57" name="Grammar art_shop_stattzu correct" type="event" x="64" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_art_shop_stattzu_correct"/>
+    <property name="act2" value="set_variable gram_more_art_shop_stattzu:done"/>
+    <property name="cond1" value="is variable_set gram_more_art_shop_stattzu:statt sie auszustellen"/>
+   </properties>
+  </object>
+  <object id="58" name="Grammar art_shop_stattzu wrong" type="event" x="64" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_art_shop_stattzu_wrong"/>
+    <property name="act2" value="set_variable gram_more_art_shop_stattzu:done"/>
+    <property name="cond1" value="is variable_set gram_more_art_shop_stattzu:statt sie ausstellen"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

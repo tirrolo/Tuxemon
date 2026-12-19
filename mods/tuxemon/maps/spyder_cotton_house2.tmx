@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="git" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="10" height="8" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="74">
+<map version="1.10" tiledversion="git" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="10" height="8" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="80">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -50,6 +50,11 @@
   <object id="65" name="Talk Picnicker" type="event" x="80" y="32" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cottonhouse2_magician"/>
+    <property name="act2" value="set_variable gram_cotton_house2_65:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_waehrend_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_waehrend_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_waehrend_prompt"/>
+    <property name="act6" value="translated_dialog_choice Während ich trainiere:Während trainiere ich:Weiter,gram_cotton_house2_65"/>
     <property name="behav1" value="talk spyder_cottonhouse2_neva"/>
    </properties>
   </object>
@@ -63,6 +68,11 @@
   <object id="67" name="Talk Catgirl" type="event" x="0" y="80" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cottonhouse2_catgirl"/>
+    <property name="act2" value="set_variable gram_more_catgirl_auf:pending"/>
+    <property name="act3" value="translated_dialog gram_more_catgirl_auf_rule"/>
+    <property name="act4" value="translated_dialog gram_more_catgirl_auf_example"/>
+    <property name="act5" value="translated_dialog gram_more_catgirl_auf_prompt"/>
+    <property name="act6" value="translated_dialog_choice auf neue Rekorde:an neue Rekorde:Weiter,gram_more_catgirl_auf"/>
     <property name="behav1" value="talk spyder_cottonhouse2_sidney"/>
    </properties>
   </object>
@@ -76,6 +86,11 @@
   <object id="69" name="Talk Shopkeeper" type="event" x="128" y="80" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_cottonhouse2_shopkeeper"/>
+    <property name="act2" value="set_variable gram_more_house_shop_relativ:pending"/>
+    <property name="act3" value="translated_dialog gram_more_house_shop_relativ_rule"/>
+    <property name="act4" value="translated_dialog gram_more_house_shop_relativ_example"/>
+    <property name="act5" value="translated_dialog gram_more_house_shop_relativ_prompt"/>
+    <property name="act6" value="translated_dialog_choice die:denen:Weiter,gram_more_house_shop_relativ"/>
     <property name="behav1" value="talk spyder_cottonhouse2_davis"/>
    </properties>
   </object>
@@ -95,5 +110,47 @@
     <property name="cond2" value="is char_facing player,up"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="74" name="Grammar waehrend correct" type="event" x="80" y="32" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_waehrend_correct"/>
+    <property name="act2" value="set_variable gram_cotton_house2_65:done"/>
+    <property name="cond1" value="is variable_set gram_cotton_house2_65:Während ich trainiere"/>
+   </properties>
+  </object>
+  <object id="75" name="Grammar waehrend wrong" type="event" x="80" y="32" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_waehrend_wrong"/>
+    <property name="act2" value="set_variable gram_cotton_house2_65:done"/>
+    <property name="cond1" value="is variable_set gram_cotton_house2_65:Während trainiere ich"/>
+   </properties>
+  </object>
+  <object id="76" name="Grammar catgirl_auf correct" type="event" x="0" y="80" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_catgirl_auf_correct"/>
+    <property name="act2" value="set_variable gram_more_catgirl_auf:done"/>
+    <property name="cond1" value="is variable_set gram_more_catgirl_auf:auf neue Rekorde"/>
+   </properties>
+  </object>
+  <object id="77" name="Grammar catgirl_auf wrong" type="event" x="0" y="80" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_catgirl_auf_wrong"/>
+    <property name="act2" value="set_variable gram_more_catgirl_auf:done"/>
+    <property name="cond1" value="is variable_set gram_more_catgirl_auf:an neue Rekorde"/>
+   </properties>
+  </object>
+  <object id="78" name="Grammar house_shop_relativ correct" type="event" x="128" y="80" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_house_shop_relativ_correct"/>
+    <property name="act2" value="set_variable gram_more_house_shop_relativ:done"/>
+    <property name="cond1" value="is variable_set gram_more_house_shop_relativ:die"/>
+   </properties>
+  </object>
+  <object id="79" name="Grammar house_shop_relativ wrong" type="event" x="128" y="80" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_more_house_shop_relativ_wrong"/>
+    <property name="act2" value="set_variable gram_more_house_shop_relativ:done"/>
+    <property name="cond1" value="is variable_set gram_more_house_shop_relativ:denen"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>

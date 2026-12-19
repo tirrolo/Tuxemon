@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="git" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="10" height="8" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="27">
+<map version="1.10" tiledversion="git" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="10" height="8" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="55">
  <properties>
   <property name="edges" value="clamped"/>
   <property name="inside" type="bool" value="true"/>
@@ -122,6 +122,11 @@
   <object id="25" name="Talk Catgirl - No Fossil" type="event" x="144" y="16" width="16" height="16">
    <properties>
     <property name="act1" value="translated_dialog spyder_candy_catgirl1"/>
+    <property name="act2" value="set_variable gram_candy_house3_25:pending"/>
+    <property name="act3" value="translated_dialog gram_spyder_konjunktiv_rule"/>
+    <property name="act4" value="translated_dialog gram_spyder_konjunktiv_example"/>
+    <property name="act5" value="translated_dialog gram_spyder_konjunktiv_prompt"/>
+    <property name="act6" value="translated_dialog_choice Ich würde gern bleiben:Ich werde gern bleiben:Weiter,gram_candy_house3_25"/>
     <property name="behav1" value="talk spyder_candyhouse3_joanie"/>
     <property name="cond1" value="is variable_set catgirl_candy_hastraded:yes"/>
    </properties>
@@ -149,5 +154,19 @@
     <property name="cond3" value="is variable_set luckgiveegg:9"/>
    </properties>
   </object>
- </objectgroup>
+   <object id="27" name="Grammar konjunktiv correct" type="event" x="144" y="16" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_konjunktiv_correct"/>
+    <property name="act2" value="set_variable gram_candy_house3_25:done"/>
+    <property name="cond1" value="is variable_set gram_candy_house3_25:Ich würde gern bleiben"/>
+   </properties>
+  </object>
+  <object id="28" name="Grammar konjunktiv wrong" type="event" x="144" y="16" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_spyder_konjunktiv_wrong"/>
+    <property name="act2" value="set_variable gram_candy_house3_25:done"/>
+    <property name="cond1" value="is variable_set gram_candy_house3_25:Ich werde gern bleiben"/>
+   </properties>
+  </object>
+</objectgroup>
 </map>
