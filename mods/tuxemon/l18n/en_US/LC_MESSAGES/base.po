@@ -19871,3 +19871,607 @@ msgstr "Richtig: „Als ich jung war“ beschreibt diese abgeschlossene Phase in
 
 msgid "gram_more_inn_maniac_als_wrong"
 msgstr "Für diese vergangene Lebensphase sagt man „Als ich jung war“. „Wenn“ kann wiederholte Fälle meinen."
+
+# Repeatable German grammar training at the Paper Town homemaker.
+msgid "gram_hub_intro"
+msgstr "Noch mehr Training? Wähle ein Thema.\nBeim ersten richtigen Lösen jeder Aufgabe bekommst du 10 Münzen.\nEine falsche Antwort kostet 5 Münzen, solange du genug hast.\n„Weiter“ beendet das Training. Du kannst jederzeit wiederkommen."
+
+msgid "gram_hub_ging_rule"
+msgstr "Im Präteritum ändern viele starke Verben den Stammvokal. „Gehen“ wird zu „ging“."
+
+msgid "gram_hub_ging_example"
+msgstr "Gestern ging ich zum Hafen; heute gehe ich wieder dorthin."
+
+msgid "gram_hub_ging_prompt"
+msgstr "Ergänze die Erzählung: „Gestern ___ ich zum Hafen.“"
+
+msgid "gram_hub_ging_correct"
+msgstr "„Ging“ ist das Präteritum von „gehen“; die Form hat kein -te."
+
+msgid "gram_hub_ging_wrong"
+msgstr "„Gehte“ gibt es nicht. Im Präteritum heißt es: „Gestern ging ich zum Hafen.“"
+
+msgid "gram_hub_gegessen_rule"
+msgstr "Das Perfekt von „essen“ lautet „hat gegessen“. „Gesessen“ gehört zu „sitzen“."
+
+msgid "gram_hub_gegessen_example"
+msgstr "Die Trainerin hat vor dem Kampf gegessen. Danach hat sie im Park gesessen."
+
+msgid "gram_hub_gegessen_prompt"
+msgstr "Welche Perfektform von „essen“ passt zu „eine Suppe“?"
+
+msgid "gram_hub_gegessen_correct"
+msgstr "„Hat gegessen“ beschreibt eine Mahlzeit. „Gesessen“ bedeutet: Sie saß irgendwo."
+
+msgid "gram_hub_gegessen_wrong"
+msgstr "„Hat gesessen“ gehört zu „sitzen“. Mit „eine Suppe“ heißt es „hat gegessen“."
+
+msgid "gram_hub_gelaufen_rule"
+msgstr "Bei einer Bewegung mit Ortswechsel bildet „laufen“ das Perfekt mit „sein“. Das Partizip heißt „gelaufen“."
+
+msgid "gram_hub_gelaufen_example"
+msgstr "Wir sind vom Park bis zum Hafen gelaufen."
+
+msgid "gram_hub_gelaufen_prompt"
+msgstr "Ergänze: „Wir ___ zum Hafen.“"
+
+msgid "gram_hub_gelaufen_correct"
+msgstr "„Sind gelaufen“ verbindet das Bewegungsverb mit „sein“."
+
+msgid "gram_hub_gelaufen_wrong"
+msgstr "Hier ist ein Ortswechsel gemeint. Deshalb: „Wir sind zum Hafen gelaufen.“"
+
+msgid "gram_hub_angefangen_rule"
+msgstr "Trennbare Verben setzen „ge“ im Partizip zwischen Vorsilbe und Stamm: anfangen wird zu angefangen."
+
+msgid "gram_hub_angefangen_example"
+msgstr "Der Kampf hat um acht angefangen."
+
+msgid "gram_hub_angefangen_prompt"
+msgstr "Ergänze: „Der Kampf ___ um acht.“"
+
+msgid "gram_hub_angefangen_correct"
+msgstr "„Angefangen“ ist das starke Partizip; „an-“ steht vor „ge-“."
+
+msgid "gram_hub_angefangen_wrong"
+msgstr "„Angefangt“ ist keine Form. Richtig ist „hat angefangen“."
+
+msgid "gram_hub_brachte_rule"
+msgstr "„Bringen“ hat ein gemischtes Präteritum: Stammwechsel und -te. Es heißt „brachte“."
+
+msgid "gram_hub_brachte_example"
+msgstr "Der Kapitän brachte die Karte zur Trainerin."
+
+msgid "gram_hub_brachte_prompt"
+msgstr "Ergänze: „Der Kapitän ___ die Karte.“"
+
+msgid "gram_hub_brachte_correct"
+msgstr "„Brachte“ kombiniert den veränderten Stamm mit -te."
+
+msgid "gram_hub_brachte_wrong"
+msgstr "„Bringte“ ist falsch. Im Präteritum heißt es „brachte“."
+
+msgid "gram_hub_kaeme_rule"
+msgstr "Für irreale Wünsche verwendet man Konjunktiv II. „Kommen“ hat die Form „käme“."
+
+msgid "gram_hub_kaeme_example"
+msgstr "Wenn ich mehr Zeit hätte, käme ich zum Training."
+
+msgid "gram_hub_kaeme_prompt"
+msgstr "Ergänze den irrealen Satz: „Wenn ich Zeit hätte, ___ ich mit.“"
+
+msgid "gram_hub_kaeme_correct"
+msgstr "„Käme“ zeigt eine gedachte Möglichkeit; „kam“ erzählt ein reales Ereignis."
+
+msgid "gram_hub_kaeme_wrong"
+msgstr "„Kam“ ist Präteritum. Der irreale Bedingungssatz verlangt hier „käme“."
+
+msgid "gram_hub_plusquam_rule"
+msgstr "Das Plusquamperfekt zeigt, was vor einem anderen Ereignis in der Vergangenheit geschah:\nhatte/war + Partizip II."
+
+msgid "gram_hub_plusquam_example"
+msgstr "Nachdem ich gelernt hatte, ging ich zum Kampf."
+
+msgid "gram_hub_plusquam_prompt"
+msgstr "Ergänze: „Nachdem ich die Regeln ___, gewann ich.“"
+
+msgid "gram_hub_plusquam_correct"
+msgstr "„Gelernt hatte“ liegt zeitlich vor „gewann“; das ist Plusquamperfekt."
+
+msgid "gram_hub_plusquam_wrong"
+msgstr "„Gelernt war“ hat das falsche Hilfsverb. „Lernen“ bildet das Plusquamperfekt mit „hatte“: „gelernt hatte“."
+
+msgid "gram_hub_ersatz_rule"
+msgstr "Im Perfekt mit Modalverb und weiterem Infinitiv steht oft der Ersatzinfinitiv:\nhat + Infinitiv + Modalinfinitiv."
+
+msgid "gram_hub_ersatz_example"
+msgstr "Sie hat vor dem Kampf trainieren müssen."
+
+msgid "gram_hub_ersatz_prompt"
+msgstr "Ergänze: „Sie ___ gestern länger.“"
+
+msgid "gram_hub_ersatz_correct"
+msgstr "„Hat trainieren müssen“ hat zwei Infinitive nach „hat“."
+
+msgid "gram_hub_ersatz_wrong"
+msgstr "„Trainiert“ passt hier nicht. Mit Modalverb: „Sie hat trainieren müssen“."
+
+msgid "gram_hub_verbmix_rule"
+msgstr "Starke Verben haben eigene Stammformen.\n„Einschlafen“ heißt im Präteritum „schlief ein“; „aufstehen“ bildet das Perfekt mit „sein“."
+
+msgid "gram_hub_verbmix_example"
+msgstr "Gestern schlief ich spät ein; heute bin ich früh aufgestanden."
+
+msgid "gram_hub_verbmix_prompt"
+msgstr "Wähle die korrekte Erzählung.\nA: Gestern schlief ich spät ein und bin heute früh aufgestanden.\nB: Gestern schlafte ich spät ein und habe heute früh aufgestanden."
+
+msgid "gram_hub_verbmix_correct"
+msgstr "A kombiniert „schlief ein“ mit „bin aufgestanden“. Beide Formen sind korrekt."
+
+msgid "gram_hub_verbmix_wrong"
+msgstr "„Schlafte“ ist falsch; außerdem bildet „aufstehen“ das Perfekt mit „sein“."
+
+msgid "gram_hub_irreal_past_rule"
+msgstr "Für irreale Bedingungen in der Vergangenheit steht Konjunktiv II der Vergangenheit: hätte/wäre + Partizip II.\nBewegung mit Ortswechsel verwendet „wäre“."
+
+msgid "gram_hub_irreal_past_example"
+msgstr "Wenn ich früher losgegangen wäre, hätte ich den Kapitän getroffen."
+
+msgid "gram_hub_irreal_past_prompt"
+msgstr "Wähle den korrekten irrealen Satz.\nA: Wenn ich es gewusst hätte, wäre ich früher gekommen.\nB: Wenn ich es gewusst hätte, hätte ich früher gekommen."
+
+msgid "gram_hub_irreal_past_correct"
+msgstr "A verwendet „hätte gewusst“ und für „kommen“ „wäre gekommen“."
+
+msgid "gram_hub_irreal_past_wrong"
+msgstr "Bei „kommen“ mit Ortswechsel heißt es „wäre gekommen“, nicht „hätte gekommen“."
+
+msgid "gram_hub_akk_adj_rule"
+msgstr "Nach „den“ zeigt das Adjektiv im maskulinen Akkusativ -en."
+
+msgid "gram_hub_akk_adj_example"
+msgstr "Ich sehe den alten Trainer am Hafen."
+
+msgid "gram_hub_akk_adj_prompt"
+msgstr "Ergänze: „Ich sehe den ___ Trainer.“"
+
+msgid "gram_hub_akk_adj_correct"
+msgstr "„Den alten Trainer“ steht im maskulinen Akkusativ."
+
+msgid "gram_hub_akk_adj_wrong"
+msgstr "Nach „den“ braucht das Adjektiv -en: „den alten Trainer“."
+
+msgid "gram_hub_ohne_artikel_rule"
+msgstr "Ohne Artikel trägt das Adjektiv die Kasusendung. Im maskulinen Nominativ heißt es -er."
+
+msgid "gram_hub_ohne_artikel_example"
+msgstr "Frischer Kaffee macht den Kapitän wach."
+
+msgid "gram_hub_ohne_artikel_prompt"
+msgstr "Ergänze: „___ Kaffee steht auf dem Tisch.“"
+
+msgid "gram_hub_ohne_artikel_correct"
+msgstr "Ohne Artikel zeigt -er den maskulinen Nominativ an."
+
+msgid "gram_hub_ohne_artikel_wrong"
+msgstr "„Frischen“ wäre hier nicht Nominativ. Richtig: „Frischer Kaffee“."
+
+msgid "gram_hub_dat_adj_rule"
+msgstr "Nach „dem“ erhält das attributive Adjektiv im Dativ Singular -en."
+
+msgid "gram_hub_dat_adj_example"
+msgstr "Ich helfe dem netten Trainer."
+
+msgid "gram_hub_dat_adj_prompt"
+msgstr "Ergänze: „Ich helfe dem ___ Trainer.“"
+
+msgid "gram_hub_dat_adj_correct"
+msgstr "„Helfen“ verlangt den Dativ: „dem netten Trainer“."
+
+msgid "gram_hub_dat_adj_wrong"
+msgstr "Nach „dem“ steht -en: „dem netten Trainer“."
+
+msgid "gram_hub_dessen_rule"
+msgstr "Das Relativpronomen „dessen“ bezeichnet einen Besitzer im Maskulinum oder Neutrum;\n„deren“ gehört zu Femininum oder Plural."
+
+msgid "gram_hub_dessen_example"
+msgstr "Der Trainer, dessen Tuxemon schläft, wartet."
+
+msgid "gram_hub_dessen_prompt"
+msgstr "Ergänze: „Der Trainer, ___ Tuxemon schläft, wartet.“"
+
+msgid "gram_hub_dessen_correct"
+msgstr "„Dessen“ bezieht sich auf den maskulinen „Trainer“."
+
+msgid "gram_hub_dessen_wrong"
+msgstr "„Deren“ bezieht sich nicht auf den maskulinen „Trainer“. Hier: „dessen“."
+
+msgid "gram_hub_rel_dat_rule"
+msgstr "Der Kasus des Relativpronomens richtet sich nach seiner Rolle im Relativsatz. „Helfen“ verlangt Dativ."
+
+msgid "gram_hub_rel_dat_example"
+msgstr "Die Trainerin, der ich helfe, lächelt."
+
+msgid "gram_hub_rel_dat_prompt"
+msgstr "Ergänze: „Die Trainerin, ___ ich helfe, lächelt.“"
+
+msgid "gram_hub_rel_dat_correct"
+msgstr "„Der“ ist hier Dativ Femininum, weil „ich helfe“ den Dativ verlangt."
+
+msgid "gram_hub_rel_dat_wrong"
+msgstr "„Die“ wäre Nominativ oder Akkusativ. Nach „helfen“ steht hier „der“."
+
+msgid "gram_hub_genitiv_rule"
+msgstr "„Wegen“ steht in der Standardsprache meist mit Genitiv. Das maskuline Adjektiv nach „des“ endet auf -en."
+
+msgid "gram_hub_genitiv_example"
+msgstr "Wegen des starken Regens bleiben wir zu Hause."
+
+msgid "gram_hub_genitiv_prompt"
+msgstr "Ergänze: „Wegen des ___ Regens bleiben wir hier.“"
+
+msgid "gram_hub_genitiv_correct"
+msgstr "„Des starken Regens“ ist Genitiv; nach „des“ folgt -en."
+
+msgid "gram_hub_genitiv_wrong"
+msgstr "„Starkem“ wäre Dativ. Hier steht „wegen des starken Regens“."
+
+msgid "gram_hub_n_dekl_rule"
+msgstr "Viele maskuline Personenwörter wie „Kollege“ bekommen außer im Nominativ Singular ein -n oder -en."
+
+msgid "gram_hub_n_dekl_example"
+msgstr "Ich treffe einen Kollegen im Park."
+
+msgid "gram_hub_n_dekl_prompt"
+msgstr "Ergänze: „Ich treffe einen ___“."
+
+msgid "gram_hub_n_dekl_correct"
+msgstr "„Einen Kollegen“ ist Akkusativ Singular der n-Deklination."
+
+msgid "gram_hub_n_dekl_wrong"
+msgstr "„Einen Kollege“ fehlt -n. Richtig: „einen Kollegen“."
+
+msgid "gram_hub_worauf_rule"
+msgstr "Bei Fragen nach Sachen verbindet man „wo(r)-“ mit der festen Präposition des Verbs. „Warten“ steht mit „auf“."
+
+msgid "gram_hub_worauf_example"
+msgstr "Worauf wartest du? Ich warte auf die Nachricht."
+
+msgid "gram_hub_worauf_prompt"
+msgstr "Frage nach einer Sache: „___ wartest du?“"
+
+msgid "gram_hub_worauf_correct"
+msgstr "„Worauf“ übernimmt die Präposition von „auf etwas warten“."
+
+msgid "gram_hub_worauf_wrong"
+msgstr "„Woran“ gehört zu „an“. Das Verb heißt „auf etwas warten“: „Worauf?“"
+
+msgid "gram_hub_rel_prep_rule"
+msgstr "In einem Relativsatz bestimmt die Präposition den Kasus des Relativpronomens. „Mit“ verlangt Dativ: mit dem."
+
+msgid "gram_hub_rel_prep_example"
+msgstr "Der Kollege, mit dem ich sprach, wartet am Hafen."
+
+msgid "gram_hub_rel_prep_prompt"
+msgstr "Wähle den korrekten Relativsatz.\nA: Der Kollege, mit den ich sprach, wartet.\nB: Der Kollege, mit dem ich sprach, wartet."
+
+msgid "gram_hub_rel_prep_correct"
+msgstr "B verwendet „mit dem“: Dativ Singular Maskulinum."
+
+msgid "gram_hub_rel_prep_wrong"
+msgstr "„Mit den“ passt hier nicht zum einzelnen Kollegen. „Mit“ verlangt „dem“."
+
+msgid "gram_hub_mixed_adj_rule"
+msgstr "Nach „einem“ im maskulinen Dativ und nach „einen“ im maskulinen Akkusativ endet das Adjektiv jeweils auf -en."
+
+msgid "gram_hub_mixed_adj_example"
+msgstr "Mit einem alten Freund suche ich einen neuen Weg."
+
+msgid "gram_hub_mixed_adj_prompt"
+msgstr "Wähle den Satz mit beiden richtigen Endungen.\nA: Mit einem altem Freund suche ich einen neuen Weg.\nB: Mit einem alten Freund suche ich einen neuen Weg."
+
+msgid "gram_hub_mixed_adj_correct"
+msgstr "B hat zweimal -en: „einem alten Freund“ und „einen neuen Weg“."
+
+msgid "gram_hub_mixed_adj_wrong"
+msgstr "Nach „einem“ braucht „alt“ die Endung -en: „mit einem alten Freund“."
+
+msgid "gram_hub_vorgang_rule"
+msgstr "Das Vorgangspassiv beschreibt eine Handlung: werden + Partizip II. Mit „gerade“ läuft die Handlung jetzt."
+
+msgid "gram_hub_vorgang_example"
+msgstr "Das Boot wird gerade repariert."
+
+msgid "gram_hub_vorgang_prompt"
+msgstr "Ergänze die laufende Handlung: „Das Boot ___ gerade.“"
+
+msgid "gram_hub_vorgang_correct"
+msgstr "„Wird repariert“ beschreibt den laufenden Reparaturvorgang."
+
+msgid "gram_hub_vorgang_wrong"
+msgstr "„Ist repariert“ beschreibt den Zustand danach. Jetzt wird es repariert."
+
+msgid "gram_hub_praeteritum_rule"
+msgstr "Im Präteritum des Vorgangspassivs steht „wurde“ + Partizip II."
+
+msgid "gram_hub_praeteritum_example"
+msgstr "Gestern wurde die Brücke gesperrt."
+
+msgid "gram_hub_praeteritum_prompt"
+msgstr "Ergänze im Präteritum: „Gestern ___ die Brücke.“"
+
+msgid "gram_hub_praeteritum_correct"
+msgstr "„Wurde gesperrt“ ist Präteritum des Vorgangspassivs."
+
+msgid "gram_hub_praeteritum_wrong"
+msgstr "„Wird gesperrt“ ist Präsens. Für „gestern“ im Präteritum: „wurde gesperrt“."
+
+msgid "gram_hub_perfekt_rule"
+msgstr "Im Perfekt des Vorgangspassivs steht eine Form von „sein“ + Partizip II + „worden“."
+
+msgid "gram_hub_perfekt_example"
+msgstr "Das Boot ist gestern repariert worden."
+
+msgid "gram_hub_perfekt_prompt"
+msgstr "Ergänze im Perfekt des Vorgangspassivs: „Das Boot ___ gestern.“"
+
+msgid "gram_hub_perfekt_correct"
+msgstr "„Ist repariert worden“ benennt den abgeschlossenen Vorgang."
+
+msgid "gram_hub_perfekt_wrong"
+msgstr "„Ist repariert“ beschreibt nur den Zustand. Das Perfekt des Vorgangspassivs braucht „worden“."
+
+msgid "gram_hub_modal_rule"
+msgstr "Mit Modalverb lautet das Vorgangspassiv: Modalverb + Partizip II + „werden“."
+
+msgid "gram_hub_modal_example"
+msgstr "Die Karten müssen geprüft werden."
+
+msgid "gram_hub_modal_prompt"
+msgstr "Ergänze: „Die Karten ___ vor der Reise.“"
+
+msgid "gram_hub_modal_correct"
+msgstr "„Müssen geprüft werden“ ist Modalverb plus Passivinfinitiv."
+
+msgid "gram_hub_modal_wrong"
+msgstr "Nach „müssen“ fehlt „werden“: „Die Karten müssen geprüft werden“."
+
+msgid "gram_hub_zustand_rule"
+msgstr "Das Zustandspassiv zeigt das Ergebnis: „sein“ + Partizip II."
+
+msgid "gram_hub_zustand_example"
+msgstr "Die Tür ist seit gestern geschlossen."
+
+msgid "gram_hub_zustand_prompt"
+msgstr "Ergänze den Zustand: „Die Tür ___ seit gestern.“"
+
+msgid "gram_hub_zustand_correct"
+msgstr "„Ist geschlossen“ bezeichnet einen seit gestern bestehenden Zustand."
+
+msgid "gram_hub_zustand_wrong"
+msgstr "„Wurde geschlossen“ nennt den Schließvorgang. Für den Zustand: „ist geschlossen“. "
+
+msgid "gram_hub_nebensatz_rule"
+msgstr "Im passiven Nebensatz steht die finite Form von „werden“ am Ende."
+
+msgid "gram_hub_nebensatz_example"
+msgstr "Ich sehe, dass das Boot repariert wird."
+
+msgid "gram_hub_nebensatz_prompt"
+msgstr "Ergänze: „Ich sehe, dass das Boot ___.“"
+
+msgid "gram_hub_nebensatz_correct"
+msgstr "Im Nebensatz steht „wird“ hinter dem Partizip."
+
+msgid "gram_hub_nebensatz_wrong"
+msgstr "„Wird repariert“ ist Hauptsatzstellung. Nach „dass“: „repariert wird“. "
+
+msgid "gram_hub_nominal_rule"
+msgstr "Eine Handlung kann als Nomen ausgedrückt werden. Nach „wegen“ steht hier Genitiv: „wegen der Reparatur“."
+
+msgid "gram_hub_nominal_example"
+msgstr "Wegen der Reparatur des Boots warten wir."
+
+msgid "gram_hub_nominal_prompt"
+msgstr "Ergänze die nominale Form: „___ warten wir.“"
+
+msgid "gram_hub_nominal_correct"
+msgstr "„Wegen der Reparatur“ ist eine nominale Genitivgruppe."
+
+msgid "gram_hub_nominal_wrong"
+msgstr "„Wegen die Reparatur“ hat den falschen Artikel. Hier: „wegen der Reparatur“. "
+
+msgid "gram_hub_partizip_rule"
+msgstr "Partizip I beschreibt eine gleichzeitig laufende Handlung und endet vor dem Nomen wie ein Adjektiv."
+
+msgid "gram_hub_partizip_example"
+msgstr "Der wartende Trainer liest die Karte."
+
+msgid "gram_hub_partizip_prompt"
+msgstr "Ergänze: „Der ___ Trainer liest die Karte.“"
+
+msgid "gram_hub_partizip_correct"
+msgstr "„Wartende“ beschreibt den Trainer, der gerade wartet."
+
+msgid "gram_hub_partizip_wrong"
+msgstr "„Gewartete“ drückt das hier nicht aus. Gesucht ist Partizip I: „wartende“. "
+
+msgid "gram_hub_trans_perf_rule"
+msgstr "Beim Wechsel von Aktiv zu Vorgangspassiv wird das Akkusativobjekt zum Subjekt.\nPerfekt: eine Form von „sein“ + Partizip II + „worden“."
+
+msgid "gram_hub_trans_perf_example"
+msgstr "Der Kapitän hat die Karte gefunden. Im Passiv: Die Karte ist vom Kapitän gefunden worden."
+
+msgid "gram_hub_trans_perf_prompt"
+msgstr "Wähle das passende Passiv im Perfekt.\nAktiv: Der Kapitän hat die Karte gefunden.\nA: Die Karte ist vom Kapitän gefunden worden.\nB: Die Karte hat vom Kapitän gefunden."
+
+msgid "gram_hub_trans_perf_correct"
+msgstr "A macht „die Karte“ zum Subjekt und verwendet „ist gefunden worden“."
+
+msgid "gram_hub_trans_perf_wrong"
+msgstr "B hat weder das Hilfsverb „sein“ noch „worden“. Richtig ist „ist gefunden worden“."
+
+msgid "gram_hub_trotz_nominal_rule"
+msgstr "„Obwohl“ kann durch „trotz“ mit Genitivgruppe ersetzt werden. Aus „es regnete“ wird „trotz des Regens“."
+
+msgid "gram_hub_trotz_nominal_example"
+msgstr "Obwohl es regnete, fuhr das Boot aus. Nominal: Trotz des Regens fuhr das Boot aus."
+
+msgid "gram_hub_trotz_nominal_prompt"
+msgstr "Wähle die korrekte nominale Umformung.\nAusgangssatz: Obwohl es regnete, fuhr das Boot aus.\nA: Trotz des Regens fuhr das Boot aus.\nB: Trotz der Regen fuhr das Boot aus."
+
+msgid "gram_hub_trotz_nominal_correct"
+msgstr "A ersetzt den Nebensatz durch „trotz des Regens“ im Genitiv."
+
+msgid "gram_hub_trotz_nominal_wrong"
+msgstr "„Der Regen“ ist maskulin; im Genitiv heißt es „des Regens“."
+
+msgid "gram_hub_obwohl_rule"
+msgstr "„Obwohl“ leitet einen Gegensatz ein; das konjugierte Verb steht am Ende des Nebensatzes."
+
+msgid "gram_hub_obwohl_example"
+msgstr "Obwohl es regnet, trainieren wir weiter."
+
+msgid "gram_hub_obwohl_prompt"
+msgstr "Wähle den richtigen Anfang: „___, gehe ich weiter.“"
+
+msgid "gram_hub_obwohl_correct"
+msgstr "Nach „obwohl“ steht „bin“ am Ende des Nebensatzes."
+
+msgid "gram_hub_obwohl_wrong"
+msgstr "„Obwohl ich bin müde“ hat Hauptsatzstellung. Richtig: „Obwohl ich müde bin“. "
+
+msgid "gram_hub_waehrend_rule"
+msgstr "„Während“ kann Gleichzeitigkeit ausdrücken. Im Nebensatz steht das finite Verb am Ende."
+
+msgid "gram_hub_waehrend_example"
+msgstr "Während ich lerne, schläft mein Tuxemon."
+
+msgid "gram_hub_waehrend_prompt"
+msgstr "Ergänze: „___, schläft mein Tuxemon.“"
+
+msgid "gram_hub_waehrend_correct"
+msgstr "„Lerne“ ist die finite Form und steht am Ende des Nebensatzes."
+
+msgid "gram_hub_waehrend_wrong"
+msgstr "„Lernen“ ist Infinitiv. Hier brauchst du „Während ich lerne“."
+
+msgid "gram_hub_als_rule"
+msgstr "Für ein einmaliges Ereignis in der Vergangenheit verwendet man „als“."
+
+msgid "gram_hub_als_example"
+msgstr "Als ich den Kapitän traf, zeigte er mir die Karte."
+
+msgid "gram_hub_als_prompt"
+msgstr "Ergänze das einmalige Ereignis: „___ ich ihn gestern traf, half er mir.“"
+
+msgid "gram_hub_als_correct"
+msgstr "„Als“ bezieht sich auf dieses eine Treffen gestern."
+
+msgid "gram_hub_als_wrong"
+msgstr "„Wenn“ passt zu Bedingungen oder Wiederholung. Für das einmalige Treffen: „als“."
+
+msgid "gram_hub_wenn_rule"
+msgstr "Für wiederholte Ereignisse verwendet man „wenn“, auch wenn sie in der Vergangenheit liegen."
+
+msgid "gram_hub_wenn_example"
+msgstr "Immer wenn der Kapitän kam, brachte er Nachrichten."
+
+msgid "gram_hub_wenn_prompt"
+msgstr "Ergänze: „Immer ___ er kam, brachte er Nachrichten.“"
+
+msgid "gram_hub_wenn_correct"
+msgstr "„Immer wenn“ zeigt eine wiederholte Handlung."
+
+msgid "gram_hub_wenn_wrong"
+msgstr "„Als“ passt hier nicht zu „immer“. Richtig ist „immer wenn“."
+
+msgid "gram_hub_bevor_rule"
+msgstr "„Bevor“ markiert das frühere Ereignis. Im Nebensatz steht die finite Verbform am Ende."
+
+msgid "gram_hub_bevor_example"
+msgstr "Bevor wir losfahren, prüfen wir die Karte."
+
+msgid "gram_hub_bevor_prompt"
+msgstr "Ergänze: „___, prüfen wir die Karte.“"
+
+msgid "gram_hub_bevor_correct"
+msgstr "„Losfahren“ steht am Ende des „bevor“-Satzes."
+
+msgid "gram_hub_bevor_wrong"
+msgstr "„Bevor fahren wir los“ hat Hauptsatzstellung. Richtig: „Bevor wir losfahren“."
+
+msgid "gram_hub_umzu_rule"
+msgstr "Bei gleichem Subjekt drückt „um ... zu“ einen Zweck aus. Vor dem Infinitiv steht „zu“."
+
+msgid "gram_hub_umzu_example"
+msgstr "Ich trainiere, um stärker zu werden."
+
+msgid "gram_hub_umzu_prompt"
+msgstr "Ergänze: „Ich trainiere, ___“."
+
+msgid "gram_hub_umzu_correct"
+msgstr "„Um ... zu“ verbindet zwei Handlungen derselben Person."
+
+msgid "gram_hub_umzu_wrong"
+msgstr "„Damit“ braucht einen finiten Nebensatz. Hier: „um stärker zu werden“."
+
+msgid "gram_hub_jedesto_rule"
+msgstr "Bei „je ... desto“ steht „je“ im Nebensatz und „desto“ im Hauptsatz.\nDas finite Verb des je-Satzes steht am Ende."
+
+msgid "gram_hub_jedesto_example"
+msgstr "Je mehr ich übe, desto sicherer spreche ich."
+
+msgid "gram_hub_jedesto_prompt"
+msgstr "Ergänze: „___, desto sicherer werde ich.“"
+
+msgid "gram_hub_jedesto_correct"
+msgstr "„Je mehr ich übe“ ist der erste Teil der Paarform."
+
+msgid "gram_hub_jedesto_wrong"
+msgstr "„Desto“ gehört zum Hauptsatz. Der erste Teil beginnt mit „je“."
+
+msgid "gram_hub_alsob_rule"
+msgstr "„Als ob“ beschreibt einen irrealen Vergleich; oft steht Konjunktiv II im Nebensatz."
+
+msgid "gram_hub_alsob_example"
+msgstr "Er spricht, als ob er alles wüsste."
+
+msgid "gram_hub_alsob_prompt"
+msgstr "Ergänze den irrealen Vergleich: „Er tut so, ___“."
+
+msgid "gram_hub_alsob_correct"
+msgstr "„Wüsste“ ist Konjunktiv II; das finite Verb steht am Ende."
+
+msgid "gram_hub_alsob_wrong"
+msgstr "„Als ob er weiß alles“ hat falsche Wortstellung. Hier: „als ob er alles wüsste“."
+
+msgid "gram_hub_nested_rule"
+msgstr "Auch in verschachtelten Nebensätzen steht die finite Verbform am Ende.\nDas Plusquamperfekt markiert das frühere Ereignis."
+
+msgid "gram_hub_nested_example"
+msgstr "Nachdem ich angekommen war, bemerkte ich, dass das Boot schon abgefahren war."
+
+msgid "gram_hub_nested_prompt"
+msgstr "Wähle die korrekte zeitliche Erzählung.\nA: Nachdem ich war angekommen, bemerkte ich, dass das Boot schon abgefahren war.\nB: Nachdem ich angekommen war, bemerkte ich, dass das Boot schon abgefahren war."
+
+msgid "gram_hub_nested_correct"
+msgstr "B setzt „war“ an das Ende des „nachdem“-Satzes; beide Vorzeiten stehen im Plusquamperfekt."
+
+msgid "gram_hub_nested_wrong"
+msgstr "Nach „nachdem“ steht „war“ am Ende: „Nachdem ich angekommen war“."
+
+msgid "gram_hub_paired_rule"
+msgstr "„Sowohl ... als auch“ verbindet zwei gleichrangige Elemente.\nFür eine Alternative verwendet man „entweder ... oder“."
+
+msgid "gram_hub_paired_example"
+msgstr "Sowohl der Kapitän als auch die Trainerin warten am Hafen."
+
+msgid "gram_hub_paired_prompt"
+msgstr "Wähle die korrekte doppelte Verbindung.\nA: Sowohl der Kapitän als auch die Trainerin warten.\nB: Sowohl der Kapitän oder die Trainerin warten."
+
+msgid "gram_hub_paired_correct"
+msgstr "A verbindet beide Personen mit dem festen Paar „sowohl ... als auch“."
+
+msgid "gram_hub_paired_wrong"
+msgstr "„Sowohl ... oder“ ist kein Paar. Verwende „sowohl ... als auch“."

@@ -113,10 +113,12 @@ def test_spyder_grammar_choices_have_feedback_and_skip():
             ]
             if not choices:
                 continue
-            exercise_count += 1
             options, variable = choices[0].removeprefix(
                 "translated_dialog_choice "
             ).rsplit(",", 1)
+            if variable.startswith("gram_hub_"):
+                continue  # The repeatable hub has its own branch checks.
+            exercise_count += 1
             correct, wrong, skip = options.split(":")
             assert skip == "Weiter"
             assert len({correct, wrong, skip}) == 3
@@ -137,9 +139,10 @@ def test_spyder_grammar_choices_have_feedback_and_skip():
                     if value.startswith("translated_dialog gram_"):
                         assert german.get(value.split(" ", 1)[1]), (path.name, value)
 
-            assert not any(
-                f"is variable_set {variable}:{skip}"
-                in event_properties(other).values()
-                for other in events
-            )
+            if variable != "gram_homemaker_adj":
+                assert not any(
+                    f"is variable_set {variable}:{skip}"
+                    in event_properties(other).values()
+                    for other in events
+                )
     assert exercise_count == 72

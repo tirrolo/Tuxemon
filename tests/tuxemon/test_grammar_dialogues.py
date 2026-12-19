@@ -65,7 +65,15 @@ def test_each_choice_has_exactly_one_feedback_branch_and_a_skip():
                 f"set_variable {variable}:done",
             ]
 
-        assert not any(
-            f"is variable_set {variable}:Weiter" in actions_and_conditions(event)[1]
-            for event in events
-        )
+        skip_events = [
+            event for event in events
+            if f"is variable_set {variable}:Weiter"
+            in actions_and_conditions(event)[1]
+        ]
+        if variable == "gram_homemaker_adj":
+            assert len(skip_events) == 1
+            assert actions_and_conditions(skip_events[0])[0] == [
+                "set_variable gram_homemaker_adj:done"
+            ]
+        else:
+            assert not skip_events
