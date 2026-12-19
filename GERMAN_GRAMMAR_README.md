@@ -30,8 +30,14 @@ python3 -m venv .venv
 
 Select **Deutsch (`de_DE`)** and **Spyder**. The current game config recompiles translations at launch (`recompile_translations: true`). If you have disabled that setting, enable it or rebuild the German catalog with `msgfmt --check -o "$HOME/.tuxemon/cache/l18n/de_DE/LC_MESSAGES/base.mo" mods/tuxemon/l18n/de_DE/LC_MESSAGES/base.po`. Keep `.venv`, caches, and save files outside commits.
 
+If a dialogue shows a key such as `gram_hub_intro`, quit the game and restart it after updating this checkout. The game reads compiled translations from a cache and keeps them in memory while running. This checkout now recompiles a changed `.po` file as soon as it is newer than its cached `.mo`, even when forced recompilation is disabled. To discard an older compiled German catalog without touching saves, run this from the `Tuxemon` directory before restarting:
+
+```sh
+.venv/bin/python -c 'from tuxemon.constants.paths import L18N_MO_FILES; (L18N_MO_FILES / "de_DE/LC_MESSAGES/base.mo").unlink(missing_ok=True)'
+```
+
 ## Checks and limits
 
-The German catalog compiles with `msgfmt --check`; all Spyder maps parse; coverage checks confirm German text, placeholders, page breaks, existing choice labels, unique object IDs, the original 72 answer branches, and the new 40 question chains with their reward, penalty and empty-wallet branches. The full English catalog has four pre-existing `msgfmt` errors; the added fallback entries are separate and do not change those entries. The newer exercise text is German in both catalogues so the practice remains in German even when the interface is set to English. No engine subsystem or save file was changed.
+The German catalog compiles with `msgfmt --check`; all Spyder maps parse; coverage checks confirm German text, placeholders, page breaks, existing choice labels, unique object IDs, the original 72 answer branches, and the new 40 question chains with their reward, penalty and empty-wallet branches. A compiled-catalog check confirms that all 201 `gram_hub_` dialogue keys resolve to text, and a cache regression check covers a `.po` updated only seconds after its `.mo`. The full English catalog has four pre-existing `msgfmt` errors; the added fallback entries are separate and do not change those entries. The newer exercise text is German in both catalogues so the practice remains in German even when the interface is set to English. No save file was changed.
 
 The broad dialogue translation was machine assisted, with manual corrections to the lesson NPCs, key story lines, names, and inconsistent forms of address. A full human copy edit of the complete scenario remains useful. The expanded scenario has not received an in-game visual playtest in this workspace. In a running Spyder game, speak to the Paper Town homemaker, finish or skip her adjective question, choose each set, try a correct answer, a wrong answer and `Weiter`, then return and confirm that the first-time reward is not paid twice. Check text wrapping and umlauts, and that the original battle and story flow still works.
