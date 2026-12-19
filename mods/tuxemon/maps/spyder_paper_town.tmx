@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="9" nextobjectid="459">
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="40" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="9" nextobjectid="499">
  <properties>
   <property name="east" value="brideswood"/>
   <property name="edges" value="clamped"/>
@@ -234,7 +234,7 @@
     <property name="act1" value="set_variable gram_homemaker_adj:hub"/>
     <property name="act2" value="set_variable gram_hub_topic:pending"/>
     <property name="act3" value="translated_dialog gram_hub_intro"/>
-    <property name="act4" value="translated_dialog_choice Verben:Kasus:Passiv:Satzbau:Weiter,gram_hub_topic"/>
+    <property name="act4" value="translated_dialog_choice Verben:Kasus:Passiv:Satzbau:Formate:Weiter,gram_hub_topic"/>
     <property name="cond1" value="is variable_set gram_homemaker_adj:done"/>
    </properties>
   </object>
@@ -2399,6 +2399,449 @@
     <property name="act1" value="translated_dialog gram_hub_paired_wrong"/>
     <property name="act2" value="set_variable gram_hub_paired_answer:done"/>
     <property name="cond1" value="is variable_set gram_hub_paired_answer:Satz B"/>
+    <property name="cond2" value="is money_is player,less_than,5"/>
+   </properties>
+  </object>
+  <object id="459" name="Grammar formats menu" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="set_variable gram_hub_topic:done"/>
+    <property name="act2" value="translated_dialog gram_formats_intro"/>
+    <property name="act3" value="set_variable gram_formats_topic:pending"/>
+    <property name="act4" value="translated_dialog_choice Freitext:Baukasten:Fehlersuche:Weiter,gram_formats_topic"/>
+    <property name="cond1" value="is variable_set gram_hub_topic:Formate"/>
+   </properties>
+  </object>
+  <object id="460" name="Grammar formats Freitext start" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="set_variable gram_formats_topic:done"/>
+    <property name="act2" value="translated_dialog gram_formats_schrieb_rule"/>
+    <property name="act3" value="translated_dialog gram_formats_schrieb_example"/>
+    <property name="act4" value="set_variable gram_formats_schrieb_answer:pending"/>
+    <property name="act5" value="input_variable gram_formats_schrieb_prompt1,gram_formats_schrieb_answer,true"/>
+    <property name="cond1" value="is variable_set gram_formats_topic:Freitext"/>
+   </properties>
+  </object>
+  <object id="461" name="gram_formats_schrieb first correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_schrieb_correct"/>
+    <property name="act2" value="modify_money player,10"/>
+    <property name="act3" value="set_variable gram_formats_schrieb_claimed:yes"/>
+    <property name="act4" value="set_variable gram_formats_schrieb_answer:done"/>
+    <property name="act5" value="translated_dialog gram_formats_gebissen_rule"/>
+    <property name="act6" value="translated_dialog gram_formats_gebissen_example"/>
+    <property name="act7" value="set_variable gram_formats_gebissen_answer:pending"/>
+    <property name="act8" value="input_variable gram_formats_gebissen_prompt1,gram_formats_gebissen_answer,true"/>
+    <property name="cond1" value="is variable_set gram_formats_schrieb_answer:schrieb"/>
+    <property name="cond2" value="not variable_set gram_formats_schrieb_claimed:yes"/>
+   </properties>
+  </object>
+  <object id="462" name="gram_formats_schrieb repeated correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_schrieb_correct"/>
+    <property name="act2" value="set_variable gram_formats_schrieb_answer:done"/>
+    <property name="act3" value="translated_dialog gram_formats_gebissen_rule"/>
+    <property name="act4" value="translated_dialog gram_formats_gebissen_example"/>
+    <property name="act5" value="set_variable gram_formats_gebissen_answer:pending"/>
+    <property name="act6" value="input_variable gram_formats_gebissen_prompt1,gram_formats_gebissen_answer,true"/>
+    <property name="cond1" value="is variable_set gram_formats_schrieb_answer:schrieb"/>
+    <property name="cond2" value="is variable_set gram_formats_schrieb_claimed:yes"/>
+   </properties>
+  </object>
+  <object id="463" name="gram_formats_schrieb wrong with penalty" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_schrieb_wrong1"/>
+    <property name="act2" value="modify_money player,-5"/>
+    <property name="act3" value="set_variable gram_formats_schrieb_answer:done"/>
+    <property name="act4" value="translated_dialog gram_formats_gebissen_rule"/>
+    <property name="act5" value="translated_dialog gram_formats_gebissen_example"/>
+    <property name="act6" value="set_variable gram_formats_gebissen_answer:pending"/>
+    <property name="act7" value="input_variable gram_formats_gebissen_prompt1,gram_formats_gebissen_answer,true"/>
+    <property name="cond1" value="is variable_set gram_formats_schrieb_answer"/>
+    <property name="cond2" value="not variable_set gram_formats_schrieb_answer:schrieb"/>
+    <property name="cond3" value="not variable_set gram_formats_schrieb_answer:pending"/>
+    <property name="cond4" value="not variable_set gram_formats_schrieb_answer:done"/>
+    <property name="cond5" value="is money_is player,greater_or_equal,5"/>
+   </properties>
+  </object>
+  <object id="464" name="gram_formats_schrieb wrong at money floor" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_schrieb_wrong1"/>
+    <property name="act2" value="set_variable gram_formats_schrieb_answer:done"/>
+    <property name="act3" value="translated_dialog gram_formats_gebissen_rule"/>
+    <property name="act4" value="translated_dialog gram_formats_gebissen_example"/>
+    <property name="act5" value="set_variable gram_formats_gebissen_answer:pending"/>
+    <property name="act6" value="input_variable gram_formats_gebissen_prompt1,gram_formats_gebissen_answer,true"/>
+    <property name="cond1" value="is variable_set gram_formats_schrieb_answer"/>
+    <property name="cond2" value="not variable_set gram_formats_schrieb_answer:schrieb"/>
+    <property name="cond3" value="not variable_set gram_formats_schrieb_answer:pending"/>
+    <property name="cond4" value="not variable_set gram_formats_schrieb_answer:done"/>
+    <property name="cond5" value="is money_is player,less_than,5"/>
+   </properties>
+  </object>
+  <object id="465" name="gram_formats_gebissen first correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_gebissen_correct"/>
+    <property name="act2" value="modify_money player,10"/>
+    <property name="act3" value="set_variable gram_formats_gebissen_claimed:yes"/>
+    <property name="act4" value="set_variable gram_formats_gebissen_answer:done"/>
+    <property name="cond1" value="is variable_set gram_formats_gebissen_answer:gebissen"/>
+    <property name="cond2" value="not variable_set gram_formats_gebissen_claimed:yes"/>
+   </properties>
+  </object>
+  <object id="466" name="gram_formats_gebissen repeated correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_gebissen_correct"/>
+    <property name="act2" value="set_variable gram_formats_gebissen_answer:done"/>
+    <property name="cond1" value="is variable_set gram_formats_gebissen_answer:gebissen"/>
+    <property name="cond2" value="is variable_set gram_formats_gebissen_claimed:yes"/>
+   </properties>
+  </object>
+  <object id="467" name="gram_formats_gebissen wrong with penalty" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_gebissen_wrong1"/>
+    <property name="act2" value="modify_money player,-5"/>
+    <property name="act3" value="set_variable gram_formats_gebissen_answer:done"/>
+    <property name="cond1" value="is variable_set gram_formats_gebissen_answer"/>
+    <property name="cond2" value="not variable_set gram_formats_gebissen_answer:gebissen"/>
+    <property name="cond3" value="not variable_set gram_formats_gebissen_answer:pending"/>
+    <property name="cond4" value="not variable_set gram_formats_gebissen_answer:done"/>
+    <property name="cond5" value="is money_is player,greater_or_equal,5"/>
+   </properties>
+  </object>
+  <object id="468" name="gram_formats_gebissen wrong at money floor" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_gebissen_wrong1"/>
+    <property name="act2" value="set_variable gram_formats_gebissen_answer:done"/>
+    <property name="cond1" value="is variable_set gram_formats_gebissen_answer"/>
+    <property name="cond2" value="not variable_set gram_formats_gebissen_answer:gebissen"/>
+    <property name="cond3" value="not variable_set gram_formats_gebissen_answer:pending"/>
+    <property name="cond4" value="not variable_set gram_formats_gebissen_answer:done"/>
+    <property name="cond5" value="is money_is player,less_than,5"/>
+   </properties>
+  </object>
+  <object id="469" name="Grammar formats Baukasten start" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="set_variable gram_formats_topic:done"/>
+    <property name="act2" value="translated_dialog gram_formats_obwohl_bau_rule"/>
+    <property name="act3" value="translated_dialog gram_formats_obwohl_bau_example"/>
+    <property name="act4" value="translated_dialog gram_formats_obwohl_bau_prompt1"/>
+    <property name="act5" value="set_variable gram_formats_obwohl_bau_part1:pending"/>
+    <property name="act6" value="translated_dialog_choice ich bin müde:ich müde bin:Weiter,gram_formats_obwohl_bau_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_topic:Baukasten"/>
+   </properties>
+  </object>
+  <object id="470" name="gram_formats_obwohl_bau first step correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="set_variable gram_formats_obwohl_bau_part1:done"/>
+    <property name="act2" value="translated_dialog gram_formats_obwohl_bau_prompt2"/>
+    <property name="act3" value="set_variable gram_formats_obwohl_bau_part2:pending"/>
+    <property name="act4" value="translated_dialog_choice ich trainiere weiter:trainiere ich weiter:Weiter,gram_formats_obwohl_bau_part2"/>
+    <property name="cond1" value="is variable_set gram_formats_obwohl_bau_part1:ich müde bin"/>
+   </properties>
+  </object>
+  <object id="471" name="gram_formats_obwohl_bau first step wrong with penalty" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_obwohl_bau_wrong1"/>
+    <property name="act2" value="modify_money player,-5"/>
+    <property name="act3" value="set_variable gram_formats_obwohl_bau_part1:done"/>
+    <property name="act4" value="translated_dialog gram_formats_nachdem_bau_rule"/>
+    <property name="act5" value="translated_dialog gram_formats_nachdem_bau_example"/>
+    <property name="act6" value="translated_dialog gram_formats_nachdem_bau_prompt1"/>
+    <property name="act7" value="set_variable gram_formats_nachdem_bau_part1:pending"/>
+    <property name="act8" value="translated_dialog_choice wir angekommen waren:wir waren angekommen:Weiter,gram_formats_nachdem_bau_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_obwohl_bau_part1:ich bin müde"/>
+    <property name="cond2" value="is money_is player,greater_or_equal,5"/>
+   </properties>
+  </object>
+  <object id="472" name="gram_formats_obwohl_bau first step wrong at money floor" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_obwohl_bau_wrong1"/>
+    <property name="act2" value="set_variable gram_formats_obwohl_bau_part1:done"/>
+    <property name="act3" value="translated_dialog gram_formats_nachdem_bau_rule"/>
+    <property name="act4" value="translated_dialog gram_formats_nachdem_bau_example"/>
+    <property name="act5" value="translated_dialog gram_formats_nachdem_bau_prompt1"/>
+    <property name="act6" value="set_variable gram_formats_nachdem_bau_part1:pending"/>
+    <property name="act7" value="translated_dialog_choice wir angekommen waren:wir waren angekommen:Weiter,gram_formats_nachdem_bau_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_obwohl_bau_part1:ich bin müde"/>
+    <property name="cond2" value="is money_is player,less_than,5"/>
+   </properties>
+  </object>
+  <object id="473" name="gram_formats_obwohl_bau first correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_obwohl_bau_correct"/>
+    <property name="act2" value="modify_money player,10"/>
+    <property name="act3" value="set_variable gram_formats_obwohl_bau_claimed:yes"/>
+    <property name="act4" value="set_variable gram_formats_obwohl_bau_part2:done"/>
+    <property name="act5" value="translated_dialog gram_formats_nachdem_bau_rule"/>
+    <property name="act6" value="translated_dialog gram_formats_nachdem_bau_example"/>
+    <property name="act7" value="translated_dialog gram_formats_nachdem_bau_prompt1"/>
+    <property name="act8" value="set_variable gram_formats_nachdem_bau_part1:pending"/>
+    <property name="act9" value="translated_dialog_choice wir angekommen waren:wir waren angekommen:Weiter,gram_formats_nachdem_bau_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_obwohl_bau_part2:trainiere ich weiter"/>
+    <property name="cond2" value="not variable_set gram_formats_obwohl_bau_claimed:yes"/>
+   </properties>
+  </object>
+  <object id="474" name="gram_formats_obwohl_bau repeated correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_obwohl_bau_correct"/>
+    <property name="act2" value="set_variable gram_formats_obwohl_bau_part2:done"/>
+    <property name="act3" value="translated_dialog gram_formats_nachdem_bau_rule"/>
+    <property name="act4" value="translated_dialog gram_formats_nachdem_bau_example"/>
+    <property name="act5" value="translated_dialog gram_formats_nachdem_bau_prompt1"/>
+    <property name="act6" value="set_variable gram_formats_nachdem_bau_part1:pending"/>
+    <property name="act7" value="translated_dialog_choice wir angekommen waren:wir waren angekommen:Weiter,gram_formats_nachdem_bau_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_obwohl_bau_part2:trainiere ich weiter"/>
+    <property name="cond2" value="is variable_set gram_formats_obwohl_bau_claimed:yes"/>
+   </properties>
+  </object>
+  <object id="475" name="gram_formats_obwohl_bau second step wrong with penalty" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_obwohl_bau_wrong2"/>
+    <property name="act2" value="modify_money player,-5"/>
+    <property name="act3" value="set_variable gram_formats_obwohl_bau_part2:done"/>
+    <property name="act4" value="translated_dialog gram_formats_nachdem_bau_rule"/>
+    <property name="act5" value="translated_dialog gram_formats_nachdem_bau_example"/>
+    <property name="act6" value="translated_dialog gram_formats_nachdem_bau_prompt1"/>
+    <property name="act7" value="set_variable gram_formats_nachdem_bau_part1:pending"/>
+    <property name="act8" value="translated_dialog_choice wir angekommen waren:wir waren angekommen:Weiter,gram_formats_nachdem_bau_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_obwohl_bau_part2:ich trainiere weiter"/>
+    <property name="cond2" value="is money_is player,greater_or_equal,5"/>
+   </properties>
+  </object>
+  <object id="476" name="gram_formats_obwohl_bau second step wrong at money floor" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_obwohl_bau_wrong2"/>
+    <property name="act2" value="set_variable gram_formats_obwohl_bau_part2:done"/>
+    <property name="act3" value="translated_dialog gram_formats_nachdem_bau_rule"/>
+    <property name="act4" value="translated_dialog gram_formats_nachdem_bau_example"/>
+    <property name="act5" value="translated_dialog gram_formats_nachdem_bau_prompt1"/>
+    <property name="act6" value="set_variable gram_formats_nachdem_bau_part1:pending"/>
+    <property name="act7" value="translated_dialog_choice wir angekommen waren:wir waren angekommen:Weiter,gram_formats_nachdem_bau_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_obwohl_bau_part2:ich trainiere weiter"/>
+    <property name="cond2" value="is money_is player,less_than,5"/>
+   </properties>
+  </object>
+  <object id="477" name="gram_formats_nachdem_bau first step correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="set_variable gram_formats_nachdem_bau_part1:done"/>
+    <property name="act2" value="translated_dialog gram_formats_nachdem_bau_prompt2"/>
+    <property name="act3" value="set_variable gram_formats_nachdem_bau_part2:pending"/>
+    <property name="act4" value="translated_dialog_choice suchten wir den Kapitän:wir suchten den Kapitän:Weiter,gram_formats_nachdem_bau_part2"/>
+    <property name="cond1" value="is variable_set gram_formats_nachdem_bau_part1:wir angekommen waren"/>
+   </properties>
+  </object>
+  <object id="478" name="gram_formats_nachdem_bau first step wrong with penalty" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_nachdem_bau_wrong1"/>
+    <property name="act2" value="modify_money player,-5"/>
+    <property name="act3" value="set_variable gram_formats_nachdem_bau_part1:done"/>
+    <property name="cond1" value="is variable_set gram_formats_nachdem_bau_part1:wir waren angekommen"/>
+    <property name="cond2" value="is money_is player,greater_or_equal,5"/>
+   </properties>
+  </object>
+  <object id="479" name="gram_formats_nachdem_bau first step wrong at money floor" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_nachdem_bau_wrong1"/>
+    <property name="act2" value="set_variable gram_formats_nachdem_bau_part1:done"/>
+    <property name="cond1" value="is variable_set gram_formats_nachdem_bau_part1:wir waren angekommen"/>
+    <property name="cond2" value="is money_is player,less_than,5"/>
+   </properties>
+  </object>
+  <object id="480" name="gram_formats_nachdem_bau first correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_nachdem_bau_correct"/>
+    <property name="act2" value="modify_money player,10"/>
+    <property name="act3" value="set_variable gram_formats_nachdem_bau_claimed:yes"/>
+    <property name="act4" value="set_variable gram_formats_nachdem_bau_part2:done"/>
+    <property name="cond1" value="is variable_set gram_formats_nachdem_bau_part2:suchten wir den Kapitän"/>
+    <property name="cond2" value="not variable_set gram_formats_nachdem_bau_claimed:yes"/>
+   </properties>
+  </object>
+  <object id="481" name="gram_formats_nachdem_bau repeated correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_nachdem_bau_correct"/>
+    <property name="act2" value="set_variable gram_formats_nachdem_bau_part2:done"/>
+    <property name="cond1" value="is variable_set gram_formats_nachdem_bau_part2:suchten wir den Kapitän"/>
+    <property name="cond2" value="is variable_set gram_formats_nachdem_bau_claimed:yes"/>
+   </properties>
+  </object>
+  <object id="482" name="gram_formats_nachdem_bau second step wrong with penalty" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_nachdem_bau_wrong2"/>
+    <property name="act2" value="modify_money player,-5"/>
+    <property name="act3" value="set_variable gram_formats_nachdem_bau_part2:done"/>
+    <property name="cond1" value="is variable_set gram_formats_nachdem_bau_part2:wir suchten den Kapitän"/>
+    <property name="cond2" value="is money_is player,greater_or_equal,5"/>
+   </properties>
+  </object>
+  <object id="483" name="gram_formats_nachdem_bau second step wrong at money floor" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_nachdem_bau_wrong2"/>
+    <property name="act2" value="set_variable gram_formats_nachdem_bau_part2:done"/>
+    <property name="cond1" value="is variable_set gram_formats_nachdem_bau_part2:wir suchten den Kapitän"/>
+    <property name="cond2" value="is money_is player,less_than,5"/>
+   </properties>
+  </object>
+  <object id="484" name="Grammar formats Fehlersuche start" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="set_variable gram_formats_topic:done"/>
+    <property name="act2" value="translated_dialog gram_formats_helfen_fehler_rule"/>
+    <property name="act3" value="translated_dialog gram_formats_helfen_fehler_example"/>
+    <property name="act4" value="translated_dialog gram_formats_helfen_fehler_prompt1"/>
+    <property name="act5" value="set_variable gram_formats_helfen_fehler_part1:pending"/>
+    <property name="act6" value="translated_dialog_choice der am Hafen wartet:den freundlichen Trainer:Weiter,gram_formats_helfen_fehler_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_topic:Fehlersuche"/>
+   </properties>
+  </object>
+  <object id="485" name="gram_formats_helfen_fehler first step correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="set_variable gram_formats_helfen_fehler_part1:done"/>
+    <property name="act2" value="translated_dialog gram_formats_helfen_fehler_prompt2"/>
+    <property name="act3" value="set_variable gram_formats_helfen_fehler_part2:pending"/>
+    <property name="act4" value="translated_dialog_choice dem freundlichen Trainer:den freundlichen Trainer:Weiter,gram_formats_helfen_fehler_part2"/>
+    <property name="cond1" value="is variable_set gram_formats_helfen_fehler_part1:den freundlichen Trainer"/>
+   </properties>
+  </object>
+  <object id="486" name="gram_formats_helfen_fehler first step wrong with penalty" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_helfen_fehler_wrong1"/>
+    <property name="act2" value="modify_money player,-5"/>
+    <property name="act3" value="set_variable gram_formats_helfen_fehler_part1:done"/>
+    <property name="act4" value="translated_dialog gram_formats_passiv_fehler_rule"/>
+    <property name="act5" value="translated_dialog gram_formats_passiv_fehler_example"/>
+    <property name="act6" value="translated_dialog gram_formats_passiv_fehler_prompt1"/>
+    <property name="act7" value="set_variable gram_formats_passiv_fehler_part1:pending"/>
+    <property name="act8" value="translated_dialog_choice müssen geprüft worden:Die Karten:Weiter,gram_formats_passiv_fehler_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_helfen_fehler_part1:der am Hafen wartet"/>
+    <property name="cond2" value="is money_is player,greater_or_equal,5"/>
+   </properties>
+  </object>
+  <object id="487" name="gram_formats_helfen_fehler first step wrong at money floor" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_helfen_fehler_wrong1"/>
+    <property name="act2" value="set_variable gram_formats_helfen_fehler_part1:done"/>
+    <property name="act3" value="translated_dialog gram_formats_passiv_fehler_rule"/>
+    <property name="act4" value="translated_dialog gram_formats_passiv_fehler_example"/>
+    <property name="act5" value="translated_dialog gram_formats_passiv_fehler_prompt1"/>
+    <property name="act6" value="set_variable gram_formats_passiv_fehler_part1:pending"/>
+    <property name="act7" value="translated_dialog_choice müssen geprüft worden:Die Karten:Weiter,gram_formats_passiv_fehler_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_helfen_fehler_part1:der am Hafen wartet"/>
+    <property name="cond2" value="is money_is player,less_than,5"/>
+   </properties>
+  </object>
+  <object id="488" name="gram_formats_helfen_fehler first correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_helfen_fehler_correct"/>
+    <property name="act2" value="modify_money player,10"/>
+    <property name="act3" value="set_variable gram_formats_helfen_fehler_claimed:yes"/>
+    <property name="act4" value="set_variable gram_formats_helfen_fehler_part2:done"/>
+    <property name="act5" value="translated_dialog gram_formats_passiv_fehler_rule"/>
+    <property name="act6" value="translated_dialog gram_formats_passiv_fehler_example"/>
+    <property name="act7" value="translated_dialog gram_formats_passiv_fehler_prompt1"/>
+    <property name="act8" value="set_variable gram_formats_passiv_fehler_part1:pending"/>
+    <property name="act9" value="translated_dialog_choice müssen geprüft worden:Die Karten:Weiter,gram_formats_passiv_fehler_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_helfen_fehler_part2:dem freundlichen Trainer"/>
+    <property name="cond2" value="not variable_set gram_formats_helfen_fehler_claimed:yes"/>
+   </properties>
+  </object>
+  <object id="489" name="gram_formats_helfen_fehler repeated correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_helfen_fehler_correct"/>
+    <property name="act2" value="set_variable gram_formats_helfen_fehler_part2:done"/>
+    <property name="act3" value="translated_dialog gram_formats_passiv_fehler_rule"/>
+    <property name="act4" value="translated_dialog gram_formats_passiv_fehler_example"/>
+    <property name="act5" value="translated_dialog gram_formats_passiv_fehler_prompt1"/>
+    <property name="act6" value="set_variable gram_formats_passiv_fehler_part1:pending"/>
+    <property name="act7" value="translated_dialog_choice müssen geprüft worden:Die Karten:Weiter,gram_formats_passiv_fehler_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_helfen_fehler_part2:dem freundlichen Trainer"/>
+    <property name="cond2" value="is variable_set gram_formats_helfen_fehler_claimed:yes"/>
+   </properties>
+  </object>
+  <object id="490" name="gram_formats_helfen_fehler second step wrong with penalty" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_helfen_fehler_wrong2"/>
+    <property name="act2" value="modify_money player,-5"/>
+    <property name="act3" value="set_variable gram_formats_helfen_fehler_part2:done"/>
+    <property name="act4" value="translated_dialog gram_formats_passiv_fehler_rule"/>
+    <property name="act5" value="translated_dialog gram_formats_passiv_fehler_example"/>
+    <property name="act6" value="translated_dialog gram_formats_passiv_fehler_prompt1"/>
+    <property name="act7" value="set_variable gram_formats_passiv_fehler_part1:pending"/>
+    <property name="act8" value="translated_dialog_choice müssen geprüft worden:Die Karten:Weiter,gram_formats_passiv_fehler_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_helfen_fehler_part2:den freundlichen Trainer"/>
+    <property name="cond2" value="is money_is player,greater_or_equal,5"/>
+   </properties>
+  </object>
+  <object id="491" name="gram_formats_helfen_fehler second step wrong at money floor" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_helfen_fehler_wrong2"/>
+    <property name="act2" value="set_variable gram_formats_helfen_fehler_part2:done"/>
+    <property name="act3" value="translated_dialog gram_formats_passiv_fehler_rule"/>
+    <property name="act4" value="translated_dialog gram_formats_passiv_fehler_example"/>
+    <property name="act5" value="translated_dialog gram_formats_passiv_fehler_prompt1"/>
+    <property name="act6" value="set_variable gram_formats_passiv_fehler_part1:pending"/>
+    <property name="act7" value="translated_dialog_choice müssen geprüft worden:Die Karten:Weiter,gram_formats_passiv_fehler_part1"/>
+    <property name="cond1" value="is variable_set gram_formats_helfen_fehler_part2:den freundlichen Trainer"/>
+    <property name="cond2" value="is money_is player,less_than,5"/>
+   </properties>
+  </object>
+  <object id="492" name="gram_formats_passiv_fehler first step correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="set_variable gram_formats_passiv_fehler_part1:done"/>
+    <property name="act2" value="translated_dialog gram_formats_passiv_fehler_prompt2"/>
+    <property name="act3" value="set_variable gram_formats_passiv_fehler_part2:pending"/>
+    <property name="act4" value="translated_dialog_choice müssen prüfen werden:müssen geprüft werden:Weiter,gram_formats_passiv_fehler_part2"/>
+    <property name="cond1" value="is variable_set gram_formats_passiv_fehler_part1:müssen geprüft worden"/>
+   </properties>
+  </object>
+  <object id="493" name="gram_formats_passiv_fehler first step wrong with penalty" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_passiv_fehler_wrong1"/>
+    <property name="act2" value="modify_money player,-5"/>
+    <property name="act3" value="set_variable gram_formats_passiv_fehler_part1:done"/>
+    <property name="cond1" value="is variable_set gram_formats_passiv_fehler_part1:Die Karten"/>
+    <property name="cond2" value="is money_is player,greater_or_equal,5"/>
+   </properties>
+  </object>
+  <object id="494" name="gram_formats_passiv_fehler first step wrong at money floor" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_passiv_fehler_wrong1"/>
+    <property name="act2" value="set_variable gram_formats_passiv_fehler_part1:done"/>
+    <property name="cond1" value="is variable_set gram_formats_passiv_fehler_part1:Die Karten"/>
+    <property name="cond2" value="is money_is player,less_than,5"/>
+   </properties>
+  </object>
+  <object id="495" name="gram_formats_passiv_fehler first correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_passiv_fehler_correct"/>
+    <property name="act2" value="modify_money player,10"/>
+    <property name="act3" value="set_variable gram_formats_passiv_fehler_claimed:yes"/>
+    <property name="act4" value="set_variable gram_formats_passiv_fehler_part2:done"/>
+    <property name="cond1" value="is variable_set gram_formats_passiv_fehler_part2:müssen geprüft werden"/>
+    <property name="cond2" value="not variable_set gram_formats_passiv_fehler_claimed:yes"/>
+   </properties>
+  </object>
+  <object id="496" name="gram_formats_passiv_fehler repeated correct" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_passiv_fehler_correct"/>
+    <property name="act2" value="set_variable gram_formats_passiv_fehler_part2:done"/>
+    <property name="cond1" value="is variable_set gram_formats_passiv_fehler_part2:müssen geprüft werden"/>
+    <property name="cond2" value="is variable_set gram_formats_passiv_fehler_claimed:yes"/>
+   </properties>
+  </object>
+  <object id="497" name="gram_formats_passiv_fehler second step wrong with penalty" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_passiv_fehler_wrong2"/>
+    <property name="act2" value="modify_money player,-5"/>
+    <property name="act3" value="set_variable gram_formats_passiv_fehler_part2:done"/>
+    <property name="cond1" value="is variable_set gram_formats_passiv_fehler_part2:müssen prüfen werden"/>
+    <property name="cond2" value="is money_is player,greater_or_equal,5"/>
+   </properties>
+  </object>
+  <object id="498" name="gram_formats_passiv_fehler second step wrong at money floor" type="event" x="400" y="112" width="16" height="16">
+   <properties>
+    <property name="act1" value="translated_dialog gram_formats_passiv_fehler_wrong2"/>
+    <property name="act2" value="set_variable gram_formats_passiv_fehler_part2:done"/>
+    <property name="cond1" value="is variable_set gram_formats_passiv_fehler_part2:müssen prüfen werden"/>
     <property name="cond2" value="is money_is player,less_than,5"/>
    </properties>
   </object>

@@ -116,8 +116,8 @@ def test_spyder_grammar_choices_have_feedback_and_skip():
             options, variable = choices[0].removeprefix(
                 "translated_dialog_choice "
             ).rsplit(",", 1)
-            if variable.startswith("gram_hub_"):
-                continue  # The repeatable hub has its own branch checks.
+            if variable.startswith(("gram_hub_", "gram_formats_")):
+                continue  # The repeatable practice menus have their own checks.
             exercise_count += 1
             correct, wrong, skip = options.split(":")
             assert skip == "Weiter"

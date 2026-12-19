@@ -9588,3 +9588,121 @@ msgstr "A verbindet beide Personen mit dem festen Paar „sowohl ... als auch“
 
 msgid "gram_hub_paired_wrong"
 msgstr "„Sowohl ... oder“ ist kein Paar. Verwende „sowohl ... als auch“."
+
+# Additional dialogue exercise formats in Paper Town.
+msgid "gram_formats_intro"
+msgstr "Neue Übungsformen: Tippe bei Freitext nur das gesuchte Wort ein, ohne Satzzeichen.\nOder baue einen Satz in zwei Schritten; finde und verbessere einen Fehler.\nAlle Aufgaben sind freiwillig. Mit „Weiter“ oder Zurück kannst du aufhören."
+
+msgid "gram_formats_schrieb_rule"
+msgstr "Viele starke Verben haben im Präteritum einen Vokalwechsel und kein -te.\nBeispiel: „bleiben“ wird zu „blieb“."
+
+msgid "gram_formats_schrieb_example"
+msgstr "Gestern blieb der Kapitän im Hafen; heute bleibt er auf See."
+
+msgid "gram_formats_schrieb_prompt1"
+msgstr "Gestern ___ ich einen Brief. Präteritum von schreiben?"
+
+msgid "gram_formats_schrieb_correct"
+msgstr "Richtig: „Gestern schrieb ich einen Brief.“ Das Präteritum von „schreiben“ ist „schrieb“."
+
+msgid "gram_formats_schrieb_wrong1"
+msgstr "Gesucht ist „schrieb“: „Gestern schrieb ich einen Brief.“ Das starke Verb wechselt ei zu ie."
+
+msgid "gram_formats_gebissen_rule"
+msgstr "Bei vielen starken Verben endet das Partizip II auf -en; der Stammvokal kann wechseln.\n„Beißen“ bildet das Perfekt mit „haben“."
+
+msgid "gram_formats_gebissen_example"
+msgstr "Der Tuxemon hat den Kapitän gebissen."
+
+msgid "gram_formats_gebissen_prompt1"
+msgstr "Er hat den Kapitän ___. Partizip II von beißen?"
+
+msgid "gram_formats_gebissen_correct"
+msgstr "Richtig: „Er hat den Kapitän gebissen.“ Das Partizip II von „beißen“ ist „gebissen“."
+
+msgid "gram_formats_gebissen_wrong1"
+msgstr "Richtig ist „gebissen“, nicht „genissen“: „Er hat den Kapitän gebissen.“"
+
+msgid "gram_formats_obwohl_bau_rule"
+msgstr "Nach „obwohl“ steht das finite Verb am Ende des Nebensatzes.\nSteht dieser Nebensatz zuerst, beginnt der Hauptsatz mit dem finiten Verb."
+
+msgid "gram_formats_obwohl_bau_example"
+msgstr "Obwohl der Weg lang ist, gehe ich weiter."
+
+msgid "gram_formats_obwohl_bau_prompt1"
+msgstr "Baue zuerst den Nebensatz: „Obwohl ___, trainiere ich weiter.“"
+
+msgid "gram_formats_obwohl_bau_correct"
+msgstr "Vollständig: „Obwohl ich müde bin, trainiere ich weiter.“\n„Bin“ steht am Ende des Nebensatzes, „trainiere“ beginnt den Hauptsatz."
+
+msgid "gram_formats_obwohl_bau_wrong1"
+msgstr "Nach „obwohl“ steht das finite Verb am Ende: „Obwohl ich müde bin, trainiere ich weiter.“"
+
+msgid "gram_formats_obwohl_bau_prompt2"
+msgstr "Baue nun den Hauptsatz: „Obwohl ich müde bin, ___.“"
+
+msgid "gram_formats_obwohl_bau_wrong2"
+msgstr "Nach dem vorangestellten Nebensatz folgt zuerst das Hauptverb: „..., trainiere ich weiter“."
+
+msgid "gram_formats_nachdem_bau_rule"
+msgstr "„Nachdem“ leitet das frühere Ereignis ein. In einer Erzählung im Präteritum steht dafür oft Plusquamperfekt.\nDas finite Verb steht im Nebensatz am Ende."
+
+msgid "gram_formats_nachdem_bau_example"
+msgstr "Nachdem sie gegessen hatte, ging sie los."
+
+msgid "gram_formats_nachdem_bau_prompt1"
+msgstr "Baue zuerst den Nebensatz: „Nachdem ___, suchten wir den Kapitän.“"
+
+msgid "gram_formats_nachdem_bau_correct"
+msgstr "Vollständig: „Nachdem wir angekommen waren, suchten wir den Kapitän.“\n„Waren“ steht im Nebensatz am Ende; „suchten“ beginnt den Hauptsatz."
+
+msgid "gram_formats_nachdem_bau_wrong1"
+msgstr "Im „nachdem“-Satz steht „waren“ am Ende: „Nachdem wir angekommen waren, ...“"
+
+msgid "gram_formats_nachdem_bau_prompt2"
+msgstr "Baue nun den Hauptsatz: „Nachdem wir angekommen waren, ___.“"
+
+msgid "gram_formats_nachdem_bau_wrong2"
+msgstr "Nach einem vorangestellten Nebensatz beginnt der Hauptsatz mit „suchten“: „..., suchten wir den Kapitän“."
+
+msgid "gram_formats_helfen_fehler_rule"
+msgstr "„Helfen“ verlangt Dativ. Das maskuline Adjektiv nach „dem“ endet auf -en: „dem freundlichen Trainer“."
+
+msgid "gram_formats_helfen_fehler_example"
+msgstr "Ich helfe dem freundlichen Trainer, der am Hafen wartet."
+
+msgid "gram_formats_helfen_fehler_prompt1"
+msgstr "Wo liegt der Fehler? „Ich helfe den freundlichen Trainer, der am Hafen wartet.“"
+
+msgid "gram_formats_helfen_fehler_correct"
+msgstr "Genau: „Ich helfe dem freundlichen Trainer, der am Hafen wartet.“ Helfen verlangt Dativ."
+
+msgid "gram_formats_helfen_fehler_wrong1"
+msgstr "„Der am Hafen wartet“ ist richtig. Falsch ist „den freundlichen Trainer“; helfen verlangt Dativ."
+
+msgid "gram_formats_helfen_fehler_prompt2"
+msgstr "Ersetze die fehlerhafte Stelle. „Ich helfe ___, der am Hafen wartet.“"
+
+msgid "gram_formats_helfen_fehler_wrong2"
+msgstr "Es heißt „dem freundlichen Trainer“. „Den“ ist Akkusativ, aber helfen verlangt Dativ."
+
+msgid "gram_formats_passiv_fehler_rule"
+msgstr "Beim Passiv mit Modalverb folgt auf das Partizip II der Infinitiv „werden“: „muss repariert werden“."
+
+msgid "gram_formats_passiv_fehler_example"
+msgstr "Das Boot muss repariert werden."
+
+msgid "gram_formats_passiv_fehler_prompt1"
+msgstr "Wo liegt der Fehler? „Die Karten müssen geprüft worden.“"
+
+msgid "gram_formats_passiv_fehler_correct"
+msgstr "Genau: „Die Karten müssen geprüft werden.“ Modalverb + Partizip II + werden."
+
+msgid "gram_formats_passiv_fehler_wrong1"
+msgstr "„Die Karten“ ist als Subjekt richtig. Falsch ist „müssen geprüft worden“: Hier braucht man werden."
+
+msgid "gram_formats_passiv_fehler_prompt2"
+msgstr "Ersetze die fehlerhafte Stelle. „Die Karten ___.“"
+
+msgid "gram_formats_passiv_fehler_wrong2"
+msgstr "Es heißt „müssen geprüft werden“. Nach dem Modalverb steht der Passivinfinitiv „geprüft werden“."

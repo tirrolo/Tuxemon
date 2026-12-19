@@ -44,17 +44,17 @@ def test_recent_po_update_rebuilds_stale_mo():
         assert not manager._should_compile_translation(info, mo, False)
 
 
-def test_compiled_german_catalog_resolves_every_hub_dialogue():
+def test_compiled_german_catalog_resolves_every_practice_dialogue():
     map_path = ROOT / "maps" / "spyder_paper_town.tmx"
     root = ElementTree.parse(map_path).getroot()
-    keys = {
-        value.split(" ", 1)[1]
-        for prop in root.findall(".//object[@type='event']/properties/property")
-        if (value := prop.get("value", "")).startswith(
-            "translated_dialog gram_hub_"
-        )
-    }
-    assert len(keys) == 201
+    keys = set()
+    for prop in root.findall(".//object[@type='event']/properties/property"):
+        value = prop.get("value", "")
+        if value.startswith(("translated_dialog gram_hub_", "translated_dialog gram_formats_")):
+            keys.add(value.split(" ", 1)[1])
+        elif value.startswith("input_variable gram_formats_"):
+            keys.add(value.split(" ", 1)[1].split(",", 1)[0])
+    assert len(keys) == 240
 
     with tempfile.TemporaryDirectory() as temporary:
         compiler = GettextCompiler(Path(temporary))

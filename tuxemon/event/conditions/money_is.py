@@ -47,8 +47,9 @@ class MoneyIsCondition(EventCondition):
             return False
 
         if isinstance(self.amount, str):
-            amount = 0
-            if player.game_variables.has(self.amount):
+            try:
+                amount = int(self.amount)
+            except ValueError:
                 amount = int(player.game_variables.get(self.amount, 0))
         else:
             amount = self.amount

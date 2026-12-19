@@ -39,7 +39,7 @@ def test_hub_has_40_distinct_repeatable_questions_with_safe_money_branches():
 
     menu = [
         props for props in events
-        if "translated_dialog_choice Verben:Kasus:Passiv:Satzbau:Weiter,gram_hub_topic"
+        if "translated_dialog_choice Verben:Kasus:Passiv:Satzbau:Formate:Weiter,gram_hub_topic"
         in actions(props)
     ]
     assert len(menu) == 1

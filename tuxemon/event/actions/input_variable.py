@@ -17,14 +17,15 @@ if TYPE_CHECKING:
 @dataclass
 class InputVariableAction(EventAction):
     """
-    Set a code and check if it's correct or not.
-    The player's output will be by default lowercase.
+    Ask for text and store the player's answer. Answer checking belongs to
+    map event conditions. Leading and trailing spaces are ignored, and the
+    stored answer is lowercase.
 
     Script usage:
 
         .. code-block:: text
 
-           input_variable <variable>,<question>[,answer][,escape]
+           input_variable <question>,<variable>[,escape]
 
     Script parameters:
 
@@ -36,7 +37,7 @@ class InputVariableAction(EventAction):
                 msgstr "Here the actual question?"
 
         variable:
-            Name of the variable where to store the output.
+            Name of the variable where to store the lowercase answer.
 
         escape:
             Optional string flag ("true", "1", "yes" for True),
@@ -44,11 +45,11 @@ class InputVariableAction(EventAction):
 
     Examples:
 
-        "input_variable access_code,response_question"
-        "input_variable access_code,response_question,escape"
+        "input_variable response_question,access_code"
+        "input_variable response_question,access_code,true"
 
-        -> "is variable_set response_question:whatswrittenbytheplayer"
-        -> "not variable_set response_question:whatswrittenbytheplayer"
+        -> "is variable_set access_code:whatswrittenbytheplayer"
+        -> "not variable_set access_code:whatswrittenbytheplayer"
     """
 
     name = "input_variable"
@@ -58,7 +59,7 @@ class InputVariableAction(EventAction):
 
     def check_setcode(self, name: str) -> None:
         client = self.client.event_engine
-        var = f"{self.variable}:{name.lower()}"
+        var = f"{self.variable}:{name.strip().lower()}"
         client.execute_action("set_variable", [var], True)
 
     def start(self, session: Session) -> None:
